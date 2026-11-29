@@ -77,6 +77,10 @@ const FAQ_ITEMS = [
     a: "pWin is a capture-management estimate of how likely your team is to win a specific bid or proposal. It is usually a subjective, weighted assessment—not a historical win rate from a sports record or bookmaker odds.",
   },
   {
+    q: "How do I calculate pWin?",
+    a: "Score each capture factor (for example relationship, solution fit, price, past performance) on a 1–5 scale, assign weights that sum toward 100%, then compute pWin % = Σ (weight × score ÷ 5) ÷ Σ weight × 100. This free pWin calculator does that arithmetic for you.",
+  },
+  {
     q: "How does this pWin calculator work?",
     a: "You rate each factor on a 1–5 scale and assign weights that sum toward 100%. The tool computes a weighted average of (score ÷ 5), then expresses that as a percentage. The result is a transparent subjective estimate you can discuss with your team.",
   },
@@ -189,6 +193,18 @@ export default function WinProbabilityCalculatorPage() {
             </p>
           </div>
         </div>
+
+        <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
+          Looking for a <strong>pWin calculator</strong> or how to calculate pWin for a bid? Use the
+          proposal scorecard below, or read{" "}
+          <a
+            href="/blog/how-to-calculate-pwin-for-bids-and-proposals"
+            className="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700"
+          >
+            how to calculate pWin for bids and proposals
+          </a>
+          .
+        </p>
 
         <div className="flex flex-wrap gap-2 mb-6">
           {(
@@ -392,12 +408,18 @@ export default function WinProbabilityCalculatorPage() {
 
         {/* How it works */}
         <div className="mt-12 prose prose-slate dark:prose-invert max-w-none">
-          <h2 className="text-2xl font-bold mb-4">How This Win Probability / pWin Calculator Works</h2>
+          <h2 className="text-2xl font-bold mb-4">How to Calculate pWin</h2>
           <p className="text-slate-600 dark:text-slate-300">
-            Searchers looking for a <strong>pWin calculator</strong> usually want a proposal or bid
-            probability of win—common in government and enterprise capture management. Others want a
-            classic <strong>win probability calculator</strong> from a win/loss record or from
-            decimal odds. This page supports all three.
+            <strong>How to calculate pWin:</strong> list the factors that drive a win, score each on
+            a consistent scale (here 1–5), assign weights that reflect importance, then take a
+            weighted average of score ÷ 5 and express it as a percent. That subjective estimate is
+            what capture teams call <strong>pWin</strong> (probability of win)—not the same as a
+            historical win rate or sports odds.
+          </p>
+          <p className="text-slate-600 dark:text-slate-300">
+            This free <strong>pWin calculator</strong> also covers a classic{" "}
+            <strong>win probability calculator</strong> from a win/loss record and implied
+            probability from decimal odds.
           </p>
 
           <h3 className="text-xl font-semibold mt-6 mb-3">Proposal / bid pWin (scorecard)</h3>

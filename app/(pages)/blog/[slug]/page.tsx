@@ -5,6 +5,7 @@ import remarkGfm from "remark-gfm";
 import {
   getPostBySlug,
   getAllPostSlugs,
+  getRelatedGuides,
   generateBlogPostMetadata,
   generateBlogPostJsonLd,
   generateBreadcrumbJsonLd,
@@ -36,6 +37,7 @@ export default async function BlogPostPage(props: { params: Promise<{ slug: stri
   }
 
   const relatedTools = parseRelatedTools(post.relatedTools);
+  const relatedGuides = await getRelatedGuides(post.slug, post.category, 5);
   const articleJsonLd = generateBlogPostJsonLd(post);
   const breadcrumbJsonLd = generateBreadcrumbJsonLd(post);
 
@@ -120,10 +122,10 @@ export default async function BlogPostPage(props: { params: Promise<{ slug: stri
             <h2 className="text-2xl font-bold mb-6">Try These Free Tools</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {relatedTools.map((tool) => (
-                <Link
+                <a
                   key={tool.slug}
                   href={`/${tool.slug}`}
-                  className="group border rounded-lg p-6 hover:shadow-lg hover:border-primary transition-all duration-200 hover:scale-[1.02] bg-card"
+                  className="group border rounded-lg p-6 hover:shadow-lg hover:border-primary transition-all duration-200 hover:scale-[1.02] bg-card block"
                 >
                   <div className="flex items-start justify-between mb-2">
                     <h3 className="text-lg font-semibold group-hover:text-primary transition-colors">
@@ -140,20 +142,49 @@ export default async function BlogPostPage(props: { params: Promise<{ slug: stri
                     Try it free
                     <ArrowRightIcon className="w-4 h-4" />
                   </div>
-                </Link>
+                </a>
               ))}
             </div>
           </div>
         )}
 
+        {/* Related Guides — crawlable blog↔blog links */}
+        {relatedGuides.length > 0 && (
+          <div className="border-t pt-12 mt-12">
+            <h2 className="text-2xl font-bold mb-6">Related Guides</h2>
+            <ul className="space-y-4">
+              {relatedGuides.map((guide) => (
+                <li key={guide.slug}>
+                  <a
+                    href={`/blog/${guide.slug}`}
+                    className="block border rounded-lg p-5 hover:border-primary hover:shadow-md transition-all bg-card"
+                  >
+                    <h3 className="text-lg font-semibold hover:text-primary transition-colors">
+                      {guide.title}
+                    </h3>
+                    {guide.metaDescription && (
+                      <p className="mt-1 text-sm text-muted-foreground line-clamp-2">
+                        {guide.metaDescription}
+                      </p>
+                    )}
+                    {guide.category && (
+                      <p className="mt-2 text-xs text-muted-foreground">{guide.category}</p>
+                    )}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
         {/* Back to Blog */}
         <div className="mt-12 pt-8 border-t">
-          <Link
+          <a
             href="/blog"
             className="inline-flex items-center gap-2 text-sm font-medium hover:text-primary transition-colors"
           >
             ← Back to all articles
-          </Link>
+          </a>
         </div>
       </article>
     </UnifiedLayout>

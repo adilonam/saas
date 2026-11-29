@@ -54,8 +54,8 @@ export const TOOLS_REGISTRY: Tool[] = [
   // Countdown/Time Tools
   { slug: "christmas-countdown", title: "Christmas Countdown", description: "Count down to Christmas", category: "Time", keywords: ["countdown", "christmas", "timer", "holiday", "count"] },
   { slug: "new-year-countdown", title: "New Year Countdown", description: "Count down to New Year", category: "Time", keywords: ["countdown", "new year", "timer", "count"] },
-  { slug: "countdown-timer-generator", title: "Countdown Timer Generator", description: "Online countdown maker with shareable link and embed", category: "Time", keywords: ["countdown timer generator", "online countdown generator", "countdown maker", "countdown", "timer", "embed"] },
-  { slug: "time-calculator", title: "Time Calculator", description: "Calculate time durations", category: "Calculator", keywords: ["time", "calculator", "duration", "hours", "minutes"] },
+  { slug: "countdown-timer-generator", title: "Countdown Generator", description: "Online countdown generator / countdown maker with shareable link and embed", category: "Time", keywords: ["countdown generator", "online countdown generator", "countdown maker", "countdown timer generator", "countdown", "timer", "embed"] },
+  { slug: "time-calculator", title: "Time Calculator", description: "Add and subtract hours and minutes; elapsed time / duration", category: "Calculator", keywords: ["time calculator", "add and subtract time", "hours and minutes calculator", "elapsed time", "duration", "add time", "subtract time"] },
   { slug: "timestamp-converter", title: "Timestamp Converter", description: "Convert timestamps", category: "Time", keywords: ["timestamp", "unix", "convert", "time", "date"] },
 
   // Calculator Tools

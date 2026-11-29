@@ -79,6 +79,33 @@ function emptyRow(): DurationRow {
   };
 }
 
+const FAQ_ITEMS = [
+  {
+    q: "What can this time calculator do?",
+    a: "It is a free hours and minutes calculator with two modes: elapsed/duration between two date-times, and add/combine durations (hours, minutes, seconds). Use it to add and subtract time segments, measure elapsed time, or total video and session lengths.",
+  },
+  {
+    q: "How do I add and subtract hours and minutes?",
+    a: "Convert each time to minutes (hours × 60 + minutes), add or subtract the totals, then convert back—carry or borrow when minutes go past 59 or below 0. The Add / combine durations mode does the addition for you; for subtraction walkthroughs see the linked guide.",
+  },
+  {
+    q: "How do I calculate elapsed time that crosses midnight?",
+    a: "Use Elapsed / time period and set the end date to the next calendar day (for example start 22:30 on day 1 and end 01:15 on day 2). That yields 2 hours 45 minutes. Do not subtract wall-clock times as if they were on the same day when the end is after midnight.",
+  },
+  {
+    q: "What is the difference between elapsed time and combining durations?",
+    a: "Elapsed time needs a start and end clock time. Combining durations adds lengths you already know (for example three video clips) without needing wall-clock start/end.",
+  },
+  {
+    q: "How do I calculate duration across different time zones?",
+    a: "The elapsed mode uses your local time zone. Convert one of the times to your local zone first, or enter the wall-clock times you actually experienced if you want local elapsed time. For planning across zones, try the timezone meeting planner.",
+  },
+  {
+    q: "Is this hours and minutes calculator free?",
+    a: "Yes. It runs in your browser with no signup or payment.",
+  },
+];
+
 export default function DurationCalculatorPage() {
   const today = getTodayStr();
   const [mode, setMode] = useState<Mode>("elapsed");
@@ -111,6 +138,21 @@ export default function DurationCalculatorPage() {
 
   return (
     <DashboardLayout>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: FAQ_ITEMS.map((item) => ({
+              "@type": "Question",
+              name: item.q,
+              acceptedAnswer: { "@type": "Answer", text: item.a },
+            })),
+          }),
+        }}
+      />
+
       <div className="max-w-4xl mx-auto">
         <div className="flex items-center gap-3 mb-8">
           <div className="size-12 rounded-2xl bg-cyan-100 dark:bg-cyan-900/30 flex items-center justify-center text-cyan-600">
@@ -118,14 +160,27 @@ export default function DurationCalculatorPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Time Period &amp; Duration Calculator
+              Time Calculator – Add &amp; Subtract Hours and Minutes
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free elapsed-time and time period calculator—or add and combine durations (video,
-              tests, sessions). No signup.
+              Free hours and minutes calculator—add and subtract time, or measure elapsed time /
+              duration. No signup.
             </p>
           </div>
         </div>
+
+        <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
+          Use this free <strong>time calculator</strong> to add and subtract hours and minutes, find
+          elapsed time between two clocks, or combine durations. For a step-by-step method (carrying,
+          borrowing, and crossing midnight), see{" "}
+          <a
+            href="/blog/how-to-add-and-subtract-time"
+            className="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700"
+          >
+            how to add and subtract time
+          </a>
+          .
+        </p>
 
         <div className="flex flex-wrap gap-2 mb-6">
           <button
@@ -337,13 +392,14 @@ export default function DurationCalculatorPage() {
         {/* How It Works Section */}
         <div className="mt-12 prose prose-slate dark:prose-invert max-w-none">
           <h2 className="text-2xl font-bold mb-4">
-            How to Use This Time Period &amp; Duration Calculator
+            How to Use This Time Calculator
           </h2>
           <p className="text-slate-600 dark:text-slate-300">
-            Use <strong>Elapsed / time period</strong> to measure the difference between two dates
-            and times (project length, shift length, approximate duration between start and end).
-            Use <strong>Add / combine durations</strong> when you already have segment lengths—for
-            example summing video clips, exam sections, or test runs into one total.
+            A <strong>time calculator</strong> answers two common questions: how long is the gap
+            between two clocks (<strong>elapsed time / duration</strong>), and what do several
+            hours-and-minutes lengths add up to (<strong>add and subtract time</strong>). Pick{" "}
+            <strong>Elapsed / time period</strong> for start→end, or{" "}
+            <strong>Add / combine durations</strong> when you already know each segment.
           </p>
 
           <h3 className="text-xl font-semibold mt-6 mb-3">Elapsed time formula</h3>
@@ -355,16 +411,55 @@ export default function DurationCalculatorPage() {
             Duration = End DateTime − Start DateTime
           </div>
 
-          <h3 className="text-xl font-semibold mt-6 mb-3">Combining durations</h3>
+          <h3 className="text-xl font-semibold mt-6 mb-3">Adding hours and minutes</h3>
           <p className="text-slate-600 dark:text-slate-300">
-            Each row is converted to seconds, then summed:
+            Convert each duration to seconds (or minutes), sum, then convert back—carry when minutes
+            reach 60:
           </p>
           <div className="bg-slate-100 dark:bg-slate-800 p-4 rounded-lg font-mono text-sm my-4">
             Total = Σ (hours×3600 + minutes×60 + seconds)
           </div>
+
+          <h3 className="text-xl font-semibold mt-6 mb-3">Worked examples</h3>
           <div className="bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-lg p-4 my-4 not-prose">
             <p className="font-semibold mb-2 text-slate-900 dark:text-white">
-              Illustrative example: video lengths
+              Example 1: Same-day elapsed time
+            </p>
+            <ul className="space-y-1 text-slate-700 dark:text-slate-300 text-sm">
+              <li>
+                <strong>Start:</strong> 09:15
+              </li>
+              <li>
+                <strong>End:</strong> 14:50
+              </li>
+              <li>
+                <strong>Duration:</strong> 5 hours, 35 minutes (335 minutes)
+              </li>
+            </ul>
+          </div>
+          <div className="bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-lg p-4 my-4 not-prose">
+            <p className="font-semibold mb-2 text-slate-900 dark:text-white">
+              Example 2: Crossing midnight
+            </p>
+            <ul className="space-y-1 text-slate-700 dark:text-slate-300 text-sm">
+              <li>
+                <strong>Start:</strong> Day 1 at 22:30
+              </li>
+              <li>
+                <strong>End:</strong> Day 2 at 01:15
+              </li>
+              <li>
+                <strong>Duration:</strong> 2 hours, 45 minutes (from 22:30 to midnight is 1h 30m; midnight
+                to 01:15 is 1h 15m)
+              </li>
+            </ul>
+            <p className="mt-3 text-sm text-slate-600 dark:text-slate-400">
+              Set the end date to the next day in Elapsed mode so the overnight span is counted correctly.
+            </p>
+          </div>
+          <div className="bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-lg p-4 my-4 not-prose">
+            <p className="font-semibold mb-2 text-slate-900 dark:text-white">
+              Example 3: Add / combine durations (video lengths)
             </p>
             <ul className="space-y-1 text-slate-700 dark:text-slate-300 text-sm">
               <li>Clip A: 12 min 30 sec = 750 seconds</li>
@@ -374,40 +469,52 @@ export default function DurationCalculatorPage() {
               </li>
             </ul>
           </div>
-
-          <h3 className="text-xl font-semibold mt-6 mb-3">Worked example (elapsed)</h3>
-          <div className="bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-lg p-4 my-4">
-            <p className="font-semibold mb-2">Example: Project Duration (illustrative)</p>
-            <ul className="space-y-1 text-slate-700 dark:text-slate-300">
+          <div className="bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-lg p-4 my-4 not-prose">
+            <p className="font-semibold mb-2 text-slate-900 dark:text-white">
+              Example 4: Add hours and minutes by hand
+            </p>
+            <ul className="space-y-1 text-slate-700 dark:text-slate-300 text-sm">
+              <li>3h 45m + 2h 30m → hours 5, minutes 75</li>
               <li>
-                <strong>Start:</strong> Nov 1, 2026 at 09:00
-              </li>
-              <li>
-                <strong>End:</strong> Nov 22, 2026 at 17:30
-              </li>
-              <li>
-                <strong>Duration:</strong> 21 days, 8 hours, 30 minutes
+                Carry 60 minutes → <strong>6 hours, 15 minutes</strong>
               </li>
             </ul>
           </div>
 
+          <h3 className="text-xl font-semibold mt-6 mb-3">Edge cases</h3>
+          <ul className="space-y-2 text-slate-600 dark:text-slate-300">
+            <li>
+              <strong>Crossing midnight:</strong> Always set the correct end date; same-day clock
+              subtraction fails when the end is after 00:00.
+            </li>
+            <li>
+              <strong>End before start:</strong> Elapsed mode needs end ≥ start; swap the times or
+              fix the date.
+            </li>
+            <li>
+              <strong>DST:</strong> Elapsed mode uses browser calendar math (DST transitions in your
+              zone). Combine mode is pure arithmetic on hours/minutes/seconds.
+            </li>
+            <li>
+              <strong>Minutes ≥ 60 in a row:</strong> Enter them anyway—combine mode totals in
+              seconds and formats the carry for you.
+            </li>
+          </ul>
+
           <h3 className="text-xl font-semibold mt-6 mb-3">Common use cases</h3>
           <ul className="space-y-2 text-slate-600 dark:text-slate-300">
             <li>
-              <strong>Time period / scheduling:</strong> Length of a project phase or event window
+              <strong>Hours and minutes calculator:</strong> Sum shifts, study blocks, or workout
+              segments
             </li>
             <li>
-              <strong>Elapsed time tracking:</strong> Work hours or billable blocks between punch-in
-              and punch-out
+              <strong>Elapsed time / duration:</strong> Project windows, billable blocks, event length
             </li>
             <li>
               <strong>Video duration:</strong> Sum clip lengths before publishing
             </li>
             <li>
-              <strong>Test duration:</strong> Add section times for exams or performance tests
-            </li>
-            <li>
-              <strong>Personal:</strong> Exercise, travel, or study session totals
+              <strong>Overnight work:</strong> Night shifts that cross midnight
             </li>
           </ul>
         </div>
@@ -415,74 +522,34 @@ export default function DurationCalculatorPage() {
         {/* FAQ Section */}
         <div className="mt-12 space-y-6">
           <h2 className="text-2xl font-bold">Frequently Asked Questions</h2>
-
           <div className="space-y-4">
-            <details className="group bg-slate-50 dark:bg-slate-900/40 rounded-lg p-4 border border-slate-200 dark:border-slate-700">
-              <summary className="font-semibold cursor-pointer text-slate-900 dark:text-white">
-                What is the difference between elapsed time and combining durations?
-              </summary>
-              <p className="mt-3 text-slate-600 dark:text-slate-300">
-                Elapsed time needs a start and end clock time. Combining durations adds lengths you
-                already know (for example three video clips) without needing wall-clock start/end.
-              </p>
-            </details>
-
-            <details className="group bg-slate-50 dark:bg-slate-900/40 rounded-lg p-4 border border-slate-200 dark:border-slate-700">
-              <summary className="font-semibold cursor-pointer text-slate-900 dark:text-white">
-                How do I calculate duration across different time zones?
-              </summary>
-              <p className="mt-3 text-slate-600 dark:text-slate-300">
-                The elapsed mode uses your local time zone. Convert one of the times to your local
-                zone first, or enter the wall-clock times you actually experienced if you want local
-                elapsed time.
-              </p>
-            </details>
-
-            <details className="group bg-slate-50 dark:bg-slate-900/40 rounded-lg p-4 border border-slate-200 dark:border-slate-700">
-              <summary className="font-semibold cursor-pointer text-slate-900 dark:text-white">
-                Can I calculate duration for dates in the past?
-              </summary>
-              <p className="mt-3 text-slate-600 dark:text-slate-300">
-                Yes. Enter any valid start and end where end is after start—past or future.
-              </p>
-            </details>
-
-            <details className="group bg-slate-50 dark:bg-slate-900/40 rounded-lg p-4 border border-slate-200 dark:border-slate-700">
-              <summary className="font-semibold cursor-pointer text-slate-900 dark:text-white">
-                Does the calculator account for daylight saving time?
-              </summary>
-              <p className="mt-3 text-slate-600 dark:text-slate-300">
-                Yes for elapsed mode: browser date math accounts for DST transitions in your time
-                zone. Combined-duration mode is pure arithmetic on hours/minutes/seconds and does
-                not involve calendar DST.
-              </p>
-            </details>
-
-            <details className="group bg-slate-50 dark:bg-slate-900/40 rounded-lg p-4 border border-slate-200 dark:border-slate-700">
-              <summary className="font-semibold cursor-pointer text-slate-900 dark:text-white">
-                How accurate is the duration calculation?
-              </summary>
-              <p className="mt-3 text-slate-600 dark:text-slate-300">
-                Results are accurate to the second. Elapsed mode handles month lengths and leap
-                years via the system calendar.
-              </p>
-            </details>
+            {FAQ_ITEMS.map((item) => (
+              <details
+                key={item.q}
+                className="group bg-slate-50 dark:bg-slate-900/40 rounded-lg p-4 border border-slate-200 dark:border-slate-700"
+              >
+                <summary className="font-semibold cursor-pointer text-slate-900 dark:text-white">
+                  {item.q}
+                </summary>
+                <p className="mt-3 text-slate-600 dark:text-slate-300">{item.a}</p>
+              </details>
+            ))}
           </div>
         </div>
 
-        {/* Related Tools */}
+        {/* Related Tools & Guides */}
         <div className="mt-12 border-t border-slate-200 dark:border-slate-700 pt-8">
-          <h2 className="text-xl font-bold mb-4">Related Tools</h2>
+          <h2 className="text-xl font-bold mb-4">Related Tools &amp; Guides</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <Link
-              href="/countdown-timer-generator"
+              href="/timezone-meeting-planner"
               className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-cyan-500 dark:hover:border-cyan-500 transition-colors bg-white dark:bg-slate-800/50"
             >
               <h3 className="font-semibold text-slate-900 dark:text-white mb-1">
-                Countdown Timer Generator
+                Time Zone Meeting Planner
               </h3>
               <p className="text-sm text-slate-600 dark:text-slate-400">
-                Live countdown to any future date and time
+                Find overlapping hours across time zones
               </p>
             </Link>
             <Link
@@ -492,6 +559,17 @@ export default function DurationCalculatorPage() {
               <h3 className="font-semibold text-slate-900 dark:text-white mb-1">Age Calculator</h3>
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 Calculate exact age from date of birth
+              </p>
+            </Link>
+            <Link
+              href="/countdown-timer-generator"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-cyan-500 dark:hover:border-cyan-500 transition-colors bg-white dark:bg-slate-800/50"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">
+                Countdown Timer Generator
+              </h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Live countdown to any future date and time
               </p>
             </Link>
             <Link
@@ -505,15 +583,17 @@ export default function DurationCalculatorPage() {
                 Calculate total work hours for payroll or timesheets
               </p>
             </Link>
-            <Link
-              href="/pomodoro-timer"
-              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-cyan-500 dark:hover:border-cyan-500 transition-colors bg-white dark:bg-slate-800/50"
+            <a
+              href="/blog/how-to-add-and-subtract-time"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-cyan-500 dark:hover:border-cyan-500 transition-colors bg-white dark:bg-slate-800/50 sm:col-span-2"
             >
-              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">Pomodoro Timer</h3>
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">
+                Guide: How to Add and Subtract Time (Hours and Minutes)
+              </h3>
               <p className="text-sm text-slate-600 dark:text-slate-400">
-                Productivity timer with work and break intervals
+                Carrying, borrowing, crossing midnight, decimal hours, and worked examples
               </p>
-            </Link>
+            </a>
           </div>
         </div>
       </div>

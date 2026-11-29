@@ -169,8 +169,38 @@ const TOOL_MAP: Record<string, RelatedTool> = {
   },
   "time-calculator": {
     slug: "time-calculator",
-    title: "Time / Duration Calculator",
-    description: "Elapsed time, time periods, and combine durations"
+    title: "Time Calculator",
+    description: "Add and subtract hours and minutes, or calculate elapsed time / duration"
+  },
+  "timezone-meeting-planner": {
+    slug: "timezone-meeting-planner",
+    title: "Time Zone Meeting Planner",
+    description: "Find overlapping meeting hours across time zones"
+  },
+  "work-hours-calculator": {
+    slug: "work-hours-calculator",
+    title: "Work Hours Calculator",
+    description: "Calculate total work hours for payroll or timesheets"
+  },
+  share: {
+    slug: "share",
+    title: "Share Files Securely",
+    description: "Send files with a room code—no signup"
+  },
+  "secret-santa-generator": {
+    slug: "secret-santa-generator",
+    title: "Secret Santa Generator",
+    description: "Create Secret Santa assignments online"
+  },
+  "black-friday-discount-calculator": {
+    slug: "black-friday-discount-calculator",
+    title: "Black Friday Discount Calculator",
+    description: "Calculate percentage off and final price"
+  },
+  "2027-calendar": {
+    slug: "2027-calendar",
+    title: "2027 Calendar",
+    description: "Full year calendar for planning"
   },
 };
 
@@ -234,6 +264,62 @@ export async function getAllPostSlugs(): Promise<string[]> {
   }
 }
 
+export type RelatedGuide = {
+  slug: string;
+  title: string;
+  metaDescription: string | null;
+  category: string | null;
+};
+
+/** Other published posts for internal linking (same category first, then newest). */
+export async function getRelatedGuides(
+  slug: string,
+  category: string | null,
+  limit = 5
+): Promise<RelatedGuide[]> {
+  try {
+    const select = {
+      slug: true,
+      title: true,
+      metaDescription: true,
+      category: true,
+    } as const;
+
+    const sameCategory = category
+      ? await prisma.blogPost.findMany({
+          where: {
+            status: "PUBLISHED",
+            category,
+            NOT: { slug },
+          },
+          orderBy: { publishedAt: "desc" },
+          take: limit,
+          select,
+        })
+      : [];
+
+    if (sameCategory.length >= limit) {
+      return sameCategory.slice(0, limit);
+    }
+
+    const exclude = new Set([slug, ...sameCategory.map((p) => p.slug)]);
+    const fillers = await prisma.blogPost.findMany({
+      where: {
+        status: "PUBLISHED",
+        NOT: { slug: { in: Array.from(exclude) } },
+      },
+      orderBy: { publishedAt: "desc" },
+      take: limit - sameCategory.length,
+      select,
+    });
+
+    return [...sameCategory, ...fillers];
+  } catch (error) {
+    console.error("Error fetching related guides:", error);
+    return [];
+  }
+}
+
 export function parseRelatedTools(relatedToolsString: string | null): RelatedTool[] {
   if (!relatedToolsString) return [];
   
@@ -286,7 +372,7 @@ export function generateBlogPostMetadata(post: BlogPost): Metadata {
 export function generateBlogPostJsonLd(post: BlogPost) {
   return {
     "@context": "https://schema.org",
-    "@type": "BlogPosting",
+    "@type": ["Article", "BlogPosting"],
     headline: post.title,
     description: post.metaDescription || post.title,
     image: post.coverImage || undefined,

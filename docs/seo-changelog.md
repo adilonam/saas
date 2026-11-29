@@ -4,6 +4,57 @@ This file tracks SEO improvements and optimizations made to eprod.io.
 
 ---
 
+## 2026-11-29 - Time Calculator Intent, Countdown/Churn/pWin Polish & Blog Crawl Links
+
+Based on GSC domain property (last 28 days Oct 31–Nov 27, 2026): ~3 clicks / 2,965 impressions / avg pos 22.1. Closest page-1 opportunity: `/time-calculator` (~285 impr / pos ~10.5). Deep positions: countdown generator queries, churn improving, pWin very deep. None of the `/blog/*` guides indexed (mostly “Discovered – currently not indexed”); `/blog` indexed. Left leverage / resume / email subject alone (PR #33).
+
+### Time Calculator (`/time-calculator`)
+
+- Title/meta/H1 → **Time Calculator – Add & Subtract Hours and Minutes**
+- Keywords: time calculator, add and subtract time, hours and minutes calculator, elapsed time / duration
+- Expanded how-to: worked examples (same-day, midnight crossing, combine, hand add), edge cases, FAQ + FAQPage JSON-LD
+- Plain `<a href>` + Related guide card → `/blog/how-to-add-and-subtract-time`
+- Related tools: timezone meeting planner, age calculator, countdown generator, work hours
+
+### Countdown Generator (`/countdown-timer-generator`)
+
+- Title/H1 retargeted to **Countdown Generator – Online Countdown Maker** (queries: countdown generator, online countdown generator, countdown maker)
+- Intro + existing FAQ/FAQPage + guide link to `/blog/how-to-create-a-countdown-timer`
+
+### Churn Rate Calculator (`/churn-rate-calculator`)
+
+- Title/meta tightened for “churn rate calculator” / “churn calculator”
+- Intro plain link + existing FAQ schema + guide card to `/blog/how-to-calculate-churn-rate`
+
+### pWin Calculator (`/win-probability-calculator`)
+
+- Title/meta emphasize pWin + “how to calculate pWin”
+- New **How to Calculate pWin** section + FAQ item; guide link retained
+
+### Blog Crawlability
+
+- **Related Guides** section on every `/blog/[slug]` (3–5 other posts; same category first)
+- Tool→guide intro links on time, countdown, churn, pWin
+- Article + BlogPosting JSON-LD (`@type: ["Article","BlogPosting"]`) + BreadcrumbList (existing)
+- Sitemap continues to use post `updatedAt` as `lastModified`
+- Fixed duplicated brand: `/blog` title is now `Blog` (template adds `| eProd`)
+- `public/llms.txt` **Guides** section lists every blog URL with a one-line description; time calculator entry updated
+
+### New Blog Article
+
+- **How to Add and Subtract Time (Hours and Minutes)** → `/blog/how-to-add-and-subtract-time`
+- Carrying/borrowing, midnight, decimal hours, worked examples, mistakes, FAQ; CTAs to time calculator, timezone meeting planner, countdown generator, age calculator
+- Seed: `scripts/blog-add-subtract-time-article.json` + `seed-blog-posts.json`; TOOL_MAP extended
+
+### Content Guidelines Followed
+
+- Site remains fully free (no subscriptions / sign-in)
+- No invented statistics or user counts
+- Worked examples arithmetic verified
+- Leverage / resume bullet / email subject pages untouched
+
+---
+
 ## 2026-11-27 - Leverage Calculator Intent, Resume Bullets & Crawl Discovery
 
 Based on GSC domain property (last 28 days ~Oct 29–Nov 25). `/leverage-margin-calculator` led impressions among tool pages (~655 impr / pos ~36.6 / 0 clicks) for “leverage calculator” and related queries; `/ai-resume-bullet` (~200 impr / pos ~26.7) and `/ai-email-subject-line` (~112 impr / pos ~40) needed tighter title/meta alignment. Blog guides remained poorly indexed (discovered/unknown) despite `/blog` being indexed.

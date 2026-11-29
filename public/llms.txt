@@ -29,12 +29,12 @@ eProd is a comprehensive collection of free online utilities including:
 - Age Calculator: /age-calculator - Calculate age from birthdate
 - BMI Calculator: /bmi-calculator - Body Mass Index calculator
 - Compound Interest Calculator: /compound-interest-calculator
-- pWin / Win Probability Calculator: /win-probability-calculator - Proposal/bid pWin scorecard, win rate from record, odds-implied probability
+- pWin Calculator: /win-probability-calculator - How to calculate pWin for bids; scorecard, win rate from record, odds-implied probability
 - ROI Calculator: /roi-calculator
 - Leverage Calculator: /leverage-margin-calculator - Free leverage, margin & position size calculator (forex, CFD, crypto)
-- Churn Rate Calculator: /churn-rate-calculator - Customer/gym churn rate and optional revenue impact
-- Time Calculator: /time-calculator - Time period, elapsed time, and combine durations
-- Countdown Timer Generator: /countdown-timer-generator - Online countdown maker with shareable link and embed
+- Churn Rate Calculator: /churn-rate-calculator - Free churn rate calculator / churn calculator (customer or gym) with optional revenue impact
+- Time Calculator: /time-calculator - Add & subtract hours and minutes; elapsed time / duration calculator
+- Countdown Generator: /countdown-timer-generator - Online countdown generator / countdown maker with shareable link and embed
 - Christmas Countdown: /christmas-countdown
 - New Year Countdown: /new-year-countdown
 
@@ -102,20 +102,30 @@ Calculate ROI, analyze financial metrics, plan budgets, generate reports
 
 Most tools work entirely in the browser. Core tools and listed AI generators do not require signup.
 
-## Blog
+## Guides
 
-Visit our productivity blog at /blog for tips, guides, and tutorials on:
-- Productivity techniques and workflows
-- How to use specific tools effectively
-- PDF management best practices
-- Calculator guides and examples
-- AI tool tutorials
-- Business metrics and analytics guides
-- How to calculate leverage in trading: /blog/how-to-calculate-leverage-in-trading
-- How to calculate churn rate: /blog/how-to-calculate-churn-rate
-- How to calculate pWin for bids and proposals: /blog/how-to-calculate-pwin-for-bids-and-proposals
-- How to create a countdown timer: /blog/how-to-create-a-countdown-timer
-- How to write resume bullet points: /blog/how-to-write-resume-bullet-points
+- How to Add and Subtract Time (Hours and Minutes): /blog/how-to-add-and-subtract-time — Learn how to add and subtract time in hours and minutes—carrying, borrowing, crossing midnight, decimal hours, and worked examples. Free time calculator linked
+- How to Write Resume Bullet Points (Formula + Examples): /blog/how-to-write-resume-bullet-points — Learn how to write resume bullet points with a clear formula, illustrative before/after examples, tips by role, and FAQ—plus a free AI resume bullet point generator
+- How to Create a Countdown Timer (for a Website, Event or Launch): /blog/how-to-create-a-countdown-timer — Practical steps to create a free countdown timer for a website, event, or launch—shareable link, embed tips, and FAQ. No signup required
+- How to Calculate pWin (Probability of Win) for Bids and Proposals: /blog/how-to-calculate-pwin-for-bids-and-proposals — Learn how to calculate pWin for bids and proposals with a weighted scorecard, an illustrative example, and bid/no-bid tips—plus a free pWin calculator
+- How to Calculate Leverage in Trading (Formula, Margin & Examples): /blog/how-to-calculate-leverage-in-trading — Learn how to calculate leverage and margin in trading with clear formulas and worked examples. Covers profit on margin, CFDs, and portfolio exposure—plus a free calculator
+- How to Calculate Churn Rate: Formula, Examples & Free Calculator: /blog/how-to-calculate-churn-rate — Learn how to calculate customer churn rate with step-by-step examples. Includes churn rate formula, worked examples, and tips to reduce churn for SaaS, gyms, and subscription businesses
+- 2027 Calendar: Full Year View with Holidays: /blog/2027-calendar-guide — View complete 2027 calendar with all 12 months. Track holidays, plan events, and see the full year at a glance. Free printable calendar
+- Black Friday Calculator: Calculate Sale Discounts Instantly: /blog/black-friday-discount-calculator — Free Black Friday discount calculator. Calculate percentage off, final price, and savings instantly. Compare deals and maximize your holiday shopping budget
+- New Year Countdown: Track Time Until 2027: /blog/new-year-countdown-timer — Free New Year countdown to January 1st, 2027. Live timer showing days, hours, minutes, and seconds. Plan your celebrations and resolutions
+- Christmas Countdown: Track Days Until Christmas 2026: /blog/christmas-countdown-timer — Free Christmas countdown showing days, hours, minutes, and seconds until Christmas. Live timer for December 25th. Track the holiday season
+- How to Organize Secret Santa: Complete Generator Guide: /blog/secret-santa-generator-guide — Learn how to organize Secret Santa with our free generator. Create assignments, add exclusions, and share results instantly. Perfect for families and teams
+- How to Send Files Between Devices Without Signing Up: /blog/how-to-send-files-without-signing-up — Learn how to share files securely between devices using room codes and QR codes. End-to-end encrypted, no signup required. Free and instant
+- Free Online Productivity Tools: Complete Guide for 2026: /blog/productivity-tools-guide — Discover the best free online productivity tools for 2026. Complete guide to calculators, PDF tools, generators, and more to boost your efficiency
+- AI Writing Tools Guide: Boost Productivity in 2026: /blog/ai-writing-tools-guide — Discover how AI writing tools can boost your productivity. Learn about email subject lines, resume bullets, and content generation with free AI tools
+- How to Merge PDF Files: Complete Guide (Free Methods): /blog/merge-pdf-files-guide — Learn how to combine multiple PDF files into one document. Free methods for desktop, mobile, and online. No software installation required
+- How to Calculate Age Accurately (Days, Months & Years): /blog/calculate-age-accurately — Learn how to calculate exact age in years, months, and days. Includes leap years, time zones, and practical examples for all age calculation scenarios
+- How to Sign PDF Documents Online (Free & Secure): /blog/how-to-sign-pdf-documents — Learn how to digitally sign PDF documents online for free. Secure, legal, and works on any device. No software installation required
+- YouTube Title Length: Complete Guide for 2026: /blog/youtube-title-length-guide — Learn the optimal YouTube title length, character limits, and best practices to maximize views and engagement in 2026
+- Writing Effective Acceptance Criteria: Complete Guide: /blog/acceptance-criteria-guide — Learn how to write clear, testable acceptance criteria for user stories. Includes templates, examples, and best practices for agile teams
+
+Also browse /blog for the full index.
+
 
 ## Contact
 

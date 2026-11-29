@@ -29,7 +29,7 @@ const TOOL_CATEGORIES = {
     { path: "discount-calculator", title: "Discount Calculator" },
     { path: "black-friday-discount-calculator", title: "Black Friday Calculator" },
     { path: "tip-split-calculator", title: "Tip Split Calculator" },
-    { path: "time-calculator", title: "Time Period & Duration" },
+    { path: "time-calculator", title: "Time Calculator" },
     { path: "win-probability-calculator", title: "pWin / Win Probability" },
     { path: "calorie-calculator", title: "Calorie Calculator" },
     { path: "probability-calculator", title: "Probability" },

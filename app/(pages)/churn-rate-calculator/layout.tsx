@@ -1,9 +1,9 @@
 import { generateToolMetadata, generateJsonLd } from "@/lib/metadata-utils";
 import { Metadata } from "next";
 
-const toolName = "Churn Rate Calculator – Free Churn Calculator";
+const toolName = "Churn Rate Calculator – Free Online Churn Calculator";
 const toolDescription =
-  "Free churn rate calculator and churn calculator. Measure customer or membership churn, estimate churn impact on revenue, and see retention—works for SaaS, gyms, and subscriptions. No signup.";
+  "Free churn rate calculator (churn calculator) for customer or gym membership churn. Estimate customers lost, retention, and optional revenue impact—no signup.";
 const toolPath = "/churn-rate-calculator";
 
 export const metadata: Metadata = generateToolMetadata({

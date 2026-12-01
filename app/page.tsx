@@ -3,7 +3,8 @@ import HomePage from "components/HomePage";
 import { getPublishedPosts } from "lib/blog-utils";
 
 export default async function Page() {
-  const { posts } = await getPublishedPosts(1, 6);
+  // Link every published guide from the homepage for crawl discovery (1 click).
+  const { posts } = await getPublishedPosts(1, 100);
   const guides = posts.map((p) => ({
     slug: p.slug,
     title: p.title,

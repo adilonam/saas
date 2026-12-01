@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   keywords: "productivity blog, productivity tips, PDF tools guide, calculator tutorials, free online tools",
   alternates: {
     canonical: "https://www.eprod.io/blog",
+    types: {
+      "application/rss+xml": "https://www.eprod.io/blog/rss.xml",
+    },
   },
   openGraph: {
     title: "Blog | eProd",

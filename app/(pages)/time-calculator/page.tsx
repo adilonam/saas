@@ -585,13 +585,24 @@ export default function DurationCalculatorPage() {
             </Link>
             <a
               href="/blog/how-to-add-and-subtract-time"
-              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-cyan-500 dark:hover:border-cyan-500 transition-colors bg-white dark:bg-slate-800/50 sm:col-span-2"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-cyan-500 dark:hover:border-cyan-500 transition-colors bg-white dark:bg-slate-800/50"
             >
               <h3 className="font-semibold text-slate-900 dark:text-white mb-1">
-                Guide: How to Add and Subtract Time (Hours and Minutes)
+                Guide: How to Add and Subtract Time
               </h3>
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 Carrying, borrowing, crossing midnight, decimal hours, and worked examples
+              </p>
+            </a>
+            <a
+              href="/blog/how-to-schedule-meetings-across-time-zones"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-cyan-500 dark:hover:border-cyan-500 transition-colors bg-white dark:bg-slate-800/50"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">
+                Guide: Schedule Meetings Across Time Zones
+              </h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Find overlap hours, avoid DST mistakes, and plan fair rotating slots
               </p>
             </a>
           </div>

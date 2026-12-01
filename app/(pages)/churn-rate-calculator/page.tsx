@@ -392,12 +392,12 @@ export default function ChurnRateCalculatorPage() {
               </p>
             </Link>
             <Link
-              href="/mrr-calculator"
+              href="/saas-pricing-simulator"
               className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-rose-500 dark:hover:border-rose-500 transition-colors bg-white dark:bg-slate-800/50"
             >
-              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">MRR Calculator</h3>
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">SaaS Pricing Simulator</h3>
               <p className="text-sm text-slate-600 dark:text-slate-400">
-                Calculate monthly recurring revenue metrics
+                Model pricing tiers alongside retention assumptions
               </p>
             </Link>
             <a

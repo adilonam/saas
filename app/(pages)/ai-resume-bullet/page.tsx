@@ -217,6 +217,28 @@ export default function AIResumeBulletPage() {
                 production defects before release windows.
               </p>
             </div>
+            <div>
+              <p className="font-semibold text-slate-900 dark:text-white mb-1">Weak</p>
+              <p className="text-sm text-slate-700 dark:text-slate-300">
+                Worked on customer onboarding and answered support tickets.
+              </p>
+              <p className="font-semibold text-slate-900 dark:text-white mt-3 mb-1">Stronger (illustrative rewrite)</p>
+              <p className="text-sm text-slate-700 dark:text-slate-300">
+                Owned first-week onboarding checklists for new accounts; resolved support tickets and
+                documented recurring issues for the product team.
+              </p>
+            </div>
+            <div>
+              <p className="font-semibold text-slate-900 dark:text-white mb-1">Weak</p>
+              <p className="text-sm text-slate-700 dark:text-slate-300">
+                Assisted with monthly financial reports.
+              </p>
+              <p className="font-semibold text-slate-900 dark:text-white mt-3 mb-1">Stronger (illustrative rewrite)</p>
+              <p className="text-sm text-slate-700 dark:text-slate-300">
+                Prepared monthly financial report drafts in spreadsheets; reconciled line items with
+                accounting and flagged variances for review.
+              </p>
+            </div>
             <p className="text-xs text-slate-500 dark:text-slate-400">
               Illustrative only—replace with your real scope and metrics. Do not invent percentages or revenue.
             </p>

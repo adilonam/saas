@@ -213,7 +213,7 @@ export default function AIEmailSubjectLinePage() {
         </div>
 
         <div className="mt-12 border-t border-slate-200 dark:border-slate-700 pt-8">
-          <h2 className="text-xl font-bold mb-4">Related Tools</h2>
+          <h2 className="text-xl font-bold mb-4">Related Tools &amp; Guides</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <Link
               href="/ai-cold-outreach"
@@ -228,7 +228,7 @@ export default function AIEmailSubjectLinePage() {
               href="/ai-resume-bullet"
               className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-indigo-500 dark:hover:border-indigo-500 transition-colors bg-white dark:bg-slate-800/50"
             >
-              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">AI Resume Bullet Generator</h3>
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">Resume Bullet Point Generator</h3>
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 Turn experience notes into resume bullets
               </p>
@@ -251,6 +251,17 @@ export default function AIEmailSubjectLinePage() {
                 Check titles against YouTube&apos;s character limit
               </p>
             </Link>
+            <a
+              href="/blog/ai-writing-tools-guide"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-indigo-500 dark:hover:border-indigo-500 transition-colors bg-white dark:bg-slate-800/50 sm:col-span-2"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">
+                Guide: AI Writing Tools
+              </h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Subject lines, resume bullets, and other free AI writing workflows on eProd
+              </p>
+            </a>
           </div>
         </div>
       </div>

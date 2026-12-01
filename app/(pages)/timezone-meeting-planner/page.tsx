@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { GlobeAltIcon, PlusIcon, TrashIcon } from "@heroicons/react/24/outline";
+import Link from "next/link";
 
 const COMMON_ZONES: { value: string; label: string }[] = [
   { value: "America/New_York", label: "New York" },
@@ -16,6 +17,29 @@ const COMMON_ZONES: { value: string; label: string }[] = [
   { value: "Asia/Singapore", label: "Singapore" },
   { value: "Australia/Sydney", label: "Sydney" },
   { value: "UTC", label: "UTC" },
+];
+
+const FAQ_ITEMS = [
+  {
+    q: "How do I schedule a meeting across time zones with this planner?",
+    a: "Enter the proposed date and your local start time, add each participant’s time zone, then click Show times. You will see the same absolute moment in every zone—check that each local clock falls inside a reasonable work window before sending the invite.",
+  },
+  {
+    q: "What is the best time for a meeting across time zones?",
+    a: "The best time is the fairest overlap for your specific zones and date. Convert each person’s availability to a shared reference (often UTC), find the intersection, then confirm local clocks. When overlap is thin, shorten the meeting or rotate who takes the early or late slot.",
+  },
+  {
+    q: "Why should I use IANA zone names instead of EST or CST?",
+    a: "Abbreviations collide (CST can mean different regions) and daylight saving changes labels. IANA IDs such as America/New_York or Asia/Kolkata stay unambiguous across seasons.",
+  },
+  {
+    q: "How do daylight saving changes affect meeting planning?",
+    a: "Relative offsets shift on transition dates, and some regions never observe daylight saving. Always verify the exact calendar date in this planner rather than reusing last month’s mental offset—especially for recurring invites.",
+  },
+  {
+    q: "Is this time zone meeting planner free?",
+    a: "Yes. It runs in your browser with no signup or payment.",
+  },
 ];
 
 function formatInZone(zone: string, date: Date): string {
@@ -31,12 +55,31 @@ function formatInZone(zone: string, date: Date): string {
   }
 }
 
+function formatDateInZone(zone: string, date: Date): string {
+  try {
+    return date.toLocaleDateString("en-US", {
+      timeZone: zone,
+      weekday: "short",
+      month: "short",
+      day: "numeric",
+    });
+  } catch {
+    return "—";
+  }
+}
+
 export default function TimezoneMeetingPlannerPage() {
   const [zones, setZones] = useState<string[]>(["America/New_York", "Europe/London"]);
   const [localTime, setLocalTime] = useState("09:00");
   const [localDate, setLocalDate] = useState(() => {
     const d = new Date();
-    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+    return (
+      d.getFullYear() +
+      "-" +
+      String(d.getMonth() + 1).padStart(2, "0") +
+      "-" +
+      String(d.getDate()).padStart(2, "0")
+    );
   });
   const [resultUnlocked, setResultUnlocked] = useState(false);
 
@@ -61,17 +104,50 @@ export default function TimezoneMeetingPlannerPage() {
 
   return (
     <DashboardLayout>
-      <div className="mx-auto max-w-2xl space-y-6">
-        <div>
-          <h1 className="text-2xl font-semibold text-foreground">
-            Time Zone Meeting Planner
-          </h1>
-          <p className="mt-1 text-muted-foreground">
-            Enter a meeting time and time zones to see the same moment everywhere.
-          </p>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: FAQ_ITEMS.map((item) => ({
+              "@type": "Question",
+              name: item.q,
+              acceptedAnswer: { "@type": "Answer", text: item.a },
+            })),
+          }),
+        }}
+      />
+
+      <div className="mx-auto max-w-4xl space-y-6">
+        <div className="flex items-center gap-3 mb-2">
+          <div className="size-12 rounded-2xl bg-sky-100 dark:bg-sky-900/30 flex items-center justify-center text-sky-600">
+            <GlobeAltIcon className="size-7" />
+          </div>
+          <div>
+            <h1 className="text-2xl font-bold tracking-tight">
+              Time Zone Meeting Planner
+            </h1>
+            <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
+              Free planner to schedule meetings across time zones—see every local clock for one moment.
+            </p>
+          </div>
         </div>
 
-        <div className="space-y-4 rounded-xl border border-input bg-card p-6">
+        <p className="text-slate-600 dark:text-slate-300 text-sm sm:text-base">
+          Use this free <strong>time zone meeting planner</strong> to convert one proposed meeting time
+          into each participant’s local date and clock. For a full walkthrough of overlap hours, UTC as a
+          reference, and daylight saving pitfalls, read{" "}
+          <a
+            href="/blog/how-to-schedule-meetings-across-time-zones"
+            className="text-sky-600 dark:text-sky-400 underline underline-offset-2 hover:text-sky-700"
+          >
+            how to schedule meetings across time zones
+          </a>
+          .
+        </p>
+
+        <div className="space-y-4 rounded-3xl border border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40 p-6 sm:p-8">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="space-y-2">
               <Label htmlFor="local-date">Date</Label>
@@ -144,14 +220,123 @@ export default function TimezoneMeetingPlannerPage() {
             </h2>
             <ul className="space-y-2">
               {zones.map((zone) => (
-                <li key={zone} className="flex justify-between text-sm">
+                <li key={zone} className="flex justify-between gap-4 text-sm">
                   <span className="text-muted-foreground">{zone}</span>
-                  <span className="font-medium">{formatInZone(zone, baseDate)}</span>
+                  <span className="font-medium text-right">
+                    {formatDateInZone(zone, baseDate)} · {formatInZone(zone, baseDate)}
+                  </span>
                 </li>
               ))}
             </ul>
           </div>
         )}
+
+        <div className="mt-12 prose prose-slate dark:prose-invert max-w-none">
+          <h2 className="text-2xl font-bold mb-4">How to Schedule a Meeting Across Time Zones</h2>
+          <p className="text-slate-600 dark:text-slate-300">
+            A reliable approach is to treat the meeting as one absolute moment, then check each local
+            clock. This free <strong>time zone meeting planner</strong> does that conversion so you can
+            judge whether a candidate time is a fair overlap before you send invites.
+          </p>
+
+          <h3 className="text-xl font-semibold mt-6 mb-3">Steps</h3>
+          <ol className="list-decimal pl-5 space-y-2 text-slate-600 dark:text-slate-300">
+            <li>Pick a date and a proposed local start time.</li>
+            <li>Add every participant’s IANA time zone (prefer zone IDs over EST/CST abbreviations).</li>
+            <li>Show times and read each local date and clock for the same moment.</li>
+            <li>Nudge the start until every zone lands in a reasonable work window—or decide to rotate, shorten, or go async.</li>
+          </ol>
+
+          <h3 className="text-xl font-semibold mt-6 mb-3">Illustrative example</h3>
+          <div className="bg-sky-50 dark:bg-sky-900/20 border border-sky-200 dark:border-sky-800 rounded-lg p-4 my-4 not-prose">
+            <p className="font-semibold mb-2">Example: New York + London + Tokyo sync</p>
+            <p className="text-sm text-slate-700 dark:text-slate-300 mb-2">
+              Suppose you propose a late New York morning. London may see late afternoon, while Tokyo may
+              see evening on the same calendar date—or the next morning depending on the exact hour.
+              Always verify the <strong>date line</strong> in the results, not only the clock face.
+            </p>
+            <p className="text-xs text-slate-500 dark:text-slate-400">
+              Illustrative only—offsets change with daylight saving and local rules.
+            </p>
+          </div>
+
+          <h3 className="text-xl font-semibold mt-6 mb-3">Daylight saving and UTC</h3>
+          <p className="text-slate-600 dark:text-slate-300">
+            Memorized offsets break around daylight saving transitions and for regions that never change
+            clocks. Re-check the exact meeting date here, and consider negotiating in UTC when chat
+            threads get ambiguous—then convert back to local times for the invite.
+          </p>
+        </div>
+
+        <div className="mt-12 space-y-6">
+          <h2 className="text-2xl font-bold">Frequently Asked Questions</h2>
+          <div className="space-y-4">
+            {FAQ_ITEMS.map((item) => (
+              <details
+                key={item.q}
+                className="group bg-slate-50 dark:bg-slate-900/40 rounded-lg p-4 border border-slate-200 dark:border-slate-700"
+              >
+                <summary className="font-semibold cursor-pointer text-slate-900 dark:text-white">
+                  {item.q}
+                </summary>
+                <p className="mt-3 text-slate-600 dark:text-slate-300">{item.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+
+        <div className="mt-12 border-t border-slate-200 dark:border-slate-700 pt-8">
+          <h2 className="text-xl font-bold mb-4">Related Tools &amp; Guides</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <Link
+              href="/time-calculator"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-sky-500 dark:hover:border-sky-500 transition-colors bg-white dark:bg-slate-800/50"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">Time Calculator</h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Add or subtract hours and minutes; calculate elapsed duration
+              </p>
+            </Link>
+            <Link
+              href="/work-hours-calculator"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-sky-500 dark:hover:border-sky-500 transition-colors bg-white dark:bg-slate-800/50"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">Work Hours Calculator</h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Total work hours for timesheets and payroll-style spans
+              </p>
+            </Link>
+            <Link
+              href="/timezone-overlap-checker"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-sky-500 dark:hover:border-sky-500 transition-colors bg-white dark:bg-slate-800/50"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">Timezone Overlap Checker</h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Compare zones when hunting for workable overlap windows
+              </p>
+            </Link>
+            <Link
+              href="/countdown-timer-generator"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-sky-500 dark:hover:border-sky-500 transition-colors bg-white dark:bg-slate-800/50"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">Countdown Timer Generator</h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Create a shareable countdown to a launch or event
+              </p>
+            </Link>
+            <a
+              href="/blog/how-to-schedule-meetings-across-time-zones"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-sky-500 dark:hover:border-sky-500 transition-colors bg-white dark:bg-slate-800/50 sm:col-span-2"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">
+                Guide: How to Schedule Meetings Across Time Zones
+              </h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Overlap hours, UTC reference, daylight saving pitfalls, and fair rotation tips
+              </p>
+            </a>
+          </div>
+        </div>
       </div>
     </DashboardLayout>
   );

@@ -181,7 +181,7 @@ export default function ImprovedHomeDashboard({
         </div>
       </section>
 
-      {/* Guides – latest published blog posts (SSR links for crawlability) */}
+      {/* Guides – all published blog posts (plain <a href> for crawlability) */}
       {guides.length > 0 && (
         <section id="guides" className="py-8 border-b border-gray-200 dark:border-gray-800">
           <div className="container mx-auto px-4">
@@ -193,11 +193,11 @@ export default function ImprovedHomeDashboard({
                 href="/blog"
                 className="text-sm font-medium text-blue-600 dark:text-blue-400 hover:underline"
               >
-                View all guides →
+                Blog index &amp; RSS →
               </a>
             </div>
             <p className="text-sm text-gray-600 dark:text-gray-400 mb-4 max-w-2xl">
-              Practical how-tos for calculators and productivity workflows—linked from related tools.
+              All published how-tos for calculators and productivity workflows—each guide is one click from home.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4">
               {guides.map((guide) => (

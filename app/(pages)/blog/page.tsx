@@ -1,5 +1,3 @@
-import { Suspense } from "react";
-import Link from "next/link";
 import { getPublishedPosts } from "lib/blog-utils";
 import UnifiedLayout from "components/UnifiedLayout";
 import { CalendarIcon, TagIcon } from "@heroicons/react/24/outline";
@@ -13,13 +11,13 @@ interface PageProps {
 export default async function BlogPage(props: PageProps) {
   const searchParams = await props.searchParams;
   const page = Number(searchParams.page) || 1;
-  // Show enough posts that every published article appears on page 1 for crawlability
-  const { posts, totalPages, totalPosts } = await getPublishedPosts(page, 24);
+  // Page size high enough that every published article appears with plain <a href> links
+  // in the initial HTML (no JS-only pagination required for discovery).
+  const { posts, totalPages, totalPosts } = await getPublishedPosts(page, 100);
 
   return (
     <UnifiedLayout>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        {/* Header */}
         <div className="mb-12 text-center">
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
             Productivity Blog
@@ -29,10 +27,16 @@ export default async function BlogPage(props: PageProps) {
           </p>
           <p className="text-sm text-muted-foreground mt-2">
             {totalPosts} {totalPosts === 1 ? "article" : "articles"}
+            {" · "}
+            <a
+              href="/blog/rss.xml"
+              className="underline underline-offset-2 hover:text-foreground"
+            >
+              RSS feed
+            </a>
           </p>
         </div>
 
-        {/* Posts Grid */}
         {posts.length === 0 ? (
           <div className="text-center py-12">
             <p className="text-muted-foreground">No articles published yet. Check back soon!</p>
@@ -41,10 +45,10 @@ export default async function BlogPage(props: PageProps) {
           <>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
               {posts.map((post) => (
-                <Link
+                <a
                   key={post.id}
                   href={`/blog/${post.slug}`}
-                  className="group border rounded-lg overflow-hidden hover:shadow-lg transition-all duration-200 hover:scale-[1.02] bg-card"
+                  className="group border rounded-lg overflow-hidden hover:shadow-lg transition-all duration-200 hover:scale-[1.02] bg-card block"
                 >
                   {post.coverImage && (
                     <div className="aspect-video bg-muted overflow-hidden">
@@ -85,31 +89,30 @@ export default async function BlogPage(props: PageProps) {
                       )}
                     </div>
                   </div>
-                </Link>
+                </a>
               ))}
             </div>
 
-            {/* Pagination */}
             {totalPages > 1 && (
               <div className="flex justify-center gap-2">
                 {page > 1 && (
-                  <Link
+                  <a
                     href={`/blog?page=${page - 1}`}
                     className="px-4 py-2 border rounded-md hover:bg-muted transition-colors"
                   >
                     Previous
-                  </Link>
+                  </a>
                 )}
                 <div className="px-4 py-2 border rounded-md bg-muted">
                   Page {page} of {totalPages}
                 </div>
                 {page < totalPages && (
-                  <Link
+                  <a
                     href={`/blog?page=${page + 1}`}
                     className="px-4 py-2 border rounded-md hover:bg-muted transition-colors"
                   >
                     Next
-                  </Link>
+                  </a>
                 )}
               </div>
             )}

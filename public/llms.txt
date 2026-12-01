@@ -16,6 +16,11 @@ eProd is a comprehensive collection of free online utilities including:
 - Business tools (ROI calculators, marketing analytics)
 - Trading tools (position sizing, risk calculators, backtesting)
 
+## Feeds
+
+- Blog RSS: /blog/rss.xml — published guides from the eProd blog (DB-backed)
+- Blog index: /blog
+
 ## Top Tools
 
 ### PDF Tools
@@ -31,10 +36,12 @@ eProd is a comprehensive collection of free online utilities including:
 - Compound Interest Calculator: /compound-interest-calculator
 - pWin Calculator: /win-probability-calculator - How to calculate pWin for bids; scorecard, win rate from record, odds-implied probability
 - ROI Calculator: /roi-calculator
-- Leverage Calculator: /leverage-margin-calculator - Free leverage, margin & position size calculator (forex, CFD, crypto)
+- Leverage Calculator: /leverage-margin-calculator - Free leverage calculator / leverage trading calculator / stock leverage calculator (forex, CFD, crypto, stocks)
 - Churn Rate Calculator: /churn-rate-calculator - Free churn rate calculator / churn calculator (customer or gym) with optional revenue impact
 - Time Calculator: /time-calculator - Add & subtract hours and minutes; elapsed time / duration calculator
 - Countdown Generator: /countdown-timer-generator - Online countdown generator / countdown maker with shareable link and embed
+- Time Zone Meeting Planner: /timezone-meeting-planner - Schedule meetings across time zones; see every local clock for one moment
+- Work Hours Calculator: /work-hours-calculator - Total work hours for timesheets
 - Christmas Countdown: /christmas-countdown
 - New Year Countdown: /new-year-countdown
 
@@ -104,6 +111,7 @@ Most tools work entirely in the browser. Core tools and listed AI generators do 
 
 ## Guides
 
+- How to Schedule Meetings Across Time Zones: /blog/how-to-schedule-meetings-across-time-zones — Find overlap hours, use UTC as a reference, avoid daylight saving mistakes, and plan fair rotating slots—with a free time zone meeting planner
 - How to Add and Subtract Time (Hours and Minutes): /blog/how-to-add-and-subtract-time — Learn how to add and subtract time in hours and minutes—carrying, borrowing, crossing midnight, decimal hours, and worked examples. Free time calculator linked
 - How to Write Resume Bullet Points (Formula + Examples): /blog/how-to-write-resume-bullet-points — Learn how to write resume bullet points with a clear formula, illustrative before/after examples, tips by role, and FAQ—plus a free AI resume bullet point generator
 - How to Create a Countdown Timer (for a Website, Event or Launch): /blog/how-to-create-a-countdown-timer — Practical steps to create a free countdown timer for a website, event, or launch—shareable link, embed tips, and FAQ. No signup required
@@ -124,11 +132,12 @@ Most tools work entirely in the browser. Core tools and listed AI generators do 
 - YouTube Title Length: Complete Guide for 2026: /blog/youtube-title-length-guide — Learn the optimal YouTube title length, character limits, and best practices to maximize views and engagement in 2026
 - Writing Effective Acceptance Criteria: Complete Guide: /blog/acceptance-criteria-guide — Learn how to write clear, testable acceptance criteria for user stories. Includes templates, examples, and best practices for agile teams
 
-Also browse /blog for the full index.
+Also browse /blog for the full index and /blog/rss.xml for the RSS feed.
 
 
 ## Contact
 
 Website: https://www.eprod.io
 Blog: https://www.eprod.io/blog
+RSS: https://www.eprod.io/blog/rss.xml
 Support available through website contact form

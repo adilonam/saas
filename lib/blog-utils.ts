@@ -177,6 +177,11 @@ const TOOL_MAP: Record<string, RelatedTool> = {
     title: "Time Zone Meeting Planner",
     description: "Find overlapping meeting hours across time zones"
   },
+  "timezone-overlap-checker": {
+    slug: "timezone-overlap-checker",
+    title: "Timezone Overlap Checker",
+    description: "Compare time zones to spot workable overlap windows"
+  },
   "work-hours-calculator": {
     slug: "work-hours-calculator",
     title: "Work Hours Calculator",

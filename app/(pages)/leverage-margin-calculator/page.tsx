@@ -49,6 +49,10 @@ export default function LeverageMarginCalculatorPage() {
       a: "Yes for a first-pass estimate: enter notional position value and leverage (or back into the ratio from margin). CFD and forex margin schedules differ by instrument and broker—confirm with your platform.",
     },
     {
+      q: "Can I use this as a stock leverage calculator?",
+      a: "Yes as a margin-ratio check: treat the stock position’s market value as position value and divide by the cash (margin) you post. Regulated stock margin rates, maintenance margin, and “Reg T”-style rules vary by broker and country—this tool does not replace those account rules.",
+    },
+    {
       q: "Is this leverage calculator free?",
       a: "Yes. It runs in your browser with no signup or payment. Pair it with our position size and risk tools when sizing trades.",
     },
@@ -84,15 +88,16 @@ export default function LeverageMarginCalculatorPage() {
               Leverage Calculator
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free leverage, margin &amp; position size calculator for forex, CFDs, and crypto. No signup.
+              Free leverage trading calculator—margin &amp; position size for forex, CFDs, crypto, and stocks. No signup.
             </p>
           </div>
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Use this free <strong>leverage calculator</strong> to find required margin from position size and
-          leverage, or to understand the leverage ratio behind a trade. For a full walkthrough of the
-          formulas, see{" "}
+          Use this free <strong>leverage calculator</strong> to <strong>calculate leverage</strong>, required
+          margin, and position value for a <strong>leverage trading calculator</strong> workflow—including a
+          first-pass <strong>stock leverage calculator</strong> check on margin accounts. For the how-to
+          guide (formulas and deeper examples), see{" "}
           <a
             href="/blog/how-to-calculate-leverage-in-trading"
             className="text-indigo-600 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-700"
@@ -292,19 +297,55 @@ export default function LeverageMarginCalculatorPage() {
             Leverage (German: Hebelwirkung / Hebel; Dutch: hefboom) amplifies both gains and losses. The math is the same in any currency: convert position value to your account currency, then divide by leverage for required margin. We keep explanations in English rather than machine-translated pages so the formulas stay clear.
           </p>
 
-          <h3 className="text-xl font-semibold mt-6 mb-3">Leverage Varies by Market and Jurisdiction</h3>
+          <h3 className="text-xl font-semibold mt-6 mb-3">Forex vs CFD vs Crypto vs Stocks</h3>
           <p className="text-slate-600 dark:text-slate-300 mb-4">
-            Available leverage depends on your market, jurisdiction, broker, and account type. Different markets and regulatory regimes impose different limits:
+            The ratio math (position value ÷ margin) is shared. Product rules are not. Use this calculator for a
+            first-pass number, then confirm margin schedules with your broker:
           </p>
           <ul className="space-y-2 text-slate-600 dark:text-slate-300">
-            <li><strong>Forex:</strong> Varies widely by jurisdiction; retail often lower than professional accounts</li>
-            <li><strong>Crypto:</strong> Ranges from conservative to very high depending on exchange and local regulations</li>
-            <li><strong>Stocks (Margin):</strong> Typically lower leverage with specific regulatory requirements</li>
-            <li><strong>Futures:</strong> Moderate leverage levels depending on contract type</li>
-            <li><strong>CFDs:</strong> Varies by asset class, broker, and regulatory framework</li>
+            <li>
+              <strong>Forex:</strong> Often quoted as max leverage or margin %. Lot size × price gives notional;
+              divide by leverage for required margin. Retail caps differ sharply by jurisdiction.
+            </li>
+            <li>
+              <strong>CFDs:</strong> Same margin formula on notional CFD exposure. Maximum ratios usually vary by
+              asset class (indices, commodities, shares) and account type.
+            </li>
+            <li>
+              <strong>Crypto:</strong> Perpetuals and margin products may use isolated or cross margin, funding,
+              and liquidation engines that go beyond a simple initial-margin ratio—treat the output as an estimate.
+            </li>
+            <li>
+              <strong>Stocks (margin / stock leverage calculator):</strong> Enter share position market value and
+              the cash you post. Stock margin is typically lower than retail FX and follows broker + regulator
+              maintenance rules—not an open-ended “max leverage” marketing number.
+            </li>
           </ul>
-          <p className="text-slate-600 dark:text-slate-300 mt-4">
-            Always check your broker's specific offerings and your local regulations before trading.
+
+          <h3 className="text-xl font-semibold mt-6 mb-3">Worked Example: Stock Margin (illustrative)</h3>
+          <div className="bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-800 rounded-lg p-4 my-4 not-prose">
+            <p className="font-semibold mb-2">Example: 100 shares at $80 with 2:1 effective leverage</p>
+            <ul className="space-y-1 text-slate-700 dark:text-slate-300">
+              <li><strong>Position size:</strong> 100 shares</li>
+              <li><strong>Entry price:</strong> $80</li>
+              <li><strong>Leverage:</strong> 2:1</li>
+            </ul>
+            <div className="mt-3 space-y-1 text-slate-700 dark:text-slate-300">
+              <p>Position value = 100 × $80 = $8,000</p>
+              <p>Required margin = $8,000 / 2 = <strong>$4,000</strong></p>
+              <p>Margin % = 50%</p>
+            </div>
+            <p className="mt-3 text-sm text-slate-600 dark:text-slate-400">
+              Illustrative only. Real stock margin accounts may require different initial and maintenance rates;
+              this is a ratio check, not account advice.
+            </p>
+          </div>
+
+          <h3 className="text-xl font-semibold mt-6 mb-3">Leverage Varies by Market and Jurisdiction</h3>
+          <p className="text-slate-600 dark:text-slate-300 mb-4">
+            Available leverage depends on your market, jurisdiction, broker, and account type. Futures and other
+            products add their own margin tables. Always check your broker&apos;s offerings and local regulations
+            before trading.
           </p>
 
           <h3 className="text-xl font-semibold mt-6 mb-3">Risk Warning</h3>

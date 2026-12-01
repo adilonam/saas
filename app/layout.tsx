@@ -37,6 +37,9 @@ export const metadata: Metadata = {
   publisher: "eProd",
   alternates: {
     canonical: "https://www.eprod.io",
+    types: {
+      "application/rss+xml": "https://www.eprod.io/blog/rss.xml",
+    },
   },
   openGraph: {
     type: "website",

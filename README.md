@@ -21,28 +21,4 @@ Tailwind CSS is used for styling, and Next Themes is used for dark mode. React I
 - Next Themes for dark mode
 - React Icons
 
-### Screenshot API (`/api/screenshot`)
-
-Server-to-server website screenshots (used by LinkToPrompt). Node runtime with `puppeteer-core` + `@sparticuz/chromium` on Vercel (`maxDuration` 60s). Locally it uses system Chrome (`LOCAL_CHROME_PATH` or `/usr/bin/google-chrome`).
-
-**Env vars** (see `.env.example`):
-
-- `SCREENSHOT_API_KEY` — required; send as `x-api-key` header
-- `SCREENSHOT_ALLOWED_ORIGINS` — optional comma-separated CORS allowlist
-- `LOCAL_CHROME_PATH` — optional Chrome/Chromium binary for local development
-
-**Request body / query params:** `url` (required), `width` (320–1920, default 1280), `height` (320–1600, default 800), `fullPage` (bool; capped ~6000px), `format` (`jpeg`|`png`|`webp`), `quality` (1–100, jpeg/webp).
-
-**Example:**
-
-```bash
-curl -X POST "https://www.eprod.io/api/screenshot" \
-  -H "Content-Type: application/json" \
-  -H "x-api-key: $SCREENSHOT_API_KEY" \
-  -d '{"url":"https://example.com","width":1280,"height":800,"format":"jpeg","quality":80}' \
-  --output shot.jpg
-```
-
-Also supports `GET /api/screenshot?url=https://example.com`. Success returns image bytes with `Cache-Control: public, max-age=3600`. Errors are JSON `{ "error": "..." }` (400 / 401 / 422 / 429 / 503 / 504).
-
 [!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/talhatahir)

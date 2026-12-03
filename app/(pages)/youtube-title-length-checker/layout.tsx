@@ -1,8 +1,9 @@
 import { generateToolMetadata, generateJsonLd } from '@/lib/metadata-utils';
 import { Metadata } from 'next';
 
-const toolName = "YouTube Title Length Checker (Free)";
-const toolDescription = "Free YouTube title length checker. Count characters and emoji against YouTube's 100-character title limit so your titles display correctly in search and recommendations.";
+const toolName = "YouTube Title Length Checker – Free 100-Character Counter";
+const toolDescription =
+  "Free YouTube title length checker. Count characters and emoji against YouTube’s 100-character limit before you publish—no signup.";
 const toolPath = "/youtube-title-length-checker";
 
 export const metadata: Metadata = generateToolMetadata({

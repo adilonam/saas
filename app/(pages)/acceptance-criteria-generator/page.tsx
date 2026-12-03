@@ -65,6 +65,18 @@ export default function AcceptanceCriteriaGeneratorPage() {
           </div>
         </div>
 
+        <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
+          Generate clear Given/When/Then criteria for a user story. For templates and writing tips,
+          see the{" "}
+          <a
+            href="/blog/acceptance-criteria-guide"
+            className="text-emerald-600 dark:text-emerald-400 underline underline-offset-2 hover:text-emerald-700"
+          >
+            acceptance criteria guide
+          </a>
+          .
+        </p>
+
         <div className="rounded-3xl border border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40 p-6 sm:p-8 space-y-6">
           <div className="space-y-2">
             <Label htmlFor="feature">Feature or story title</Label>

@@ -77,6 +77,11 @@ const TOOL_MAP: Record<string, RelatedTool> = {
     title: "AI Cold Outreach Writer",
     description: "Draft personalized cold outreach messages"
   },
+  "headline-improver": {
+    slug: "headline-improver",
+    title: "Headline Improver",
+    description: "Tighten short marketing headlines and titles"
+  },
   "wealth-comparison-calculator": {
     slug: "wealth-comparison-calculator",
     title: "Wealth Comparison Calculator",
@@ -150,7 +155,7 @@ const TOOL_MAP: Record<string, RelatedTool> = {
   "countdown-timer-generator": {
     slug: "countdown-timer-generator",
     title: "Countdown Timer Generator",
-    description: "Free online countdown maker with shareable link and website embed snippet"
+    description: "Free countdown timer generator for websites—shareable link and embed snippet"
   },
   "christmas-countdown": {
     slug: "christmas-countdown",
@@ -170,7 +175,7 @@ const TOOL_MAP: Record<string, RelatedTool> = {
   "time-calculator": {
     slug: "time-calculator",
     title: "Time Calculator",
-    description: "Add and subtract hours and minutes, or calculate elapsed time / duration"
+    description: "Free time duration / time period calculator—add and subtract hours and minutes"
   },
   "timezone-meeting-planner": {
     slug: "timezone-meeting-planner",

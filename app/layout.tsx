@@ -15,12 +15,14 @@ const interTight = Inter_Tight({
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.eprod.io'),
   title: {
-    default: "eProd – Free Online Productivity Tools & Calculators",
+    default: "eprod – Free Productivity Tools (No Sign-Up)",
     template: "%s | eProd",
   },
   description:
-    "eProd (also known as e-prod) offers free online productivity tools: PDF tools, calculators, AI generators, converters, and developer utilities. No signup required for core tools.",
+    "eprod (eprod.io) is a free productivity-tools site: PDF tools, calculators, AI generators, converters, and developer utilities. Free to use—no sign-up and no subscription.",
   keywords: [
+    "eprod",
+    "eprod.io",
     "eProd",
     "e-prod",
     "e prod",
@@ -32,9 +34,9 @@ export const metadata: Metadata = {
     "ai tools",
     "free utilities",
   ],
-  authors: [{ name: "eProd" }],
-  creator: "eProd",
-  publisher: "eProd",
+  authors: [{ name: "eprod" }],
+  creator: "eprod",
+  publisher: "eprod",
   alternates: {
     canonical: "https://www.eprod.io",
     types: {
@@ -45,16 +47,16 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://www.eprod.io",
-    siteName: "eProd",
-    title: "eProd – Free Online Productivity Tools & Calculators",
+    siteName: "eprod",
+    title: "eprod – Free Productivity Tools (No Sign-Up)",
     description:
-      "Free online productivity tools: PDF tools, calculators, AI-powered generators, converters, and developer utilities. Hundreds of free tools for work and personal use.",
+      "Free productivity tools from eprod.io: PDFs, calculators, AI generators, converters, and developer utilities. No sign-up and no subscription.",
   },
   twitter: {
     card: "summary",
-    title: "eProd – Free Online Productivity Tools",
+    title: "eprod – Free Productivity Tools (No Sign-Up)",
     description:
-      "Free online productivity tools: PDF tools, calculators, AI-powered generators, and more. Hundreds of free tools.",
+      "Free productivity tools from eprod.io: PDFs, calculators, AI generators, and more. No sign-up required.",
   },
   robots: {
     index: true,
@@ -147,12 +149,12 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              name: "eProd",
-              alternateName: ["e-prod", "eProd", "e prod"],
+              name: "eprod",
+              alternateName: ["eprod.io", "eProd", "e-prod", "e prod"],
               url: "https://www.eprod.io",
               logo: "https://www.eprod.io/images/logo/apple-touch-icon.png",
               description:
-                "eProd provides free online productivity tools, calculators, and AI utilities for work and personal use.",
+                "eprod provides free online productivity tools, calculators, and AI utilities. No sign-up and no subscription.",
             }),
           }}
         />
@@ -162,14 +164,15 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebSite",
-              name: "eProd",
-              alternateName: ["e-prod", "eProd", "e prod"],
+              name: "eprod",
+              alternateName: ["eprod.io", "eProd", "e-prod", "e prod"],
               url: "https://www.eprod.io",
               description:
-                "Free online productivity tools and calculators from eProd—PDFs, AI generators, trading and business calculators, and more.",
+                "Free productivity tools from eprod.io—PDFs, AI generators, trading and business calculators, and more. No sign-up required.",
               publisher: {
                 "@type": "Organization",
-                name: "eProd",
+                name: "eprod",
+                alternateName: "eprod.io",
                 url: "https://www.eprod.io",
               },
             }),

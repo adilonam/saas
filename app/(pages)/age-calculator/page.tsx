@@ -83,6 +83,18 @@ export default function AgeCalculatorPage() {
           </div>
         </div>
 
+        <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
+          Enter a birth date to calculate exact age. For leap years, time zones, and worked examples,
+          see{" "}
+          <a
+            href="/blog/calculate-age-accurately"
+            className="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700"
+          >
+            how to calculate age accurately
+          </a>
+          .
+        </p>
+
         <div className="rounded-3xl border border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40 p-6 sm:p-8 space-y-6">
           <div className="space-y-2">
             <Label htmlFor="birth-date">Birth date</Label>

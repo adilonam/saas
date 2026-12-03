@@ -82,11 +82,15 @@ function emptyRow(): DurationRow {
 const FAQ_ITEMS = [
   {
     q: "What can this time calculator do?",
-    a: "It is a free hours and minutes calculator with two modes: elapsed/duration between two date-times, and add/combine durations (hours, minutes, seconds). Use it to add and subtract time segments, measure elapsed time, or total video and session lengths.",
+    a: "It is a free time duration / time period calculator with two modes: elapsed time between two date-times, and add/combine durations (hours, minutes, seconds). Use it to add and subtract time, measure a time period, or total video and session lengths.",
   },
   {
     q: "How do I add and subtract hours and minutes?",
-    a: "Convert each time to minutes (hours × 60 + minutes), add or subtract the totals, then convert back—carry or borrow when minutes go past 59 or below 0. The Add / combine durations mode does the addition for you; for subtraction walkthroughs see the linked guide.",
+    a: "Convert each time to minutes (hours × 60 + minutes), add or subtract the totals, then convert back—carry or borrow when minutes go past 59 or below 0. The Add / combine durations mode does the addition for you; for subtraction walkthroughs see how to add and subtract time.",
+  },
+  {
+    q: "What is a time period calculator?",
+    a: "A time period calculator measures the span between a start and end clock (elapsed duration). Use Elapsed / time period mode, set both dates and times, and read the result in days, hours, minutes, and seconds.",
   },
   {
     q: "How do I calculate elapsed time that crosses midnight?",
@@ -160,17 +164,18 @@ export default function DurationCalculatorPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Time Calculator – Add &amp; Subtract Hours and Minutes
+              Free Time Calculator – Duration &amp; Time Period Calculator
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free hours and minutes calculator—add and subtract time, or measure elapsed time /
-              duration. No signup.
+              Add and subtract hours and minutes, or measure elapsed time and time periods. Free—no
+              signup.
             </p>
           </div>
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Use this free <strong>time calculator</strong> to add and subtract hours and minutes, find
+          Use this free <strong>time calculator</strong> (also a <strong>time duration calculator</strong>{" "}
+          and <strong>time period calculator</strong>) to add and subtract hours and minutes, find
           elapsed time between two clocks, or combine durations. For a step-by-step method (carrying,
           borrowing, and crossing midnight), see{" "}
           <a

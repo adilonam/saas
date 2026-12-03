@@ -70,13 +70,25 @@ export default function YouTubeTitleLengthCheckerPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              YouTube Title Length Checker
+              YouTube Title Length Checker – Free 100-Character Counter
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
               Free character counter for YouTube titles—including emoji—against the 100-character limit.
             </p>
           </div>
         </div>
+
+        <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
+          Paste a title to check length before you publish. For limits, examples, and practical title
+          tips, see the{" "}
+          <a
+            href="/blog/youtube-title-length-guide"
+            className="text-red-600 dark:text-red-400 underline underline-offset-2 hover:text-red-700"
+          >
+            YouTube title length guide
+          </a>
+          .
+        </p>
 
         <div className="rounded-3xl border border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40 p-6 sm:p-8 space-y-6">
           <div className="space-y-2">
@@ -174,8 +186,19 @@ export default function YouTubeTitleLengthCheckerPage() {
         </div>
 
         <div className="mt-12 border-t border-slate-200 dark:border-slate-700 pt-8">
-          <h2 className="text-xl font-bold mb-4">Related Tools</h2>
+          <h2 className="text-xl font-bold mb-4">Related Tools &amp; Guides</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <a
+              href="/blog/youtube-title-length-guide"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-red-500 dark:hover:border-red-500 transition-colors bg-white dark:bg-slate-800/50"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">
+                Guide: YouTube Title Length
+              </h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Character limits and practical title tips for 2026
+              </p>
+            </a>
             <Link
               href="/youtube-title-generator"
               className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-red-500 dark:hover:border-red-500 transition-colors bg-white dark:bg-slate-800/50"

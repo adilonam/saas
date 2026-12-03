@@ -139,6 +139,16 @@ export default function MergePDFPage() {
         <p className="text-slate-500 dark:text-slate-400 text-lg">
           Select multiple PDF files and merge them into a single document
         </p>
+        <p className="mt-3 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
+          Need a walkthrough of free merge methods? Read{" "}
+          <a
+            href="/blog/merge-pdf-files-guide"
+            className="text-purple-600 dark:text-purple-400 underline underline-offset-2 hover:text-purple-700"
+          >
+            how to merge PDF files
+          </a>
+          .
+        </p>
       </div>
 
       {error && (

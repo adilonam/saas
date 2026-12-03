@@ -4,6 +4,53 @@ This file tracks SEO improvements and optimizations made to eprod.io.
 
 ---
 
+## 2026-12-03 - Time Calculator CTR, Email Subject Line Intent, Brand Schema & Subject-Line Guide
+
+Based on GSC domain property (28 days Nov 5–Dec 2): `/` brand query “eprod” (~617 impr / pos ~5.7 / 0 clicks); `/time-calculator` page-1 with 0 clicks; `/ai-email-subject-line` deep for subject-line queries; countdown / YouTube title / pWin / churn still mid-pack. None of the `/blog/*` guides indexed (discovered/unknown); `/blog` indexed; sitemap 304 URLs / 0 errors.
+
+### Time Calculator (`/time-calculator`)
+
+- Title/meta/H1 → **Free Time Calculator – Duration & Time Period Calculator**
+- Keywords: time duration calculator, time period calculator, add and subtract time
+- FAQ + FAQPage: added “What is a time period calculator?”; retained guide link to `/blog/how-to-add-and-subtract-time`
+
+### AI Email Subject Line Generator (`/ai-email-subject-line`)
+
+- H1 → **AI Email Subject Line Generator (Free)**; meta clarified
+- Intro + Related card → new guide `/blog/how-to-write-email-subject-lines`
+- Existing how-it-works / tips / FAQPage retained
+
+### Homepage brand (`/`)
+
+- Title → **eprod – Free Productivity Tools (No Sign-Up)**; meta stresses free / no sign-up / no subscription
+- Organization + WebSite JSON-LD: `name: "eprod"`, `alternateName` includes **eprod.io**
+
+### Title/meta tune-ups
+
+- YouTube title length checker; win probability (pWin); churn rate; countdown timer generator (website / timer wording)
+- YouTube tool → plain links to `/blog/youtube-title-length-guide`
+
+### Blog crawlability
+
+- Plain `<a href>` tool→guide links for remaining matching guides (sign PDF, age, merge PDF, acceptance criteria, share, secret santa, christmas/new year countdown, Black Friday, 2027 calendar, YouTube title)
+- Article + BreadcrumbList JSON-LD already present on `/blog/[slug]`
+- Sitemap: removed `/file-share` (redirects to `/share`); kept real tool pages
+
+### New Blog Article
+
+- **How to Write Email Subject Lines That Get Opened (With a Free AI Generator)** → `/blog/how-to-write-email-subject-lines`
+- Formula, good vs weak examples (illustrative, no fake open-rate stats), length tips, FAQ; CTAs to AI subject line, cold outreach, headline improver
+- Seed: `scripts/blog-email-subject-lines-article.json` + `seed-blog-posts.json`; reciprocal links from `ai-writing-tools-guide`; `TOOL_MAP` + `headline-improver`
+- `public/llms.txt` / `llms-full.txt`: new guide + updated tool blurbs; **Recently updated: 2026-12-03**
+
+### Content Guidelines Followed
+
+- Site remains fully free (no subscriptions / sign-in)
+- No invented statistics or user counts
+- Feature claims match tool behavior
+
+---
+
 ## 2026-11-29 - Time Calculator Intent, Countdown/Churn/pWin Polish & Blog Crawl Links
 
 Based on GSC domain property (last 28 days Oct 31–Nov 27, 2026): ~3 clicks / 2,965 impressions / avg pos 22.1. Closest page-1 opportunity: `/time-calculator` (~285 impr / pos ~10.5). Deep positions: countdown generator queries, churn improving, pWin very deep. None of the `/blog/*` guides indexed (mostly “Discovered – currently not indexed”); `/blog` indexed. Left leverage / resume / email subject alone (PR #33).

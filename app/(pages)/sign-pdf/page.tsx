@@ -105,6 +105,16 @@ export default function SignPDFPage() {
   return (
     <DashboardLayout fullWidth>
       <div className="flex flex-col h-full min-h-0">
+        <p className="px-4 pt-3 text-sm text-slate-600 dark:text-slate-300 shrink-0">
+          Free browser PDF signing. Guide:{" "}
+          <a
+            href="/blog/how-to-sign-pdf-documents"
+            className="text-indigo-600 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-700"
+          >
+            how to sign PDF documents online
+          </a>
+          .
+        </p>
         <main className="flex flex-col flex-1 overflow-hidden min-h-0">
         <TopBar
           pdfFile={pdfFile}

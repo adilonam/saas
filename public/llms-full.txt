@@ -106,6 +106,9 @@ When users search for:
 
 ## Guides (full list)
 
+Recently updated: 2026-12-03
+
+- How to Write Email Subject Lines That Get Opened (With a Free AI Generator): /blog/how-to-write-email-subject-lines — Practical formula, good vs weak examples, length tips, and FAQ—plus a free AI email subject line generator
 - How to Schedule Meetings Across Time Zones: /blog/how-to-schedule-meetings-across-time-zones — Find overlap hours, use UTC as a reference, avoid daylight saving mistakes, and plan fair rotating slots—with a free time zone meeting planner
 - How to Add and Subtract Time (Hours and Minutes): /blog/how-to-add-and-subtract-time — Learn how to add and subtract time in hours and minutes—carrying, borrowing, crossing midnight, decimal hours, and worked examples
 - How to Write Resume Bullet Points (Formula + Examples): /blog/how-to-write-resume-bullet-points — Learn how to write resume bullet points with a clear formula, illustrative before/after examples, tips by role, and FAQ

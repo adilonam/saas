@@ -225,6 +225,17 @@ export default function SecretSantaGeneratorPage() {
           </div>
         </div>
 
+        <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
+          Add participants, optional exclusions, and generate pairs. For a full walkthrough, see the{" "}
+          <a
+            href="/blog/secret-santa-generator-guide"
+            className="text-pink-600 dark:text-pink-400 underline underline-offset-2 hover:text-pink-700"
+          >
+            Secret Santa generator guide
+          </a>
+          .
+        </p>
+
         {assignments.length === 0 ? (
           <div className="space-y-6">
             <div className="rounded-3xl border border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40 p-6 sm:p-8 space-y-6">

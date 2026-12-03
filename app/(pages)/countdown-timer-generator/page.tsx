@@ -165,17 +165,18 @@ export default function CountdownTimerGeneratorPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Countdown Generator – Online Countdown Maker
+              Countdown Timer Generator – Free Online Countdown for Websites
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free online countdown generator — live timer, shareable link, and website embed snippet
+              Free countdown timer generator — live timer, shareable link, and website embed snippet
             </p>
           </div>
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Build a free <strong>countdown generator</strong> (countdown maker) for launches, events, or
-          deadlines. For practical steps and embed tips, see{" "}
+          Build a free <strong>countdown timer generator</strong> (online countdown generator /
+          countdown maker) for launches, events, or website embeds. For practical steps and embed tips,
+          see{" "}
           <a
             href="/blog/how-to-create-a-countdown-timer"
             className="text-rose-600 dark:text-rose-400 underline underline-offset-2 hover:text-rose-700"

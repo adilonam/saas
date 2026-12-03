@@ -185,18 +185,18 @@ export default function WinProbabilityCalculatorPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              pWin Calculator – Win Probability for Bids &amp; Records
+              Win Probability Calculator (pWin) – Bids &amp; Records
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free pWin calculator for proposals, plus win rate from a W/L record and implied
-              probability from decimal odds. No signup.
+              Free win probability / pWin calculator for proposals, plus win rate from a W/L record and
+              implied probability from decimal odds. No signup.
             </p>
           </div>
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Looking for a <strong>pWin calculator</strong> or how to calculate pWin for a bid? Use the
-          proposal scorecard below, or read{" "}
+          Looking for a <strong>win probability calculator</strong> or <strong>pWin calculator</strong>{" "}
+          for a bid? Use the proposal scorecard below, or read{" "}
           <a
             href="/blog/how-to-calculate-pwin-for-bids-and-proposals"
             className="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700"

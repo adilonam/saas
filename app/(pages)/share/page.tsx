@@ -819,6 +819,16 @@ function SharePageContent() {
             <p className="text-slate-600 dark:text-slate-400">
               Peer-to-peer encrypted sharing • Up to 20 GB per file
             </p>
+            <p className="mt-3 text-slate-600 dark:text-slate-300 text-sm">
+              New to room codes and QR sharing? Read{" "}
+              <a
+                href="/blog/how-to-send-files-without-signing-up"
+                className="text-indigo-600 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-700"
+              >
+                how to send files without signing up
+              </a>
+              .
+            </p>
           </div>
 
           <div className="grid sm:grid-cols-2 gap-4">

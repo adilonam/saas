@@ -1,9 +1,9 @@
 import { generateToolMetadata, generateJsonLd } from '@/lib/metadata-utils';
 import { Metadata } from 'next';
 
-const toolName = "Time Calculator – Add & Subtract Hours and Minutes (Free)";
+const toolName = "Free Time Calculator – Duration & Time Period Calculator";
 const toolDescription =
-  "Free time calculator to add and subtract time, work with hours and minutes, and calculate elapsed time or duration between two clocks. No signup.";
+  "Free time calculator and time duration calculator: add and subtract hours and minutes, or measure a time period between two clocks. No signup.";
 const toolPath = "/time-calculator";
 
 export const metadata: Metadata = generateToolMetadata({
@@ -12,6 +12,8 @@ export const metadata: Metadata = generateToolMetadata({
   path: toolPath,
   keywords: [
     "time calculator",
+    "time duration calculator",
+    "time period calculator",
     "add and subtract time",
     "hours and minutes calculator",
     "elapsed time calculator",

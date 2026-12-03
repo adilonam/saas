@@ -157,6 +157,17 @@ export default function ChristmasCountdownPage() {
           </div>
         </div>
 
+        <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
+          Track days, hours, minutes, and seconds until December 25. More tips in the{" "}
+          <a
+            href="/blog/christmas-countdown-timer"
+            className="text-red-600 dark:text-red-400 underline underline-offset-2 hover:text-red-700"
+          >
+            Christmas countdown guide
+          </a>
+          .
+        </p>
+
         <div className="rounded-3xl border border-slate-200 dark:border-slate-700 bg-gradient-to-br from-red-50 to-green-50 dark:from-red-950/20 dark:to-green-950/20 p-8 sm:p-12 text-center space-y-8">
           <div className="space-y-2">
             <p className="text-lg text-slate-600 dark:text-slate-300">🎄 Time until Christmas 🎅</p>

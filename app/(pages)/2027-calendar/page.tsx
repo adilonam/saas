@@ -123,6 +123,17 @@ export default function Calendar2027Page() {
             </Button>
           </div>
 
+          <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base no-print">
+            Browse the full year or a single month. For planning notes and holidays context, see the{" "}
+            <a
+              href="/blog/2027-calendar-guide"
+              className="text-blue-600 dark:text-blue-400 underline underline-offset-2 hover:text-blue-700"
+            >
+              2027 calendar guide
+            </a>
+            .
+          </p>
+
           <div className="rounded-3xl border border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40 p-6 space-y-6 no-print">
             <div className="grid sm:grid-cols-3 gap-4">
               <div>

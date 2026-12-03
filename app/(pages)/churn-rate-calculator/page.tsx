@@ -85,7 +85,7 @@ export default function ChurnRateCalculatorPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Churn Rate Calculator
+              Churn Rate Calculator – Free Online Churn Calculator
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
               Free churn calculator — customer or gym membership churn, plus optional revenue impact

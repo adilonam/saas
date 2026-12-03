@@ -179,6 +179,17 @@ export default function NewYearCountdownPage() {
           </div>
         </div>
 
+        <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
+          Pick a timezone and watch the live countdown to January 1, 2027. More context in the{" "}
+          <a
+            href="/blog/new-year-countdown-timer"
+            className="text-purple-600 dark:text-purple-400 underline underline-offset-2 hover:text-purple-700"
+          >
+            New Year countdown guide
+          </a>
+          .
+        </p>
+
         <div className="rounded-3xl border border-slate-200 dark:border-slate-700 bg-gradient-to-br from-purple-50 to-blue-50 dark:from-purple-950/20 dark:to-blue-950/20 p-8 sm:p-12 space-y-8">
           <div className="space-y-4">
             <Label htmlFor="timezone" className="text-base">Select Timezone</Label>

@@ -6,6 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
 import { CalendarDaysIcon, CalculatorIcon } from "@heroicons/react/24/outline";
+import Link from "next/link";
 
 function parseDate(value: string): Date | null {
   if (!value.trim()) return null;
@@ -86,12 +87,12 @@ export default function AgeCalculatorPage() {
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
           Enter a birth date to calculate exact age. For leap years, time zones, and worked examples,
           see{" "}
-          <a
+          <Link
             href="/blog/calculate-age-accurately"
             className="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700"
           >
             how to calculate age accurately
-          </a>
+          </Link>
           .
         </p>
 

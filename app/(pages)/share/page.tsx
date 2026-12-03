@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 import { useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState, Suspense } from "react";
 import DashboardLayout from "components/DashboardLayout";
@@ -821,12 +823,12 @@ function SharePageContent() {
             </p>
             <p className="mt-3 text-slate-600 dark:text-slate-300 text-sm">
               New to room codes and QR sharing? Read{" "}
-              <a
+              <Link
                 href="/blog/how-to-send-files-without-signing-up"
                 className="text-indigo-600 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-700"
               >
                 how to send files without signing up
-              </a>
+              </Link>
               .
             </p>
           </div>

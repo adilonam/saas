@@ -177,12 +177,12 @@ export default function CountdownTimerGeneratorPage() {
           Build a free <strong>countdown timer generator</strong> (online countdown generator /
           countdown maker) for launches, events, or website embeds. For practical steps and embed tips,
           see{" "}
-          <a
+          <Link
             href="/blog/how-to-create-a-countdown-timer"
             className="text-rose-600 dark:text-rose-400 underline underline-offset-2 hover:text-rose-700"
           >
             how to create a countdown timer
-          </a>
+          </Link>
           .
         </p>
 
@@ -449,7 +449,7 @@ export default function CountdownTimerGeneratorPage() {
                 Count business days until a date
               </p>
             </Link>
-            <a
+            <Link
               href="/blog/how-to-create-a-countdown-timer"
               className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-rose-500 dark:hover:border-rose-500 transition-colors bg-white dark:bg-slate-800/50 sm:col-span-2"
             >
@@ -459,7 +459,7 @@ export default function CountdownTimerGeneratorPage() {
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 Practical steps for websites, events, and launches
               </p>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

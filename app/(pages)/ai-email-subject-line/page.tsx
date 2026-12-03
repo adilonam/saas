@@ -109,12 +109,12 @@ export default function AIEmailSubjectLinePage() {
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
           Describe your email and generate subject line options you can edit and test. For practical
           writing tips (good vs weak examples, length habits, and FAQ), see{" "}
-          <a
+          <Link
             href="/blog/how-to-write-email-subject-lines"
             className="text-indigo-600 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-700"
           >
             how to write email subject lines that get opened
-          </a>
+          </Link>
           .
         </p>
 
@@ -263,7 +263,7 @@ export default function AIEmailSubjectLinePage() {
                 Check titles against YouTube&apos;s character limit
               </p>
             </Link>
-            <a
+            <Link
               href="/blog/how-to-write-email-subject-lines"
               className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-indigo-500 dark:hover:border-indigo-500 transition-colors bg-white dark:bg-slate-800/50"
             >
@@ -273,8 +273,8 @@ export default function AIEmailSubjectLinePage() {
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 Good vs weak examples, length tips, and a free AI subject line generator
               </p>
-            </a>
-            <a
+            </Link>
+            <Link
               href="/blog/ai-writing-tools-guide"
               className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-indigo-500 dark:hover:border-indigo-500 transition-colors bg-white dark:bg-slate-800/50"
             >
@@ -284,7 +284,7 @@ export default function AIEmailSubjectLinePage() {
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 Subject lines, resume bullets, and other free AI writing workflows on eProd
               </p>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

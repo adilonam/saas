@@ -10,6 +10,7 @@ import InitialsCanvasModal from "components/sign-pdf/InitialsCanvasModal";
 import { usePDFConversion } from "components/sign-pdf/hooks/usePDFConversion";
 import { signPDF } from "components/sign-pdf/utils/pdfSigning";
 import { SignaturePosition } from "components/sign-pdf/types";
+import Link from "next/link";
 
 export default function SignPDFPage() {
   const [signatureType, setSignatureType] = useState<"simple" | "digital">(
@@ -107,12 +108,12 @@ export default function SignPDFPage() {
       <div className="flex flex-col h-full min-h-0">
         <p className="px-4 pt-3 text-sm text-slate-600 dark:text-slate-300 shrink-0">
           Free browser PDF signing. Guide:{" "}
-          <a
+          <Link
             href="/blog/how-to-sign-pdf-documents"
             className="text-indigo-600 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-700"
           >
             how to sign PDF documents online
-          </a>
+          </Link>
           .
         </p>
         <main className="flex flex-col flex-1 overflow-hidden min-h-0">

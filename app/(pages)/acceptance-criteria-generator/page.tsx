@@ -7,6 +7,7 @@ import { Label } from "@/components/ui/label";
 import { Input } from "@/components/ui/input";
 import { ClipboardDocumentCheckIcon } from "@heroicons/react/24/outline";
 import { useToolAccess } from "@/lib/use-tool-access";
+import Link from "next/link";
 
 export default function AcceptanceCriteriaGeneratorPage() {
   const { ensureAccess } = useToolAccess();
@@ -68,12 +69,12 @@ export default function AcceptanceCriteriaGeneratorPage() {
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
           Generate clear Given/When/Then criteria for a user story. For templates and writing tips,
           see the{" "}
-          <a
+          <Link
             href="/blog/acceptance-criteria-guide"
             className="text-emerald-600 dark:text-emerald-400 underline underline-offset-2 hover:text-emerald-700"
           >
             acceptance criteria guide
-          </a>
+          </Link>
           .
         </p>
 

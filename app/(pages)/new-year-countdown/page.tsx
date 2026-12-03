@@ -181,12 +181,12 @@ export default function NewYearCountdownPage() {
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
           Pick a timezone and watch the live countdown to January 1, 2027. More context in the{" "}
-          <a
+          <Link
             href="/blog/new-year-countdown-timer"
             className="text-purple-600 dark:text-purple-400 underline underline-offset-2 hover:text-purple-700"
           >
             New Year countdown guide
-          </a>
+          </Link>
           .
         </p>
 

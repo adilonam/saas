@@ -81,12 +81,12 @@ export default function YouTubeTitleLengthCheckerPage() {
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
           Paste a title to check length before you publish. For limits, examples, and practical title
           tips, see the{" "}
-          <a
+          <Link
             href="/blog/youtube-title-length-guide"
             className="text-red-600 dark:text-red-400 underline underline-offset-2 hover:text-red-700"
           >
             YouTube title length guide
-          </a>
+          </Link>
           .
         </p>
 
@@ -188,7 +188,7 @@ export default function YouTubeTitleLengthCheckerPage() {
         <div className="mt-12 border-t border-slate-200 dark:border-slate-700 pt-8">
           <h2 className="text-xl font-bold mb-4">Related Tools &amp; Guides</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <a
+            <Link
               href="/blog/youtube-title-length-guide"
               className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-red-500 dark:hover:border-red-500 transition-colors bg-white dark:bg-slate-800/50"
             >
@@ -198,7 +198,7 @@ export default function YouTubeTitleLengthCheckerPage() {
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 Character limits and practical title tips for 2026
               </p>
-            </a>
+            </Link>
             <Link
               href="/youtube-title-generator"
               className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-red-500 dark:hover:border-red-500 transition-colors bg-white dark:bg-slate-800/50"

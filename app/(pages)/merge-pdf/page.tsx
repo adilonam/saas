@@ -11,6 +11,7 @@ import {
   ArrowDownTrayIcon,
 } from "@heroicons/react/24/outline";
 import { Loader2 } from "lucide-react";
+import Link from "next/link";
 
 interface SelectedFile {
   file: File;
@@ -141,12 +142,12 @@ export default function MergePDFPage() {
         </p>
         <p className="mt-3 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
           Need a walkthrough of free merge methods? Read{" "}
-          <a
+          <Link
             href="/blog/merge-pdf-files-guide"
             className="text-purple-600 dark:text-purple-400 underline underline-offset-2 hover:text-purple-700"
           >
             how to merge PDF files
-          </a>
+          </Link>
           .
         </p>
       </div>

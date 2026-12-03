@@ -227,12 +227,12 @@ export default function SecretSantaGeneratorPage() {
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
           Add participants, optional exclusions, and generate pairs. For a full walkthrough, see the{" "}
-          <a
+          <Link
             href="/blog/secret-santa-generator-guide"
             className="text-pink-600 dark:text-pink-400 underline underline-offset-2 hover:text-pink-700"
           >
             Secret Santa generator guide
-          </a>
+          </Link>
           .
         </p>
 

@@ -178,12 +178,12 @@ export default function DurationCalculatorPage() {
           and <strong>time period calculator</strong>) to add and subtract hours and minutes, find
           elapsed time between two clocks, or combine durations. For a step-by-step method (carrying,
           borrowing, and crossing midnight), see{" "}
-          <a
+          <Link
             href="/blog/how-to-add-and-subtract-time"
             className="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700"
           >
             how to add and subtract time
-          </a>
+          </Link>
           .
         </p>
 
@@ -588,7 +588,7 @@ export default function DurationCalculatorPage() {
                 Calculate total work hours for payroll or timesheets
               </p>
             </Link>
-            <a
+            <Link
               href="/blog/how-to-add-and-subtract-time"
               className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-cyan-500 dark:hover:border-cyan-500 transition-colors bg-white dark:bg-slate-800/50"
             >
@@ -598,8 +598,8 @@ export default function DurationCalculatorPage() {
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 Carrying, borrowing, crossing midnight, decimal hours, and worked examples
               </p>
-            </a>
-            <a
+            </Link>
+            <Link
               href="/blog/how-to-schedule-meetings-across-time-zones"
               className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-cyan-500 dark:hover:border-cyan-500 transition-colors bg-white dark:bg-slate-800/50"
             >
@@ -609,7 +609,7 @@ export default function DurationCalculatorPage() {
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 Find overlap hours, avoid DST mistakes, and plan fair rotating slots
               </p>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

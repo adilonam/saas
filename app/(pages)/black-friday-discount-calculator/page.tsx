@@ -150,12 +150,12 @@ export default function BlackFridayCalculatorPage() {
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
           Enter original prices and discount stacks to compare final prices. Walkthrough in the{" "}
-          <a
+          <Link
             href="/blog/black-friday-discount-calculator"
             className="text-orange-600 dark:text-orange-400 underline underline-offset-2 hover:text-orange-700"
           >
             Black Friday discount calculator guide
-          </a>
+          </Link>
           .
         </p>
 

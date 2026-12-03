@@ -125,12 +125,12 @@ export default function Calendar2027Page() {
 
           <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base no-print">
             Browse the full year or a single month. For planning notes and holidays context, see the{" "}
-            <a
+            <Link
               href="/blog/2027-calendar-guide"
               className="text-blue-600 dark:text-blue-400 underline underline-offset-2 hover:text-blue-700"
             >
               2027 calendar guide
-            </a>
+            </Link>
             .
           </p>
 

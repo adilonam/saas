@@ -96,12 +96,12 @@ export default function ChurnRateCalculatorPage() {
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
           Use this free <strong>churn rate calculator</strong> (churn calculator) to measure customers
           or members lost in a period. For formulas and worked examples, see{" "}
-          <a
+          <Link
             href="/blog/how-to-calculate-churn-rate"
             className="text-rose-600 dark:text-rose-400 underline underline-offset-2 hover:text-rose-700"
           >
             how to calculate churn rate
-          </a>
+          </Link>
           .
         </p>
 
@@ -400,7 +400,7 @@ export default function ChurnRateCalculatorPage() {
                 Model pricing tiers alongside retention assumptions
               </p>
             </Link>
-            <a
+            <Link
               href="/blog/how-to-calculate-churn-rate"
               className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-rose-500 dark:hover:border-rose-500 transition-colors bg-white dark:bg-slate-800/50 sm:col-span-2"
             >
@@ -410,7 +410,7 @@ export default function ChurnRateCalculatorPage() {
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 Formula, worked examples, and retention tips
               </p>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

@@ -159,12 +159,12 @@ export default function ChristmasCountdownPage() {
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
           Track days, hours, minutes, and seconds until December 25. More tips in the{" "}
-          <a
+          <Link
             href="/blog/christmas-countdown-timer"
             className="text-red-600 dark:text-red-400 underline underline-offset-2 hover:text-red-700"
           >
             Christmas countdown guide
-          </a>
+          </Link>
           .
         </p>
 

@@ -197,12 +197,12 @@ export default function WinProbabilityCalculatorPage() {
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
           Looking for a <strong>win probability calculator</strong> or <strong>pWin calculator</strong>{" "}
           for a bid? Use the proposal scorecard below, or read{" "}
-          <a
+          <Link
             href="/blog/how-to-calculate-pwin-for-bids-and-proposals"
             className="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700"
           >
             how to calculate pWin for bids and proposals
-          </a>
+          </Link>
           .
         </p>
 
@@ -533,7 +533,7 @@ export default function WinProbabilityCalculatorPage() {
                 Compare upside vs downside on an opportunity
               </p>
             </Link>
-            <a
+            <Link
               href="/blog/how-to-calculate-pwin-for-bids-and-proposals"
               className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-cyan-500 dark:hover:border-cyan-500 transition-colors bg-white dark:bg-slate-800/50 sm:col-span-2"
             >
@@ -543,7 +543,7 @@ export default function WinProbabilityCalculatorPage() {
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 Weighted scorecard method, illustrative example, and bid/no-bid tips
               </p>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

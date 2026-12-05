@@ -4,7 +4,7 @@
 
 eprod (also known as eprod.io / eProd / e-prod) provides free online tools for productivity, business, and personal use. Free—no signup and no subscription.
 
-Recently updated: 2026-12-03
+Recently updated: 2026-12-05
 
 ## About
 
@@ -33,15 +33,15 @@ eProd is a comprehensive collection of free online utilities including:
 - Compress PDF: /compress-pdf - Reduce PDF file size
 
 ### Calculators
-- Age Calculator: /age-calculator - Calculate age from birthdate
+- Age Calculator: /age-calculator - Exact age in years, months, and days from a birth date
 - BMI Calculator: /bmi-calculator - Body Mass Index calculator
 - Compound Interest Calculator: /compound-interest-calculator
-- Win Probability / pWin Calculator: /win-probability-calculator - Free win probability calculator (pWin) for bids; scorecard, win rate from record, odds-implied probability
+- pWin Calculator / Win Probability: /win-probability-calculator - Free pWin calculator for bids and proposals; weighted scorecard, win rate from record, odds-implied probability
 - ROI Calculator: /roi-calculator
 - Leverage Calculator: /leverage-margin-calculator - Free leverage calculator / leverage trading calculator / stock leverage calculator (forex, CFD, crypto, stocks)
 - Churn Rate Calculator: /churn-rate-calculator - Free churn rate calculator / online churn calculator (customer or gym) with optional revenue impact
 - Time Calculator: /time-calculator - Free time calculator / time duration calculator / time period calculator; add & subtract hours and minutes
-- Countdown Timer Generator: /countdown-timer-generator - Free countdown timer generator for websites; shareable link and embed
+- Countdown Generator & Maker: /countdown-timer-generator - Free online countdown generator / countdown maker; live timer, shareable link, and website embed
 - Time Zone Meeting Planner: /timezone-meeting-planner - Schedule meetings across time zones; see every local clock for one moment
 - Work Hours Calculator: /work-hours-calculator - Total work hours for timesheets
 - Christmas Countdown: /christmas-countdown
@@ -53,9 +53,10 @@ eProd is a comprehensive collection of free online utilities including:
 - Password Generator: /password-generator
 - QR Code Generator: /qr-generate
 - Acceptance Criteria Generator: /acceptance-criteria-generator
+- Team Shuffler: /team-shuffler - Free random team generator; split a name list into fair groups
 
 ### Content Tools
-- YouTube Title Length Checker: /youtube-title-length-checker - Free YouTube title length checker (100-character counter, including emoji)
+- YouTube Title Length Checker: /youtube-title-length-checker - Free YouTube title length checker / character counter (including emoji) against the 100-character limit
 - Resume Bullet Point Generator: /ai-resume-bullet - Free AI resume bullet point generator (action verb + result)
 - AI Email Subject Line Generator: /ai-email-subject-line - Free AI email subject line generator for newsletters, launches, and outreach
 - Headline Improver: /headline-improver - Tighten short marketing headlines and titles
@@ -114,6 +115,7 @@ Most tools work entirely in the browser. Core tools and listed AI generators do 
 
 ## Guides
 
+- How to Split a Group into Random Teams (Fair, Fast, Free): /blog/how-to-split-a-group-into-random-teams — Methods for random teams (counting off, drawing names, generator), odd numbers, skill balance, classrooms/sports/workshops—plus a free Team Shuffler
 - How to Write Email Subject Lines That Get Opened (With a Free AI Generator): /blog/how-to-write-email-subject-lines — Practical formula, good vs weak examples, length tips, and FAQ—plus a free AI email subject line generator
 - How to Schedule Meetings Across Time Zones: /blog/how-to-schedule-meetings-across-time-zones — Find overlap hours, use UTC as a reference, avoid daylight saving mistakes, and plan fair rotating slots—with a free time zone meeting planner
 - How to Add and Subtract Time (Hours and Minutes): /blog/how-to-add-and-subtract-time — Learn how to add and subtract time in hours and minutes—carrying, borrowing, crossing midnight, decimal hours, and worked examples. Free time calculator linked

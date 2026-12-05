@@ -4,6 +4,48 @@ This file tracks SEO improvements and optimizations made to eprod.io.
 
 ---
 
+## 2026-12-05 - Countdown & pWin Retarget, Sitemap Hygiene, Random Teams Guide
+
+Based on GSC domain property (28 days Nov 6–Dec 3): `/countdown-timer-generator` ~345 impr / pos ~34 (queries: countdown generator, online countdown generator, countdown maker); `/win-probability-calculator` ~123 impr with “pwin calculator” deep; YouTube title / timezone / age / team-shuffler mid–high pack. All `/blog/*` guides still not indexed; sitemap listed `/contact` and `/legal` twice and included `/thank-you`.
+
+### Countdown Generator (`/countdown-timer-generator`)
+
+- Title/H1/meta → **Countdown Generator & Maker – Free Online Countdown Timer**
+- Keywords lead with countdown generator / countdown maker / online countdown timer generator
+- How-to section clarifies share link + iframe embed (features the tool actually supports); related links to Christmas / New Year / working-days countdown + guide
+
+### pWin Calculator (`/win-probability-calculator`)
+
+- Title/H1 lead with **pWin Calculator**; meta emphasizes pWin for bids
+- New **What is pWin?** section; existing FAQPage retained; guide link kept
+
+### Light title/meta polish
+
+- YouTube title length checker, timezone meeting planner, age calculator, team shuffler (new layout + FAQ + guide CTAs)
+- Team shuffler → `/blog/how-to-split-a-group-into-random-teams` + productivity tools guide crawl link
+
+### Blog crawlability & sitemap
+
+- Footer **Guides** block (8 guide links + All guides → `/blog`)
+- Sitemap: dedupe `/contact`, `/legal`, `/privacy`, `/terms-and-conditions`; remove `/thank-you`; `/thank-you` robots noindex
+- Blog posts continue to use real `updatedAt` as `lastModified`
+
+### New Blog Article
+
+- **How to Split a Group into Random Teams (Fair, Fast, Free)** → `/blog/how-to-split-a-group-into-random-teams`
+- Methods, odd numbers, skill balance, classrooms/sports/workshops, Team Shuffler steps, FAQ
+- Related tools: team-shuffler, secret-santa-generator, meeting-agenda-builder, poll-option-balancer (`/picker-wheel` removed previously—not linked)
+- Seed: `scripts/blog-random-teams-article.json` + `seed-blog-posts.json`; TOOL_MAP extended
+- `public/llms.txt` / `llms-full.txt`: new guide + countdown/pWin blurbs; **Recently updated: 2026-12-05**
+
+### Content Guidelines Followed
+
+- Site remains fully free (no subscriptions / sign-in)
+- No invented statistics or user counts
+- Feature claims match tool behavior
+
+---
+
 ## 2026-12-03 - Time Calculator CTR, Email Subject Line Intent, Brand Schema & Subject-Line Guide
 
 Based on GSC domain property (28 days Nov 5–Dec 2): `/` brand query “eprod” (~617 impr / pos ~5.7 / 0 clicks); `/time-calculator` page-1 with 0 clicks; `/ai-email-subject-line` deep for subject-line queries; countdown / YouTube title / pWin / churn still mid-pack. None of the `/blog/*` guides indexed (discovered/unknown); `/blog` indexed; sitemap 304 URLs / 0 errors.

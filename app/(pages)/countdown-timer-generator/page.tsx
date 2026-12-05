@@ -165,18 +165,19 @@ export default function CountdownTimerGeneratorPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Countdown Timer Generator – Free Online Countdown for Websites
+              Countdown Generator &amp; Maker – Free Online Countdown Timer
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free countdown timer generator — live timer, shareable link, and website embed snippet
+              Free online countdown generator — live timer, shareable link, and website embed
             </p>
           </div>
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Build a free <strong>countdown timer generator</strong> (online countdown generator /
-          countdown maker) for launches, events, or website embeds. For practical steps and embed tips,
-          see{" "}
+          Use this free <strong>countdown generator</strong> and <strong>countdown maker</strong> to
+          build an <strong>online countdown timer</strong> for launches, events, or website embeds.
+          Pick a date and time, start the clock, then share a link or copy an iframe snippet. For
+          practical steps and embed tips, see{" "}
           <Link
             href="/blog/how-to-create-a-countdown-timer"
             className="text-rose-600 dark:text-rose-400 underline underline-offset-2 hover:text-rose-700"
@@ -300,20 +301,34 @@ export default function CountdownTimerGeneratorPage() {
 
         <div className="mt-12 prose prose-slate dark:prose-invert max-w-none">
           <h2 className="text-2xl font-bold mb-4">
-            How to Use This Online Countdown Generator
+            How to Create a Countdown With This Online Generator
           </h2>
           <p className="text-slate-600 dark:text-slate-300">
-            This free <strong>countdown timer generator</strong> (countdown maker / countdown
-            creator) builds a live clock to any date and time. Pick a target, start the timer,
-            then copy a <strong>shareable link</strong> or a simple <strong>iframe embed</strong>{" "}
-            for a website or landing page—no account or backend required.
+            This free <strong>countdown generator</strong> (also a <strong>countdown maker</strong> /
+            online countdown timer generator) builds a live clock to any date and time. Pick a
+            target, start the timer, then copy a <strong>shareable link</strong> or a simple{" "}
+            <strong>iframe embed</strong> for a website or landing page—no account or backend
+            required. The embed loads this same page with your date and time in the URL; styling
+            follows the eProd layout (it is not a fully custom-designed widget).
           </p>
 
-          <h3 className="text-xl font-semibold mt-6 mb-3">How It Works</h3>
+          <h3 className="text-xl font-semibold mt-6 mb-3">Step-by-step</h3>
           <ol className="list-decimal pl-5 space-y-2 text-slate-600 dark:text-slate-300">
             <li>Enter the target date and time (your browser’s local time zone).</li>
-            <li>Click <strong>Start countdown</strong> to see days, hours, minutes, and seconds update every second.</li>
-            <li>Copy the shareable link so others open the same target, or paste the embed snippet into HTML.</li>
+            <li>
+              Click <strong>Start countdown</strong> to see days, hours, minutes, and seconds update
+              every second.
+            </li>
+            <li>
+              Use <strong>Copy shareable link</strong> so others open the same target, or{" "}
+              <strong>Copy embed snippet</strong> and paste the iframe into your HTML.
+            </li>
+            <li>
+              Optional: for fixed holidays, open the dedicated{" "}
+              <Link href="/christmas-countdown">Christmas countdown</Link>,{" "}
+              <Link href="/new-year-countdown">New Year countdown</Link>, or{" "}
+              <Link href="/working-days-countdown">working days countdown</Link> instead.
+            </li>
           </ol>
           <div className="bg-slate-100 dark:bg-slate-800 p-4 rounded-lg font-mono text-sm my-4 not-prose">
             Remaining = Target DateTime − Current DateTime

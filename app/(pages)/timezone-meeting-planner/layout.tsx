@@ -1,9 +1,9 @@
 import { generateToolMetadata, generateJsonLd } from "@/lib/metadata-utils";
 import { Metadata } from "next";
 
-const toolName = "Time Zone Meeting Planner – Schedule Across Time Zones";
+const toolName = "Time Zone Meeting Planner – Schedule Across Zones";
 const toolDescription =
-  "Free time zone meeting planner. Convert one meeting time into every participant’s local clock to schedule meetings across time zones. No signup.";
+  "Free time zone meeting planner. Convert one meeting time into every participant’s local clock so you can schedule across time zones—no signup.";
 const toolPath = "/timezone-meeting-planner";
 
 export const metadata: Metadata = generateToolMetadata({

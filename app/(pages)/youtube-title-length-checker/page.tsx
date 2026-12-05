@@ -70,10 +70,10 @@ export default function YouTubeTitleLengthCheckerPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              YouTube Title Length Checker – Free 100-Character Counter
+              YouTube Title Length Checker – Free Character Counter
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free character counter for YouTube titles—including emoji—against the 100-character limit.
+              Free YouTube title length checker—count characters and emoji against the 100-character limit.
             </p>
           </div>
         </div>

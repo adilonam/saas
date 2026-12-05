@@ -202,6 +202,21 @@ const TOOL_MAP: Record<string, RelatedTool> = {
     title: "Secret Santa Generator",
     description: "Create Secret Santa assignments online"
   },
+  "team-shuffler": {
+    slug: "team-shuffler",
+    title: "Team Shuffler",
+    description: "Free random team generator—split a name list into fair groups"
+  },
+  "meeting-agenda-builder": {
+    slug: "meeting-agenda-builder",
+    title: "Meeting Agenda Builder",
+    description: "Structure workshops, breakouts, and meeting agendas"
+  },
+  "poll-option-balancer": {
+    slug: "poll-option-balancer",
+    title: "Poll Option Balancer",
+    description: "Balance poll choices when a group needs to vote"
+  },
   "black-friday-discount-calculator": {
     slug: "black-friday-discount-calculator",
     title: "Black Friday Discount Calculator",

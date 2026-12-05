@@ -30,9 +30,9 @@ Financial: compound-interest-calculator, loan-payment-calculator, roi-calculator
 Health: bmi-calculator, calorie-calculator, water-intake-calculator, sleep-cycle-calculator
 Trading: position-size-calculator, risk-reward-ratio-calculator, kelly-criterion-calculator, sharpe-ratio-calculator, sortino-ratio-calculator, leverage-margin-calculator (leverage calculator — margin & position size for forex/CFD/crypto)
 Conversion: hourly-to-salary, salary-to-hourly, tip-split-calculator, discount-calculator
-Time: age-calculator, time-calculator (add/subtract hours & minutes; elapsed time / duration), work-hours-calculator, timezone-meeting-planner, countdown-timer-generator (countdown generator / countdown maker; shareable link + embed), christmas-countdown, new-year-countdown, working-days-countdown
+Time: age-calculator, time-calculator (add/subtract hours & minutes; elapsed time / duration), work-hours-calculator, timezone-meeting-planner, countdown-timer-generator (countdown generator & maker / online countdown timer; shareable link + embed), christmas-countdown, new-year-countdown, working-days-countdown, team-shuffler (random team generator / split group into teams)
 Business: cac-calculator, ltv-calculator, roas-calculator, churn-rate-calculator (customer/gym churn + revenue impact), ltv-cac-calculator
-Probability: win-probability-calculator (pWin proposal scorecard, W/L record, decimal odds), probability-calculator
+Probability: win-probability-calculator (pWin calculator for bids; proposal scorecard, W/L record, decimal odds), probability-calculator
 
 ### Content & Marketing (60+ tools)
 YouTube: youtube-title-length-checker, youtube-title-generator
@@ -106,8 +106,9 @@ When users search for:
 
 ## Guides (full list)
 
-Recently updated: 2026-12-03
+Recently updated: 2026-12-05
 
+- How to Split a Group into Random Teams (Fair, Fast, Free): /blog/how-to-split-a-group-into-random-teams — Random team methods, odd numbers, skill balance, classrooms/sports/workshops—plus free Team Shuffler
 - How to Write Email Subject Lines That Get Opened (With a Free AI Generator): /blog/how-to-write-email-subject-lines — Practical formula, good vs weak examples, length tips, and FAQ—plus a free AI email subject line generator
 - How to Schedule Meetings Across Time Zones: /blog/how-to-schedule-meetings-across-time-zones — Find overlap hours, use UTC as a reference, avoid daylight saving mistakes, and plan fair rotating slots—with a free time zone meeting planner
 - How to Add and Subtract Time (Hours and Minutes): /blog/how-to-add-and-subtract-time — Learn how to add and subtract time in hours and minutes—carrying, borrowing, crossing midnight, decimal hours, and worked examples

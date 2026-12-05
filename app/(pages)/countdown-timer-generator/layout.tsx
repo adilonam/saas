@@ -1,9 +1,9 @@
 import { generateToolMetadata, generateJsonLd } from "@/lib/metadata-utils";
 import { Metadata } from "next";
 
-const toolName = "Countdown Timer Generator – Free Online Countdown for Websites";
+const toolName = "Countdown Generator & Maker – Free Online Countdown Timer";
 const toolDescription =
-  "Free countdown timer generator for websites and events. Create a live online countdown, then share a link or embed it—no signup.";
+  "Free online countdown generator and maker. Create a live countdown timer, then share a link or embed the clock on any website—no signup needed.";
 const toolPath = "/countdown-timer-generator";
 
 export const metadata: Metadata = generateToolMetadata({
@@ -11,15 +11,15 @@ export const metadata: Metadata = generateToolMetadata({
   description: toolDescription,
   path: toolPath,
   keywords: [
-    "countdown timer generator",
-    "countdown generator for website",
-    "online countdown generator",
     "countdown generator",
     "countdown maker",
+    "online countdown timer generator",
+    "online countdown generator",
+    "countdown timer generator",
     "countdown clock generator",
     "countdown creator",
     "countdown builder",
-    "countdown generator for facebook",
+    "countdown generator for website",
     "free countdown timer",
   ],
   category: "Time Tools",

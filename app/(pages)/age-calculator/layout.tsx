@@ -1,8 +1,9 @@
 import { generateToolMetadata, generateJsonLd } from '@/lib/metadata-utils';
 import { Metadata } from 'next';
 
-const toolName = "Age Calculator – Years, Months, Days (Free)";
-const toolDescription = "Free age calculator. Calculate exact age in years, months, and days from birthdate. Find age between two dates, days until next birthday, and total days lived. Accurate age calculation tool.";
+const toolName = "Age Calculator – Exact Age in Years, Months, Days";
+const toolDescription =
+  "Free age calculator. Calculate exact age in years, months, and days from a birth date, plus total days lived. Private and accurate—no signup.";
 const toolPath = "/age-calculator";
 
 export const metadata: Metadata = generateToolMetadata({

@@ -77,9 +77,11 @@ export default function AgeCalculatorPage() {
             <CalendarDaysIcon className="size-7" />
           </div>
           <div>
-            <h1 className="text-2xl font-bold tracking-tight">Age Calculator</h1>
+            <h1 className="text-2xl font-bold tracking-tight">
+              Age Calculator – Exact Age in Years, Months, Days
+            </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Calculate age in years, months, and days from birth date
+              Free age calculator—exact age in years, months, and days from a birth date
             </p>
           </div>
         </div>

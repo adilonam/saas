@@ -3,13 +3,72 @@
 import Link from "next/link";
 import { LEGAL_BUSINESS_NAME, SITE_BRAND } from "@/lib/business";
 
+const GUIDE_LINKS = [
+  {
+    href: "/blog/how-to-split-a-group-into-random-teams",
+    label: "Split a group into random teams",
+  },
+  {
+    href: "/blog/how-to-create-a-countdown-timer",
+    label: "Create a countdown timer",
+  },
+  {
+    href: "/blog/how-to-calculate-pwin-for-bids-and-proposals",
+    label: "Calculate pWin for bids",
+  },
+  {
+    href: "/blog/how-to-schedule-meetings-across-time-zones",
+    label: "Schedule across time zones",
+  },
+  {
+    href: "/blog/how-to-add-and-subtract-time",
+    label: "Add and subtract time",
+  },
+  {
+    href: "/blog/youtube-title-length-guide",
+    label: "YouTube title length guide",
+  },
+  {
+    href: "/blog/calculate-age-accurately",
+    label: "Calculate age accurately",
+  },
+  {
+    href: "/blog/how-to-send-files-without-signing-up",
+    label: "Send files without signing up",
+  },
+];
+
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
     <footer className="shrink-0 border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/50">
-      <div className="max-w-7xl mx-auto px-6 sm:px-10 py-6">
-        <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center sm:justify-between gap-3 text-sm text-center sm:text-left">
+      <div className="max-w-7xl mx-auto px-6 sm:px-10 py-8 space-y-6">
+        <div>
+          <p className="text-sm font-semibold text-slate-900 dark:text-white mb-3">Guides</p>
+          <nav
+            className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-slate-600 dark:text-slate-400"
+            aria-label="Guides"
+          >
+            {GUIDE_LINKS.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="hover:text-slate-900 dark:hover:text-white hover:underline"
+              >
+                {item.label}
+              </Link>
+            ))}
+            <Link
+              href="/blog"
+              className="font-medium text-slate-900 dark:text-white hover:underline"
+            >
+              All guides
+            </Link>
+          </nav>
+        </div>
+
+        <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center sm:justify-between gap-3 text-sm text-center sm:text-left border-t border-slate-200 dark:border-slate-800 pt-6">
           <p className="font-medium text-slate-900 dark:text-white">
             &copy; {currentYear} {SITE_BRAND}. All rights reserved.
           </p>

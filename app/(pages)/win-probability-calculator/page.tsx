@@ -185,18 +185,19 @@ export default function WinProbabilityCalculatorPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Win Probability Calculator (pWin) – Bids &amp; Records
+              pWin Calculator – Free Win Probability for Bids
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free win probability / pWin calculator for proposals, plus win rate from a W/L record and
+              Free pWin / win probability calculator for proposals, plus win rate from a W/L record and
               implied probability from decimal odds. No signup.
             </p>
           </div>
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Looking for a <strong>win probability calculator</strong> or <strong>pWin calculator</strong>{" "}
-          for a bid? Use the proposal scorecard below, or read{" "}
+          Looking for a <strong>pWin calculator</strong> or{" "}
+          <strong>win probability calculator</strong> for a bid? Use the proposal scorecard below, or
+          read{" "}
           <Link
             href="/blog/how-to-calculate-pwin-for-bids-and-proposals"
             className="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700"
@@ -408,13 +409,22 @@ export default function WinProbabilityCalculatorPage() {
 
         {/* How it works */}
         <div className="mt-12 prose prose-slate dark:prose-invert max-w-none">
-          <h2 className="text-2xl font-bold mb-4">How to Calculate pWin</h2>
+          <h2 className="text-2xl font-bold mb-4">What is pWin?</h2>
+          <p className="text-slate-600 dark:text-slate-300">
+            <strong>pWin</strong> (probability of win) is a capture-management estimate of how likely
+            your team is to win a specific bid or proposal. Teams usually build it from a weighted
+            scorecard of factors such as relationship, solution fit, and price—not from a sports
+            record or bookmaker odds. The result is a transparent judgment you can debate, not a
+            statistical forecast.
+          </p>
+
+          <h2 className="text-2xl font-bold mt-8 mb-4">How to Calculate pWin</h2>
           <p className="text-slate-600 dark:text-slate-300">
             <strong>How to calculate pWin:</strong> list the factors that drive a win, score each on
             a consistent scale (here 1–5), assign weights that reflect importance, then take a
             weighted average of score ÷ 5 and express it as a percent. That subjective estimate is
-            what capture teams call <strong>pWin</strong> (probability of win)—not the same as a
-            historical win rate or sports odds.
+            what capture teams call <strong>pWin</strong>—not the same as a historical win rate or
+            sports odds.
           </p>
           <p className="text-slate-600 dark:text-slate-300">
             This free <strong>pWin calculator</strong> also covers a classic{" "}

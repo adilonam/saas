@@ -126,10 +126,10 @@ export default function TimezoneMeetingPlannerPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Time Zone Meeting Planner
+              Time Zone Meeting Planner – Schedule Across Zones
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free planner to schedule meetings across time zones—see every local clock for one moment.
+              Free time zone meeting planner—see every participant’s local clock for one meeting moment.
             </p>
           </div>
         </div>
@@ -138,12 +138,12 @@ export default function TimezoneMeetingPlannerPage() {
           Use this free <strong>time zone meeting planner</strong> to convert one proposed meeting time
           into each participant’s local date and clock. For a full walkthrough of overlap hours, UTC as a
           reference, and daylight saving pitfalls, read{" "}
-          <a
+          <Link
             href="/blog/how-to-schedule-meetings-across-time-zones"
             className="text-sky-600 dark:text-sky-400 underline underline-offset-2 hover:text-sky-700"
           >
             how to schedule meetings across time zones
-          </a>
+          </Link>
           .
         </p>
 
@@ -324,7 +324,7 @@ export default function TimezoneMeetingPlannerPage() {
                 Create a shareable countdown to a launch or event
               </p>
             </Link>
-            <a
+            <Link
               href="/blog/how-to-schedule-meetings-across-time-zones"
               className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-sky-500 dark:hover:border-sky-500 transition-colors bg-white dark:bg-slate-800/50 sm:col-span-2"
             >
@@ -334,7 +334,7 @@ export default function TimezoneMeetingPlannerPage() {
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 Overlap hours, UTC reference, daylight saving pitfalls, and fair rotation tips
               </p>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

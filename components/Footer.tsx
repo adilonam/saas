@@ -5,6 +5,10 @@ import { LEGAL_BUSINESS_NAME, SITE_BRAND } from "@/lib/business";
 
 const GUIDE_LINKS = [
   {
+    href: "/blog/how-to-calculate-customer-retention-rate",
+    label: "Calculate customer retention rate",
+  },
+  {
     href: "/blog/how-to-split-a-group-into-random-teams",
     label: "Split a group into random teams",
   },
@@ -25,12 +29,8 @@ const GUIDE_LINKS = [
     label: "Add and subtract time",
   },
   {
-    href: "/blog/youtube-title-length-guide",
-    label: "YouTube title length guide",
-  },
-  {
-    href: "/blog/calculate-age-accurately",
-    label: "Calculate age accurately",
+    href: "/blog/how-to-calculate-churn-rate",
+    label: "Calculate churn rate",
   },
   {
     href: "/blog/how-to-send-files-without-signing-up",

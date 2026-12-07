@@ -4,7 +4,7 @@
 
 eprod (also known as eprod.io / eProd / e-prod) provides free online tools for productivity, business, and personal use. Free—no signup and no subscription.
 
-Recently updated: 2026-12-05
+Recently updated: 2026-12-07
 
 ## About
 
@@ -38,9 +38,9 @@ eProd is a comprehensive collection of free online utilities including:
 - Compound Interest Calculator: /compound-interest-calculator
 - pWin Calculator / Win Probability: /win-probability-calculator - Free pWin calculator for bids and proposals; weighted scorecard, win rate from record, odds-implied probability
 - ROI Calculator: /roi-calculator
-- Leverage Calculator: /leverage-margin-calculator - Free leverage calculator / leverage trading calculator / stock leverage calculator (forex, CFD, crypto, stocks)
-- Churn Rate Calculator: /churn-rate-calculator - Free churn rate calculator / online churn calculator (customer or gym) with optional revenue impact
-- Time Calculator: /time-calculator - Free time calculator / time duration calculator / time period calculator; add & subtract hours and minutes
+- Leverage Calculator: /leverage-margin-calculator - Free leverage calculator / calculate leverage / leverage trading calculator / stock leverage calculator (forex, CFD, crypto, stocks)—formulas, worked examples, FAQ
+- Churn Rate Calculator: /churn-rate-calculator - Free churn rate calculator / online churn calculator (customer or gym) with optional revenue impact; links to retention guide
+- Time Calculator: /time-calculator - Free time period calculator / hours calculator / time duration calculator; add & subtract hours and minutes
 - Countdown Generator & Maker: /countdown-timer-generator - Free online countdown generator / countdown maker; live timer, shareable link, and website embed
 - Time Zone Meeting Planner: /timezone-meeting-planner - Schedule meetings across time zones; see every local clock for one moment
 - Work Hours Calculator: /work-hours-calculator - Total work hours for timesheets
@@ -57,7 +57,7 @@ eProd is a comprehensive collection of free online utilities including:
 
 ### Content Tools
 - YouTube Title Length Checker: /youtube-title-length-checker - Free YouTube title length checker / character counter (including emoji) against the 100-character limit
-- Resume Bullet Point Generator: /ai-resume-bullet - Free AI resume bullet point generator (action verb + result)
+- Resume Bullet Point Generator: /ai-resume-bullet - Free AI resume bullet point generator (action verb + task + result; labelled examples + FAQ)
 - AI Email Subject Line Generator: /ai-email-subject-line - Free AI email subject line generator for newsletters, launches, and outreach
 - Headline Improver: /headline-improver - Tighten short marketing headlines and titles
 - Keyword Density Checker: /keyword-density-checker
@@ -115,6 +115,7 @@ Most tools work entirely in the browser. Core tools and listed AI generators do 
 
 ## Guides
 
+- How to Calculate Customer Retention Rate (and How It Relates to Churn): /blog/how-to-calculate-customer-retention-rate — Customer retention rate formula, retention vs churn, SaaS and gym/membership worked examples, common mistakes, FAQ—plus free churn calculator
 - How to Split a Group into Random Teams (Fair, Fast, Free): /blog/how-to-split-a-group-into-random-teams — Methods for random teams (counting off, drawing names, generator), odd numbers, skill balance, classrooms/sports/workshops—plus a free Team Shuffler
 - How to Write Email Subject Lines That Get Opened (With a Free AI Generator): /blog/how-to-write-email-subject-lines — Practical formula, good vs weak examples, length tips, and FAQ—plus a free AI email subject line generator
 - How to Schedule Meetings Across Time Zones: /blog/how-to-schedule-meetings-across-time-zones — Find overlap hours, use UTC as a reference, avoid daylight saving mistakes, and plan fair rotating slots—with a free time zone meeting planner

@@ -82,15 +82,19 @@ function emptyRow(): DurationRow {
 const FAQ_ITEMS = [
   {
     q: "What can this time calculator do?",
-    a: "It is a free time duration / time period calculator with two modes: elapsed time between two date-times, and add/combine durations (hours, minutes, seconds). Use it to add and subtract time, measure a time period, or total video and session lengths.",
-  },
-  {
-    q: "How do I add and subtract hours and minutes?",
-    a: "Convert each time to minutes (hours × 60 + minutes), add or subtract the totals, then convert back—carry or borrow when minutes go past 59 or below 0. The Add / combine durations mode does the addition for you; for subtraction walkthroughs see how to add and subtract time.",
+    a: "It is a free time period calculator and hours calculator with two modes: elapsed time between two date-times, and add/combine durations (hours, minutes, seconds). Use it to add and subtract time, measure a time period, or total video and session lengths.",
   },
   {
     q: "What is a time period calculator?",
     a: "A time period calculator measures the span between a start and end clock (elapsed duration). Use Elapsed / time period mode, set both dates and times, and read the result in days, hours, minutes, and seconds.",
+  },
+  {
+    q: "What is an hours calculator?",
+    a: "An hours calculator adds or subtracts hours and minutes (and optionally seconds) to get a total duration. Use Add / combine durations mode, or convert each length to minutes, add or subtract, then convert back.",
+  },
+  {
+    q: "How do I add and subtract hours and minutes?",
+    a: "Convert each time to minutes (hours × 60 + minutes), add or subtract the totals, then convert back—carry or borrow when minutes go past 59 or below 0. The Add / combine durations mode does the addition for you; for subtraction walkthroughs see how to add and subtract time.",
   },
   {
     q: "How do I calculate elapsed time that crosses midnight?",
@@ -99,6 +103,10 @@ const FAQ_ITEMS = [
   {
     q: "What is the difference between elapsed time and combining durations?",
     a: "Elapsed time needs a start and end clock time. Combining durations adds lengths you already know (for example three video clips) without needing wall-clock start/end.",
+  },
+  {
+    q: "How do I convert hours and minutes to decimal hours?",
+    a: "Decimal hours = hours + (minutes ÷ 60). Example: 2h 30m = 2.5 hours; 1h 45m = 1.75 hours. Multiply the fractional part by 60 to return to minutes.",
   },
   {
     q: "How do I calculate duration across different time zones?",
@@ -164,18 +172,18 @@ export default function DurationCalculatorPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Free Time Calculator – Duration &amp; Time Period Calculator
+              Time Period &amp; Hours Calculator – Free Time Duration Tool
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Add and subtract hours and minutes, or measure elapsed time and time periods. Free—no
-              signup.
+              Free time period calculator and hours calculator—add or subtract hours and minutes, or
+              measure elapsed time. No signup.
             </p>
           </div>
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Use this free <strong>time calculator</strong> (also a <strong>time duration calculator</strong>{" "}
-          and <strong>time period calculator</strong>) to add and subtract hours and minutes, find
+          Use this free <strong>time period calculator</strong> and <strong>hours calculator</strong>{" "}
+          (also a <strong>time duration calculator</strong>) to add and subtract hours and minutes, find
           elapsed time between two clocks, or combine durations. For a step-by-step method (carrying,
           borrowing, and crossing midnight), see{" "}
           <Link
@@ -482,6 +490,17 @@ export default function DurationCalculatorPage() {
               <li>3h 45m + 2h 30m → hours 5, minutes 75</li>
               <li>
                 Carry 60 minutes → <strong>6 hours, 15 minutes</strong>
+              </li>
+            </ul>
+          </div>
+          <div className="bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-lg p-4 my-4 not-prose">
+            <p className="font-semibold mb-2 text-slate-900 dark:text-white">
+              Example 5: Hours calculator → decimal hours
+            </p>
+            <ul className="space-y-1 text-slate-700 dark:text-slate-300 text-sm">
+              <li>Shift length: 7h 45m</li>
+              <li>
+                Decimal hours = 7 + (45 ÷ 60) = <strong>7.75 hours</strong>
               </li>
             </ul>
           </div>

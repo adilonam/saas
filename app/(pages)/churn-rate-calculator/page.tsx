@@ -95,12 +95,20 @@ export default function ChurnRateCalculatorPage() {
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
           Use this free <strong>churn rate calculator</strong> (churn calculator) to measure customers
-          or members lost in a period. For formulas and worked examples, see{" "}
+          or members lost in a period—and the matching retention percentage. For formulas and worked
+          examples, see{" "}
           <Link
             href="/blog/how-to-calculate-churn-rate"
             className="text-rose-600 dark:text-rose-400 underline underline-offset-2 hover:text-rose-700"
           >
             how to calculate churn rate
+          </Link>{" "}
+          and{" "}
+          <Link
+            href="/blog/how-to-calculate-customer-retention-rate"
+            className="text-rose-600 dark:text-rose-400 underline underline-offset-2 hover:text-rose-700"
+          >
+            how to calculate customer retention rate
           </Link>
           .
         </p>
@@ -402,13 +410,24 @@ export default function ChurnRateCalculatorPage() {
             </Link>
             <Link
               href="/blog/how-to-calculate-churn-rate"
-              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-rose-500 dark:hover:border-rose-500 transition-colors bg-white dark:bg-slate-800/50 sm:col-span-2"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-rose-500 dark:hover:border-rose-500 transition-colors bg-white dark:bg-slate-800/50"
             >
               <h3 className="font-semibold text-slate-900 dark:text-white mb-1">
                 Guide: How to Calculate Churn Rate
               </h3>
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 Formula, worked examples, and retention tips
+              </p>
+            </Link>
+            <Link
+              href="/blog/how-to-calculate-customer-retention-rate"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-rose-500 dark:hover:border-rose-500 transition-colors bg-white dark:bg-slate-800/50"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">
+                Guide: How to Calculate Customer Retention Rate
+              </h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Retention formula, retention vs churn, gym/membership examples
               </p>
             </Link>
           </div>

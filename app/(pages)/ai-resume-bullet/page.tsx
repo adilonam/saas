@@ -17,12 +17,20 @@ const FAQ_ITEMS = [
     a: "A reliable structure is: action verb + task or ownership + measurable result (or clear scope when you lack a number). STAR (Situation, Task, Action, Result) is useful for interviews; on a resume, compress Action + Result into one line.",
   },
   {
+    q: "How do I write a resume bullet without inventing metrics?",
+    a: "Keep the action verb and task, then end with honest scope (team size, systems owned, audience) or a qualitative outcome you can defend in an interview. Skip percentages and revenue figures you do not actually know.",
+  },
+  {
     q: "Are the resume bullets ATS-friendly?",
     a: "Bullets use clear action verbs and plain language, which works well for most applicant tracking systems. Avoid unusual symbols or graphics in the text you paste into your resume.",
   },
   {
     q: "Should every bullet include a number?",
     a: "Quantify when you can (counts, timelines, dollar amounts you actually know). If you do not have exact metrics, describe scope, ownership, and outcomes in honest qualitative terms—never invent numbers.",
+  },
+  {
+    q: "How many resume bullet points should each job have?",
+    a: "Use enough lines to cover your strongest, relevant work for that role. A short set of high-signal bullets usually beats a long list of duties. Quality over quantity.",
   },
   {
     q: "Is this resume bullet point generator free?",
@@ -103,12 +111,12 @@ export default function AIResumeBulletPage() {
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
           Paste your role and raw experience below. For the writing formula, before/after examples, and
           common mistakes, read{" "}
-          <a
+          <Link
             href="/blog/how-to-write-resume-bullet-points"
             className="text-violet-600 dark:text-violet-400 underline underline-offset-2 hover:text-violet-700"
           >
             how to write resume bullet points
-          </a>
+          </Link>
           .
         </p>
 
@@ -196,51 +204,73 @@ export default function AIResumeBulletPage() {
           <h3 className="text-xl font-semibold mt-6 mb-3">Before / After Examples (illustrative)</h3>
           <div className="bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-lg p-4 my-4 not-prose space-y-4">
             <div>
-              <p className="font-semibold text-slate-900 dark:text-white mb-1">Weak (duty-only)</p>
+              <p className="font-semibold text-slate-900 dark:text-white mb-1">Example — Marketing (weak)</p>
               <p className="text-sm text-slate-700 dark:text-slate-300">
                 Responsible for managing social media accounts and posting content.
               </p>
-              <p className="font-semibold text-slate-900 dark:text-white mt-3 mb-1">Stronger (illustrative rewrite)</p>
+              <p className="font-semibold text-slate-900 dark:text-white mt-3 mb-1">Example — Marketing (stronger rewrite)</p>
               <p className="text-sm text-slate-700 dark:text-slate-300">
                 Planned and published weekly social content across LinkedIn and Instagram, coordinating
                 with product launches and tracking engagement trends.
               </p>
             </div>
             <div>
-              <p className="font-semibold text-slate-900 dark:text-white mb-1">Weak</p>
+              <p className="font-semibold text-slate-900 dark:text-white mb-1">Example — Engineering (weak)</p>
               <p className="text-sm text-slate-700 dark:text-slate-300">
                 Helped the engineering team with APIs and bug fixes.
               </p>
-              <p className="font-semibold text-slate-900 dark:text-white mt-3 mb-1">Stronger (illustrative rewrite)</p>
+              <p className="font-semibold text-slate-900 dark:text-white mt-3 mb-1">Example — Engineering (stronger rewrite)</p>
               <p className="text-sm text-slate-700 dark:text-slate-300">
                 Built and maintained REST APIs for checkout flows; partnered with QA to triage and resolve
                 production defects before release windows.
               </p>
             </div>
             <div>
-              <p className="font-semibold text-slate-900 dark:text-white mb-1">Weak</p>
+              <p className="font-semibold text-slate-900 dark:text-white mb-1">Example — Support (weak)</p>
               <p className="text-sm text-slate-700 dark:text-slate-300">
                 Worked on customer onboarding and answered support tickets.
               </p>
-              <p className="font-semibold text-slate-900 dark:text-white mt-3 mb-1">Stronger (illustrative rewrite)</p>
+              <p className="font-semibold text-slate-900 dark:text-white mt-3 mb-1">Example — Support (stronger rewrite)</p>
               <p className="text-sm text-slate-700 dark:text-slate-300">
                 Owned first-week onboarding checklists for new accounts; resolved support tickets and
                 documented recurring issues for the product team.
               </p>
             </div>
             <div>
-              <p className="font-semibold text-slate-900 dark:text-white mb-1">Weak</p>
+              <p className="font-semibold text-slate-900 dark:text-white mb-1">Example — Finance (weak)</p>
               <p className="text-sm text-slate-700 dark:text-slate-300">
                 Assisted with monthly financial reports.
               </p>
-              <p className="font-semibold text-slate-900 dark:text-white mt-3 mb-1">Stronger (illustrative rewrite)</p>
+              <p className="font-semibold text-slate-900 dark:text-white mt-3 mb-1">Example — Finance (stronger rewrite)</p>
               <p className="text-sm text-slate-700 dark:text-slate-300">
                 Prepared monthly financial report drafts in spreadsheets; reconciled line items with
                 accounting and flagged variances for review.
               </p>
             </div>
+            <div>
+              <p className="font-semibold text-slate-900 dark:text-white mb-1">Example — Sales (weak)</p>
+              <p className="text-sm text-slate-700 dark:text-slate-300">
+                Managed client accounts and handled renewals.
+              </p>
+              <p className="font-semibold text-slate-900 dark:text-white mt-3 mb-1">Example — Sales (stronger rewrite)</p>
+              <p className="text-sm text-slate-700 dark:text-slate-300">
+                Owned a portfolio of mid-market accounts; prepared renewal briefs and coordinated with
+                product on feature requests that affected renewals.
+              </p>
+            </div>
+            <div>
+              <p className="font-semibold text-slate-900 dark:text-white mb-1">Example — Operations (weak)</p>
+              <p className="text-sm text-slate-700 dark:text-slate-300">
+                Organized meetings and tracked project tasks.
+              </p>
+              <p className="font-semibold text-slate-900 dark:text-white mt-3 mb-1">Example — Operations (stronger rewrite)</p>
+              <p className="text-sm text-slate-700 dark:text-slate-300">
+                Ran weekly project standups, maintained a shared task board, and flagged blockers early so
+                delivery dates stayed visible to stakeholders.
+              </p>
+            </div>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Illustrative only—replace with your real scope and metrics. Do not invent percentages or revenue.
+              All examples above are illustrative only—replace with your real scope and metrics. Do not invent percentages or revenue.
             </p>
           </div>
 
@@ -332,7 +362,7 @@ export default function AIResumeBulletPage() {
                 Create compelling email subject lines with AI
               </p>
             </Link>
-            <a
+            <Link
               href="/blog/how-to-write-resume-bullet-points"
               className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-violet-500 dark:hover:border-violet-500 transition-colors bg-white dark:bg-slate-800/50 sm:col-span-2"
             >
@@ -342,7 +372,7 @@ export default function AIResumeBulletPage() {
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 Formula, before/after examples, tips by role, and common mistakes
               </p>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

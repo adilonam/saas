@@ -150,7 +150,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
               "@context": "https://schema.org",
               "@type": "Organization",
               name: "eprod",
-              alternateName: ["eprod.io", "eProd", "e-prod", "e prod"],
+              alternateName: ["eProd", "eprod.io", "e-prod", "e prod"],
               url: "https://www.eprod.io",
               logo: "https://www.eprod.io/images/logo/apple-touch-icon.png",
               description:
@@ -165,7 +165,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
               "@context": "https://schema.org",
               "@type": "WebSite",
               name: "eprod",
-              alternateName: ["eprod.io", "eProd", "e-prod", "e prod"],
+              alternateName: ["eProd", "eprod.io", "e-prod", "e prod"],
               url: "https://www.eprod.io",
               description:
                 "Free productivity tools from eprod.io—PDFs, AI generators, trading and business calculators, and more. No sign-up required.",
@@ -175,6 +175,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
                 alternateName: "eprod.io",
                 url: "https://www.eprod.io",
               },
+              // No SearchAction: site search is UI-only (no crawlable ?q= URL).
             }),
           }}
         />

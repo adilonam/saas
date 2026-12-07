@@ -37,12 +37,20 @@ export default function LeverageMarginCalculatorPage() {
       a: "Divide position value by the margin (capital) you post: Leverage = Position Value ÷ Margin. Example (illustrative): $20,000 position with $2,000 margin = 10:1 leverage. Or rearrange: Required Margin = Position Value ÷ Leverage.",
     },
     {
+      q: "What is the formula for leverage and margin?",
+      a: "Leverage = position size (or position value) ÷ margin. Margin = position size (or position value) ÷ leverage. Margin % = (1 ÷ leverage) × 100. If you trade by quantity, position value = size × entry price first.",
+    },
+    {
       q: "What is the difference between leverage ratio and margin?",
       a: "Leverage ratio (e.g. 10:1) describes how large the position is relative to your capital. Margin is the cash you must deposit. They are inverses: higher leverage means a lower margin percentage for the same position.",
     },
     {
       q: "How do I calculate leveraged profit or loss?",
       a: "Dollar P&L follows the full position (price change % × position value). Return on margin = P&L ÷ margin posted. Leverage magnifies percentage returns on your capital—not the chance of being right.",
+    },
+    {
+      q: "How do I back into leverage if I only know margin?",
+      a: "Leverage = position value ÷ margin. Example (illustrative): $15,000 position with $3,000 margin → leverage = 5:1. Enter position size (and optional price) above, then adjust leverage until required margin matches what you plan to post.",
     },
     {
       q: "Can I use this as a CFD or forex leverage calculator?",
@@ -98,12 +106,12 @@ export default function LeverageMarginCalculatorPage() {
           margin, and position value for a <strong>leverage trading calculator</strong> workflow—including a
           first-pass <strong>stock leverage calculator</strong> check on margin accounts. For the how-to
           guide (formulas and deeper examples), see{" "}
-          <a
+          <Link
             href="/blog/how-to-calculate-leverage-in-trading"
             className="text-indigo-600 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-700"
           >
             how to calculate leverage in trading
-          </a>
+          </Link>
           .
         </p>
 
@@ -184,13 +192,21 @@ export default function LeverageMarginCalculatorPage() {
 
         {/* How It Works Section */}
         <div className="mt-12 prose prose-slate dark:prose-invert max-w-none">
-          <h2 className="text-2xl font-bold mb-4">How to Calculate Leverage</h2>
+          <h2 className="text-2xl font-bold mb-4">Calculate Leverage</h2>
           <p className="text-slate-600 dark:text-slate-300">
-            This free <strong>leverage calculator</strong> helps you convert between position size, leverage
-            ratio, and required margin. Leverage lets you control a larger market position than the cash
-            you post; margin is that cash deposit. The math is the same for forex, many CFDs, and crypto
-            margin products—only broker rules and maximum ratios change.
+            To <strong>calculate leverage</strong>, divide position value by the margin you post. This free{" "}
+            <strong>leverage calculator</strong> also rearranges the same identity to show required margin
+            from a chosen leverage. Leverage lets you control a larger market position than the cash you
+            post; margin is that cash deposit. The math is the same for forex, many CFDs, and crypto margin
+            products—only broker rules and maximum ratios change.
           </p>
+
+          <h3 className="text-xl font-semibold mt-6 mb-3">Leverage and Margin Formulas</h3>
+          <div className="bg-slate-100 dark:bg-slate-800 p-4 rounded-lg font-mono text-sm my-4 space-y-2 not-prose">
+            <div>Leverage = Position Size / Margin</div>
+            <div>Margin = Position Size / Leverage</div>
+            <div>(When price is known: use Position Value = Size × Entry Price in place of Size.)</div>
+          </div>
 
           <h3 className="text-xl font-semibold mt-6 mb-3">Leverage Ratio vs Margin</h3>
           <p className="text-slate-600 dark:text-slate-300">
@@ -208,6 +224,22 @@ export default function LeverageMarginCalculatorPage() {
             Enter position size and leverage above to see required margin. Optional entry price converts
             units × price into position value when you trade by quantity rather than notional currency.
           </p>
+
+          <h3 className="text-xl font-semibold mt-6 mb-3">Worked Example: Calculate Leverage from Margin (illustrative)</h3>
+          <div className="bg-sky-50 dark:bg-sky-900/20 border border-sky-200 dark:border-sky-800 rounded-lg p-4 my-4 not-prose">
+            <p className="font-semibold mb-2">Example: Known position value and posted margin</p>
+            <ul className="space-y-1 text-slate-700 dark:text-slate-300">
+              <li><strong>Position value:</strong> $12,000</li>
+              <li><strong>Margin posted:</strong> $1,500</li>
+            </ul>
+            <div className="mt-3 space-y-1 text-slate-700 dark:text-slate-300">
+              <p>Leverage = $12,000 / $1,500 = <strong>8:1</strong></p>
+              <p>Margin % = (1 / 8) × 100 = <strong>12.5%</strong></p>
+            </div>
+            <p className="mt-3 text-sm text-slate-600 dark:text-slate-400">
+              Illustrative only. Use the same division whenever you already know cash posted and notional size.
+            </p>
+          </div>
 
           <h3 className="text-xl font-semibold mt-6 mb-3">Worked Example: Crypto (illustrative)</h3>
           <div className="bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-lg p-4 my-4 not-prose">
@@ -419,7 +451,7 @@ export default function LeverageMarginCalculatorPage() {
                 Calculate how much to risk per trade
               </p>
             </Link>
-            <a
+            <Link
               href="/blog/how-to-calculate-leverage-in-trading"
               className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-indigo-500 dark:hover:border-indigo-500 transition-colors bg-white dark:bg-slate-800/50 sm:col-span-2"
             >
@@ -427,7 +459,7 @@ export default function LeverageMarginCalculatorPage() {
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 Formulas, margin examples, CFD and portfolio leverage explained
               </p>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

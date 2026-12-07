@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useMemo } from "react";
 import { MagnifyingGlassIcon } from "@heroicons/react/24/outline";
 import Image from "next/image";
 
@@ -113,6 +112,21 @@ interface ImprovedHomeDashboardProps {
   guides?: HomeGuide[];
 }
 
+const HOME_FAQ_ITEMS = [
+  {
+    q: "What is eprod?",
+    a: "eprod (also written eProd, eprod.io, or e-prod) is a free productivity-tools site. It offers online PDF tools, calculators, AI generators, converters, and developer utilities in the browser.",
+  },
+  {
+    q: "Is eprod free?",
+    a: "Yes. The tools on eprod.io are free to use. There is no subscription fee to open the listed calculators and generators.",
+  },
+  {
+    q: "Do I need an account to use eprod?",
+    a: "No. You do not need to sign in or create an account to use the productivity tools on eprod.io.",
+  },
+];
+
 export default function ImprovedHomeDashboard({
   onSearchClick,
   guides = [],
@@ -124,15 +138,30 @@ export default function ImprovedHomeDashboard({
 
   return (
     <div className="min-h-screen">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: HOME_FAQ_ITEMS.map((item) => ({
+              "@type": "Question",
+              name: item.q,
+              acceptedAnswer: { "@type": "Answer", text: item.a },
+            })),
+          }),
+        }}
+      />
+
       {/* Hero Section - Smaller on Mobile */}
       <section className="bg-gradient-to-br from-blue-50 to-indigo-100 dark:from-gray-900 dark:to-blue-900/20 py-8 md:py-16">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center">
             <h1 className="text-3xl md:text-5xl font-bold text-gray-900 dark:text-white mb-3 md:mb-4">
-              eProd – Free Productivity Tools
+              eprod – Free Productivity Tools
             </h1>
             <p className="text-base md:text-xl text-gray-700 dark:text-gray-300 mb-6 md:mb-8">
-              {totalTools}+ free online tools for PDF, calculators, generators, and more
+              Free online tools from eprod.io—PDFs, calculators, generators, and more. No sign-up.
             </p>
 
             {/* Prominent Search - Opens SearchOverlay */}
@@ -189,12 +218,12 @@ export default function ImprovedHomeDashboard({
               <h2 className="text-xl md:text-2xl font-bold text-gray-900 dark:text-white">
                 Guides
               </h2>
-              <a
+              <Link
                 href="/blog"
                 className="text-sm font-medium text-blue-600 dark:text-blue-400 hover:underline"
               >
                 Blog index &amp; RSS →
-              </a>
+              </Link>
             </div>
             <p className="text-sm text-gray-600 dark:text-gray-400 mb-4 max-w-2xl">
               All published how-tos for calculators and productivity workflows—each guide is one click from home.
@@ -225,6 +254,28 @@ export default function ImprovedHomeDashboard({
           </div>
         </section>
       )}
+
+      {/* Brand FAQ — visible + FAQPage JSON-LD */}
+      <section id="faq" className="py-8 border-b border-gray-200 dark:border-gray-800">
+        <div className="container mx-auto px-4 max-w-3xl">
+          <h2 className="text-xl md:text-2xl font-bold mb-4 text-gray-900 dark:text-white">
+            Frequently asked questions
+          </h2>
+          <div className="space-y-3">
+            {HOME_FAQ_ITEMS.map((item) => (
+              <details
+                key={item.q}
+                className="group rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-4"
+              >
+                <summary className="font-medium cursor-pointer text-gray-900 dark:text-white">
+                  {item.q}
+                </summary>
+                <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">{item.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* All Tools by Category */}
       <section id="all-tools" className="py-8 md:py-12">

@@ -4,6 +4,55 @@ This file tracks SEO improvements and optimizations made to eprod.io.
 
 ---
 
+## 2026-12-07 - Blog Crawl Priority, Brand FAQ, Time/Leverage/Resume CTR, Retention Guide
+
+Based on GSC domain property (finalized Nov 28–Dec 4 / Nov 7–Dec 4): brand query “eprod” ~671 impr / pos ~5.7 / 0 clicks; `/time-calculator` ~297 impr / pos ~8.7 / 0 clicks; leverage & resume mid-pack; churn rising; all `/blog/*` guides still not indexed (Discovered / Unknown) despite sitemap 300 URLs / 0 errors.
+
+### Blog crawl / sitemap
+
+- Verified `/blog` and `/blog/[slug]` remain server-rendered (markdown body + related tools/guides in initial HTML), self-canonical, indexable, BlogPosting + BreadcrumbList JSON-LD
+- Sitemap: stable `CONTENT_LASTMOD` (not request-time `now`) for static routes; blog guides use real DB `updatedAt`
+- Guides + strongest tool pages listed first / priority 0.9–0.95; `/blog` priority 0.95
+- Removed thin/non-indexation-worthy URLs only: `/personal-dashboard`, `/robots-txt-generator` (kept all real tool pages)
+- Footer Guides block refreshed (retention + churn); blog index already lists every guide with descriptive anchors; Related Guides block retained on each article
+
+### Homepage brand (`/`)
+
+- H1 → **eprod – Free Productivity Tools**; supporting line stresses free / no sign-up
+- Organization + WebSite JSON-LD: `name: "eprod"`, `alternateName: ["eProd","eprod.io","e-prod","e prod"]`, url, logo (no SearchAction—search has no crawlable `?q=` URL)
+- Visible FAQ (what is eprod / is it free / account needed) + FAQPage JSON-LD—factual only
+
+### Time Calculator (`/time-calculator`)
+
+- Title/H1/meta → **Time Period & Hours Calculator – Free Time Duration Tool** (targets time period / hours calculator CTR)
+- Extra worked example (decimal hours); FAQ extended (hours calculator, decimal hours)
+
+### Leverage Calculator (`/leverage-margin-calculator`)
+
+- H2 **Calculate Leverage**; explicit formulas (leverage = position / margin; margin = position / leverage)
+- New worked example backing into leverage from known margin; FAQ expanded
+
+### Resume Bullet Generator (`/ai-resume-bullet`)
+
+- More labelled before/after examples (marketing, engineering, support, finance, sales, operations)
+- FAQ extended (no invented metrics; how many bullets)
+
+### New Blog Article
+
+- **How to Calculate Customer Retention Rate (and How It Relates to Churn)** → `/blog/how-to-calculate-customer-retention-rate`
+- Formulas, SaaS + gym/membership worked examples (illustrative), retention vs churn, mistakes, FAQ
+- Related tools: churn-rate-calculator, ltv-calculator, cac-calculator, ltv-cac-calculator
+- Linked from `/churn-rate-calculator` and existing churn guide; seed via `scripts/blog-retention-rate-article.json` + `seed-blog-posts.json` (build seed path)
+- `public/llms.txt` / `llms-full.txt`: new guide + updated blurbs; **Recently updated: 2026-12-07**
+
+### Content Guidelines Followed
+
+- Site remains fully free (no subscriptions / sign-in)
+- No invented statistics or user counts
+- Feature claims match tool behavior
+
+---
+
 ## 2026-12-05 - Countdown & pWin Retarget, Sitemap Hygiene, Random Teams Guide
 
 Based on GSC domain property (28 days Nov 6–Dec 3): `/countdown-timer-generator` ~345 impr / pos ~34 (queries: countdown generator, online countdown generator, countdown maker); `/win-probability-calculator` ~123 impr with “pwin calculator” deep; YouTube title / timezone / age / team-shuffler mid–high pack. All `/blog/*` guides still not indexed; sitemap listed `/contact` and `/legal` twice and included `/thank-you`.

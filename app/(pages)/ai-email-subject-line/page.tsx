@@ -98,17 +98,19 @@ export default function AIEmailSubjectLinePage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              AI Email Subject Line Generator (Free)
+              AI Email Subject Line Generator – Free AI Subject Lines
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free AI email subject line generator—five concise ideas for newsletters, launches, and outreach. No signup.
+              Free AI email subject line generator / AI subject line generator—five concise ideas.
+              No signup.
             </p>
           </div>
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Describe your email and generate subject line options you can edit and test. For practical
-          writing tips (good vs weak examples, length habits, and FAQ), see{" "}
+          Use this free <strong>AI email subject line generator</strong> (also an{" "}
+          <strong>AI subject line generator</strong> / email subject line generator AI) to turn a
+          short brief into options you can edit and test. Writing tips:{" "}
           <Link
             href="/blog/how-to-write-email-subject-lines"
             className="text-indigo-600 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-700"

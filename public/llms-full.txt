@@ -107,8 +107,9 @@ When users search for:
 
 ## Guides (full list)
 
-Recently updated: 2026-12-07
+Recently updated: 2026-12-09
 
+- How to Track a Habit Streak (and Actually Keep It Going): /blog/how-to-track-a-habit-streak — Practical streak tracking with start/last-completed dates, illustrative example, tips after a miss, FAQ—plus free habit streak tracker and goal progress tracker
 - How to Calculate Customer Retention Rate (and How It Relates to Churn): /blog/how-to-calculate-customer-retention-rate — Customer retention rate formula, retention vs churn, SaaS and gym/membership worked examples, FAQ—plus free churn calculator
 - How to Split a Group into Random Teams (Fair, Fast, Free): /blog/how-to-split-a-group-into-random-teams — Random team methods, odd numbers, skill balance, classrooms/sports/workshops—plus free Team Shuffler
 - How to Write Email Subject Lines That Get Opened (With a Free AI Generator): /blog/how-to-write-email-subject-lines — Practical formula, good vs weak examples, length tips, and FAQ—plus a free AI email subject line generator

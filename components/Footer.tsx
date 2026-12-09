@@ -5,36 +5,36 @@ import { LEGAL_BUSINESS_NAME, SITE_BRAND } from "@/lib/business";
 
 const GUIDE_LINKS = [
   {
-    href: "/blog/how-to-calculate-customer-retention-rate",
-    label: "Calculate customer retention rate",
-  },
-  {
-    href: "/blog/how-to-split-a-group-into-random-teams",
-    label: "Split a group into random teams",
+    href: "/blog/how-to-track-a-habit-streak",
+    label: "Track a habit streak",
   },
   {
     href: "/blog/how-to-create-a-countdown-timer",
     label: "Create a countdown timer",
   },
   {
+    href: "/blog/christmas-countdown-timer",
+    label: "Christmas countdown guide",
+  },
+  {
+    href: "/blog/new-year-countdown-timer",
+    label: "New Year countdown guide",
+  },
+  {
+    href: "/blog/how-to-write-email-subject-lines",
+    label: "Write email subject lines",
+  },
+  {
+    href: "/blog/how-to-write-resume-bullet-points",
+    label: "Write resume bullet points",
+  },
+  {
+    href: "/blog/how-to-sign-pdf-documents",
+    label: "Sign PDF documents",
+  },
+  {
     href: "/blog/how-to-calculate-pwin-for-bids-and-proposals",
     label: "Calculate pWin for bids",
-  },
-  {
-    href: "/blog/how-to-schedule-meetings-across-time-zones",
-    label: "Schedule across time zones",
-  },
-  {
-    href: "/blog/how-to-add-and-subtract-time",
-    label: "Add and subtract time",
-  },
-  {
-    href: "/blog/how-to-calculate-churn-rate",
-    label: "Calculate churn rate",
-  },
-  {
-    href: "/blog/how-to-send-files-without-signing-up",
-    label: "Send files without signing up",
   },
 ];
 

@@ -1,9 +1,9 @@
 import { generateToolMetadata, generateJsonLd } from '@/lib/metadata-utils';
 import { Metadata } from 'next';
 
-const toolName = "AI Email Subject Line Generator (Free)";
+const toolName = "AI Email Subject Line Generator – Free AI Subject Lines";
 const toolDescription =
-  "Free AI email subject line generator—describe your email and get concise subject line ideas for newsletters, launches, and outreach. No signup.";
+  "Free AI email subject line generator and AI subject line generator. Describe your email and get concise subject line ideas for newsletters, launches, and outreach—no signup.";
 const toolPath = "/ai-email-subject-line";
 
 export const metadata: Metadata = generateToolMetadata({

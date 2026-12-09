@@ -227,6 +227,21 @@ const TOOL_MAP: Record<string, RelatedTool> = {
     title: "2027 Calendar",
     description: "Full year calendar for planning"
   },
+  "habit-streak-tracker": {
+    slug: "habit-streak-tracker",
+    title: "Habit Streak Tracker",
+    description: "Free habit streak tracker—see current streak from start and last completed dates"
+  },
+  "goal-progress-tracker": {
+    slug: "goal-progress-tracker",
+    title: "Goal Progress Tracker",
+    description: "Track numeric goal progress with a simple percentage bar"
+  },
+  "habit-chain-calendar": {
+    slug: "habit-chain-calendar",
+    title: "Habit Chain Calendar",
+    description: "Mark daily habit completions on a calendar chain"
+  },
 };
 
 export async function getPublishedPosts(page = 1, pageSize = 12): Promise<{
@@ -444,5 +459,63 @@ export function generateBreadcrumbJsonLd(post: BlogPost) {
         item: `${SITE_URL}/blog/${post.slug}`,
       },
     ],
+  };
+}
+
+export type FaqItem = { q: string; a: string };
+
+/**
+ * Extract FAQ Q&A pairs from markdown using the ## FAQ / ### Question pattern
+ * used by eProd guides. Answers may contain markdown links; strip to plain text
+ * for FAQPage JSON-LD.
+ */
+export function extractFaqFromMarkdown(content: string): FaqItem[] {
+  const start = content.search(/^## FAQ\s*$/m);
+  if (start < 0) return [];
+
+  const afterHeading = content.indexOf("\n", start);
+  if (afterHeading < 0) return [];
+
+  const rest = content.slice(afterHeading + 1);
+  const nextH2 = rest.search(/^## /m);
+  let section = nextH2 >= 0 ? rest.slice(0, nextH2) : rest;
+  section = section.replace(/\n---\s*$/m, "").trim();
+  if (!section) return [];
+
+  const items: FaqItem[] = [];
+  const parts = section.split(/^### /m).slice(1);
+
+  for (const part of parts) {
+    const nl = part.indexOf("\n");
+    if (nl < 0) continue;
+    const q = part.slice(0, nl).trim();
+    let a = part.slice(nl + 1).trim();
+    a = a.replace(/\n+$/, "").trim();
+    if (!q || !a) continue;
+    // Plain text for schema: strip markdown links/emphasis
+    const plain = a
+      .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+      .replace(/[*_`#]+/g, "")
+      .replace(/\n+/g, " ")
+      .trim();
+    if (plain) items.push({ q, a: plain });
+  }
+
+  return items;
+}
+
+export function generateFaqPageJsonLd(items: FaqItem[]) {
+  if (items.length === 0) return null;
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: items.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.a,
+      },
+    })),
   };
 }

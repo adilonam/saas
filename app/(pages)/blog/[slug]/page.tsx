@@ -9,6 +9,8 @@ import {
   generateBlogPostMetadata,
   generateBlogPostJsonLd,
   generateBreadcrumbJsonLd,
+  extractFaqFromMarkdown,
+  generateFaqPageJsonLd,
   parseRelatedTools,
 } from "lib/blog-utils";
 import UnifiedLayout from "components/UnifiedLayout";
@@ -40,6 +42,7 @@ export default async function BlogPostPage(props: { params: Promise<{ slug: stri
   const relatedGuides = await getRelatedGuides(post.slug, post.category, 5);
   const articleJsonLd = generateBlogPostJsonLd(post);
   const breadcrumbJsonLd = generateBreadcrumbJsonLd(post);
+  const faqJsonLd = generateFaqPageJsonLd(extractFaqFromMarkdown(post.content));
 
   return (
     <UnifiedLayout>
@@ -51,6 +54,12 @@ export default async function BlogPostPage(props: { params: Promise<{ slug: stri
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
+      {faqJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+      )}
 
       <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {/* Breadcrumb */}

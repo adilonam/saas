@@ -70,17 +70,17 @@ export default function YouTubeTitleLengthCheckerPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              YouTube Title Length Checker – Free Character Counter
+              YouTube Title Length Checker (Free Character Counter)
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free YouTube title length checker—count characters and emoji against the 100-character limit.
+              Free YouTube title length checker—count characters and emoji vs the 100-character limit.
             </p>
           </div>
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Paste a title to check length before you publish. For limits, examples, and practical title
-          tips, see the{" "}
+          Paste a title into this free <strong>YouTube title length checker</strong> before you
+          publish. For limits, examples, and practical title tips, see the{" "}
           <Link
             href="/blog/youtube-title-length-guide"
             className="text-red-600 dark:text-red-400 underline underline-offset-2 hover:text-red-700"

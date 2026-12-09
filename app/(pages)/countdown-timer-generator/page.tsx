@@ -165,24 +165,39 @@ export default function CountdownTimerGeneratorPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Countdown Generator &amp; Maker – Free Online Countdown Timer
+              Countdown Generator – Free Online Countdown Maker &amp; Clock
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free online countdown generator — live timer, shareable link, and website embed
+              Free countdown generator / countdown maker / countdown clock generator — live timer,
+              shareable link, and website embed
             </p>
           </div>
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Use this free <strong>countdown generator</strong> and <strong>countdown maker</strong> to
-          build an <strong>online countdown timer</strong> for launches, events, or website embeds.
-          Pick a date and time, start the clock, then share a link or copy an iframe snippet. For
-          practical steps and embed tips, see{" "}
+          Use this free <strong>countdown generator</strong>, <strong>countdown maker</strong>, and{" "}
+          <strong>countdown clock generator</strong> to build an online countdown for launches,
+          events, or a <strong>countdown generator for website</strong> embeds. Pick a date and
+          time, start the clock, then share a link or copy an iframe snippet. Guides:{" "}
           <Link
             href="/blog/how-to-create-a-countdown-timer"
             className="text-rose-600 dark:text-rose-400 underline underline-offset-2 hover:text-rose-700"
           >
             how to create a countdown timer
+          </Link>
+          ,{" "}
+          <Link
+            href="/blog/christmas-countdown-timer"
+            className="text-rose-600 dark:text-rose-400 underline underline-offset-2 hover:text-rose-700"
+          >
+            Christmas countdown
+          </Link>
+          , and{" "}
+          <Link
+            href="/blog/new-year-countdown-timer"
+            className="text-rose-600 dark:text-rose-400 underline underline-offset-2 hover:text-rose-700"
+          >
+            New Year countdown
           </Link>
           .
         </p>
@@ -466,13 +481,35 @@ export default function CountdownTimerGeneratorPage() {
             </Link>
             <Link
               href="/blog/how-to-create-a-countdown-timer"
-              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-rose-500 dark:hover:border-rose-500 transition-colors bg-white dark:bg-slate-800/50 sm:col-span-2"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-rose-500 dark:hover:border-rose-500 transition-colors bg-white dark:bg-slate-800/50"
             >
               <h3 className="font-semibold text-slate-900 dark:text-white mb-1">
                 Guide: How to Create a Countdown Timer
               </h3>
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 Practical steps for websites, events, and launches
+              </p>
+            </Link>
+            <Link
+              href="/blog/christmas-countdown-timer"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-rose-500 dark:hover:border-rose-500 transition-colors bg-white dark:bg-slate-800/50"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">
+                Guide: Christmas Countdown Timer
+              </h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Live countdown tips for December 25
+              </p>
+            </Link>
+            <Link
+              href="/blog/new-year-countdown-timer"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-rose-500 dark:hover:border-rose-500 transition-colors bg-white dark:bg-slate-800/50 sm:col-span-2"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">
+                Guide: New Year Countdown Timer
+              </h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Count down to January 1 with a free live timer
               </p>
             </Link>
           </div>

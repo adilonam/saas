@@ -4,6 +4,57 @@ This file tracks SEO improvements and optimizations made to eprod.io.
 
 ---
 
+## 2026-12-09 - Countdown/pWin/Email/YouTube CTR, Blog FAQPage, Habit Streak Guide
+
+Based on GSC domain property (Nov 10–Dec 7 / last 7 days): impressions rising, avg position ~18.9; strong tool pages still mid-pack for countdown / pWin / AI subject line / YouTube title; **none of 23 blog guides indexed** (14 Discovered, 9 Unknown). Site remains free / no signup. No invented statistics.
+
+### Countdown Generator (`/countdown-timer-generator`)
+
+- Title/H1/meta → **Countdown Generator – Free Online Countdown Maker & Clock**
+- Keywords lead with countdown generator, online countdown generator, countdown maker, countdown clock generator, countdown creator, countdown generator for website
+- Crawlable links to countdown how-to + **Christmas** and **New Year** countdown guides
+
+### pWin Calculator (`/win-probability-calculator`)
+
+- Title/H1/meta → **pWin Calculator – Win Probability & Odds of Winning**
+- Copy/FAQ cover win rate calculator and calculate odds of winning (record + decimal odds); guide link retained
+
+### AI Email Subject Line (`/ai-email-subject-line`)
+
+- Title/H1/meta tighten for ai email subject line generator / ai subject line generator / email subject line generator ai
+- FAQPage + guide link retained
+
+### YouTube Title Length Checker (`/youtube-title-length-checker`)
+
+- Title/meta tighten (character counter); FAQPage + guide link retained
+
+### Habit Streak (`/habit-streak-tracker`, `/goal-progress-tracker`)
+
+- New layouts + SEO copy, FAQ + FAQPage JSON-LD
+- Links to new habit streak guide (and each other / habit-chain-calendar)
+
+### Blog crawl / schema
+
+- `/blog/[slug]`: emit **FAQPage** JSON-LD when markdown has `## FAQ` / `###` Q&A (matches visible FAQ text)
+- Footer Guides refreshed toward Unknown/crawl-priority guides + new habit guide
+- Sitemap `CONTENT_LASTMOD` → 2026-12-09; habit/goal tool priorities 0.9
+- Confirmed SSR canonical, Article/BlogPosting + BreadcrumbList, indexable, RSS via existing seed path
+
+### New Blog Article
+
+- **How to Track a Habit Streak (and Actually Keep It Going)** → `/blog/how-to-track-a-habit-streak`
+- Seed: `scripts/blog-habit-streak-article.json` + `seed-blog-posts.json` (build seed path)
+- Related tools: habit-streak-tracker, goal-progress-tracker, habit-chain-calendar
+- `public/llms.txt` / `llms-full.txt` updated (**Recently updated: 2026-12-09**)
+
+### Content Guidelines Followed
+
+- Site remains fully free (no subscriptions / sign-in)
+- No invented statistics or study results
+- Feature claims match tool behavior
+
+---
+
 ## 2026-12-07 - Blog Crawl Priority, Brand FAQ, Time/Leverage/Resume CTR, Retention Guide
 
 Based on GSC domain property (finalized Nov 28–Dec 4 / Nov 7–Dec 4): brand query “eprod” ~671 impr / pos ~5.7 / 0 clicks; `/time-calculator` ~297 impr / pos ~8.7 / 0 clicks; leverage & resume mid-pack; churn rising; all `/blog/*` guides still not indexed (Discovered / Unknown) despite sitemap 300 URLs / 0 errors.

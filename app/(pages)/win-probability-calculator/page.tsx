@@ -96,6 +96,14 @@ const FAQ_ITEMS = [
     q: "Should weights always add up to 100%?",
     a: "Yes for a clean interpretation. This calculator normalizes by the total weight you enter, so uneven totals still produce a result—but keeping weights near 100% makes reviews easier for your team.",
   },
+  {
+    q: "How do I calculate odds of winning from a win/loss record?",
+    a: "Use the From record mode as a win rate calculator: win rate % = wins ÷ (wins + losses) × 100. That historical rate is not the same as a proposal pWin scorecard for a single bid.",
+  },
+  {
+    q: "How do I calculate odds of winning from decimal odds?",
+    a: "Implied probability % = (1 ÷ decimal odds) × 100. Example: odds 2.50 → 40% implied. Bookmaker prices include margin, so market-implied probabilities across outcomes often sum to more than 100%.",
+  },
 ];
 
 export default function WinProbabilityCalculatorPage() {
@@ -185,19 +193,20 @@ export default function WinProbabilityCalculatorPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              pWin Calculator – Free Win Probability for Bids
+              pWin Calculator – Win Probability &amp; Odds of Winning
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free pWin / win probability calculator for proposals, plus win rate from a W/L record and
-              implied probability from decimal odds. No signup.
+              Free pWin / win probability / win rate calculator—plus calculate odds of winning from
+              a W/L record or decimal odds. No signup.
             </p>
           </div>
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Looking for a <strong>pWin calculator</strong> or{" "}
-          <strong>win probability calculator</strong> for a bid? Use the proposal scorecard below, or
-          read{" "}
+          Looking for a <strong>pWin calculator</strong>, <strong>win probability calculator</strong>
+          , or a way to <strong>calculate odds of winning</strong>? Use the proposal scorecard, the{" "}
+          <strong>win rate calculator</strong> (from record), or decimal-odds mode below. Full
+          walkthrough:{" "}
           <Link
             href="/blog/how-to-calculate-pwin-for-bids-and-proposals"
             className="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700"

@@ -6,6 +6,22 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
 import { FlagIcon, CalculatorIcon } from "@heroicons/react/24/outline";
+import Link from "next/link";
+
+const FAQ_ITEMS = [
+  {
+    q: "How does the goal progress tracker work?",
+    a: "Enter a numeric target and your current value. Progress % = (current ÷ target) × 100, capped at 100%. Remaining = target − current when current is below the target.",
+  },
+  {
+    q: "Can I track savings, distance, or habit-related goals?",
+    a: "Yes. Use any unit you like (currency, miles, pages, reps). For day-based streak tracking, use the habit streak tracker; use this page when the goal is a number toward a finish line.",
+  },
+  {
+    q: "Is the goal progress tracker free?",
+    a: "Yes. It runs in your browser with no signup.",
+  },
+];
 
 export default function GoalProgressTrackerPage() {
   const [goalName, setGoalName] = useState("");
@@ -28,23 +44,58 @@ export default function GoalProgressTrackerPage() {
   }, [targetValue, currentValue]);
 
   const hasValidInput =
-    (parseFloat(targetValue) || 0) > 0 &&
-    (parseFloat(currentValue) || 0) >= 0;
+    (parseFloat(targetValue) || 0) > 0 && (parseFloat(currentValue) || 0) >= 0;
 
   return (
     <DashboardLayout>
-      <div className="max-w-2xl mx-auto">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: FAQ_ITEMS.map((item) => ({
+              "@type": "Question",
+              name: item.q,
+              acceptedAnswer: { "@type": "Answer", text: item.a },
+            })),
+          }),
+        }}
+      />
+
+      <div className="max-w-4xl mx-auto">
         <div className="flex items-center gap-3 mb-8">
           <div className="size-12 rounded-2xl bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-blue-600">
             <FlagIcon className="size-7" />
           </div>
           <div>
-            <h1 className="text-2xl font-bold tracking-tight">Goal Progress Tracker</h1>
+            <h1 className="text-2xl font-bold tracking-tight">
+              Goal Progress Tracker – Free Progress Bar Calculator
+            </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Track progress toward a numeric goal with a visual bar
+              Track progress toward a numeric goal with a simple percentage bar
             </p>
           </div>
         </div>
+
+        <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
+          Enter a target and current value to see percent complete. For day-based habits, pair this
+          with the{" "}
+          <Link
+            href="/habit-streak-tracker"
+            className="text-blue-600 dark:text-blue-400 underline underline-offset-2 hover:text-blue-700"
+          >
+            habit streak tracker
+          </Link>{" "}
+          and read{" "}
+          <Link
+            href="/blog/how-to-track-a-habit-streak"
+            className="text-blue-600 dark:text-blue-400 underline underline-offset-2 hover:text-blue-700"
+          >
+            how to track a habit streak
+          </Link>
+          .
+        </p>
 
         <div className="rounded-3xl border border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40 p-6 sm:p-8 space-y-6">
           <div className="space-y-2">
@@ -109,7 +160,8 @@ export default function GoalProgressTrackerPage() {
             <div className="pt-6 border-t border-slate-200 dark:border-slate-700 space-y-4">
               {goalName.trim() && (
                 <p className="text-sm text-slate-500 dark:text-slate-400">
-                  Goal: <span className="font-medium text-slate-900 dark:text-white">{goalName}</span>
+                  Goal:{" "}
+                  <span className="font-medium text-slate-900 dark:text-white">{goalName}</span>
                 </p>
               )}
               <div className="space-y-2">
@@ -118,7 +170,9 @@ export default function GoalProgressTrackerPage() {
                     {result.pct.toFixed(1)}% complete
                   </span>
                   <span className="text-slate-500 dark:text-slate-400">
-                    {result.current.toLocaleString()}{unit ? ` ${unit}` : ""} / {result.target.toLocaleString()}{unit ? ` ${unit}` : ""}
+                    {result.current.toLocaleString()}
+                    {unit ? ` ${unit}` : ""} / {result.target.toLocaleString()}
+                    {unit ? ` ${unit}` : ""}
                   </span>
                 </div>
                 <div className="h-4 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
@@ -130,7 +184,8 @@ export default function GoalProgressTrackerPage() {
               </div>
               {result.remaining > 0 && (
                 <p className="text-slate-600 dark:text-slate-300 text-sm">
-                  {result.remaining.toLocaleString()}{unit ? ` ${unit}` : ""} left to reach your goal.
+                  {result.remaining.toLocaleString()}
+                  {unit ? ` ${unit}` : ""} left to reach your goal.
                 </p>
               )}
               {result.pct >= 100 && (
@@ -142,9 +197,64 @@ export default function GoalProgressTrackerPage() {
           )}
         </div>
 
-        <p className="text-xs text-slate-500 dark:text-slate-400 mt-6">
-          Enter your target and current value (e.g. savings, distance, weight) to see progress at a glance.
-        </p>
+        <div className="mt-12 prose prose-slate dark:prose-invert max-w-none">
+          <h2 className="text-2xl font-bold mb-4">How to Track Goal Progress</h2>
+          <p className="text-slate-600 dark:text-slate-300">
+            Progress % = (current ÷ target) × 100. Pair numeric goals with day streaks when a daily
+            habit feeds the number—see{" "}
+            <Link href="/blog/how-to-track-a-habit-streak">how to track a habit streak</Link>.
+          </p>
+          <div className="bg-slate-100 dark:bg-slate-800 p-4 rounded-lg font-mono text-sm my-4 not-prose">
+            Progress % = (Current ÷ Target) × 100
+            <br />
+            Remaining = max(0, Target − Current)
+          </div>
+        </div>
+
+        <div className="mt-12 space-y-6">
+          <h2 className="text-2xl font-bold">Frequently Asked Questions</h2>
+          <div className="space-y-4">
+            {FAQ_ITEMS.map((item) => (
+              <details
+                key={item.q}
+                className="group bg-slate-50 dark:bg-slate-900/40 rounded-lg p-4 border border-slate-200 dark:border-slate-700"
+              >
+                <summary className="font-semibold cursor-pointer text-slate-900 dark:text-white">
+                  {item.q}
+                </summary>
+                <p className="mt-3 text-slate-600 dark:text-slate-300">{item.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+
+        <div className="mt-12 border-t border-slate-200 dark:border-slate-700 pt-8">
+          <h2 className="text-xl font-bold mb-4">Related Tools &amp; Guides</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <Link
+              href="/habit-streak-tracker"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-blue-500 dark:hover:border-blue-500 transition-colors bg-white dark:bg-slate-800/50"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">
+                Habit Streak Tracker
+              </h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Count consecutive days for a daily habit
+              </p>
+            </Link>
+            <Link
+              href="/blog/how-to-track-a-habit-streak"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-blue-500 dark:hover:border-blue-500 transition-colors bg-white dark:bg-slate-800/50"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">
+                Guide: How to Track a Habit Streak
+              </h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Streak tracking steps, example, and FAQ
+              </p>
+            </Link>
+          </div>
+        </div>
       </div>
     </DashboardLayout>
   );

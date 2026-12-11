@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 
 const toolName = "Resume Bullet Point Generator – Free AI Resume Bullets";
 const toolDescription =
-  "Free AI resume bullet point generator. Turn job duties into achievement-focused resume bullet points with action verbs and clear results. No signup.";
+  "Free resume bullet point generator (AI). Turn job duties into achievement-focused resume bullet points with action verbs and clear results—labelled examples included. No signup.";
 const toolPath = "/ai-resume-bullet";
 
 export const metadata: Metadata = generateToolMetadata({
@@ -14,6 +14,7 @@ export const metadata: Metadata = generateToolMetadata({
     "resume bullet point generator",
     "resume bullet points generator",
     "ai resume bullet point generator",
+    "ai resume bullet points",
     "resume bullet point generator ai free",
     "free resume bullet point generator",
     "resume bullet generator",

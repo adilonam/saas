@@ -4,6 +4,55 @@ This file tracks SEO improvements and optimizations made to eprod.io.
 
 ---
 
+## 2026-12-11 - Blog Indexing H1 Fix, Resume/Churn/Timezone CTR, Work Hours Guide
+
+Based on GSC domain property (through Dec 9): impressions rising vs prior 28d but CTR still thin; `/ai-resume-bullet` ~348 impr / 0 clicks (pos ~21.6) for “resume bullet point generator”; `/churn-rate-calculator` ~189 impr / pos ~13.4; `/timezone-meeting-planner` impressions up but position slipped; **none of 24 blog guides indexed** (15 Discovered, 9 Unknown) despite `/blog` indexed, sitemap/RSS OK, and guides returning 200. Site remains free / no signup. No invented statistics.
+
+### Blog crawl / indexing (evidence-based)
+
+- **Duplicate H1 (confirmed on production HTML):** logo text “eProd” rendered as `<h1>` in `UnifiedLayout` / `Sidebar`, article title as `<h1>`, and seed markdown `# Title` as a third `<h1>`. Logo → non-heading `<span>` sitewide; strip leading markdown H1 on `/blog/[slug]` and remap any remaining markdown `h1` → `h2`.
+- `/blog` and each `/blog/[slug]` now include the shared **Footer Guides** block (plain `<a href>`); Footer refreshed toward Unknown/crawl-priority guides + new work-hours guide.
+- `/blog` adds a crawlable **All Guides** hub (`#guides`) with descriptive anchors for every published post (in addition to cards). H1 → “Productivity Guides & Blog”.
+- Sitemap `CONTENT_LASTMOD` → 2026-12-11; seed merges `scripts/blog-*-article.json` into `seed-blog-posts.json` on build.
+- Confirmed: apex→www 307, trailing-slash 308 to canonical; SSR body + Article/BlogPosting + BreadcrumbList + FAQPage retained; no noindex; no page removals.
+
+### Resume Bullet Point Generator (`/ai-resume-bullet`)
+
+- Meta description + intro/H1 tighten for resume bullet point generator / AI resume bullet points variants
+- More labelled before/after examples (product, data/analytics, HR); formula recap; FAQ + FAQPage extended
+- Guide link to `/blog/how-to-write-resume-bullet-points` retained
+
+### Churn Rate Calculator (`/churn-rate-calculator`)
+
+- Meta description for clicks (churn rate calculator / churn calculator); clearer **Churn Rate Formula** section (customer vs optional revenue impact)
+- FAQ coverage for formula + customer vs revenue churn; guide links retained
+
+### Time Zone Meeting Planner (`/timezone-meeting-planner`)
+
+- Title/H1/intro/FAQ for timezone scheduling tool, meeting planner time zones, international meeting scheduler (no stuffing)
+- Guide link to `/blog/how-to-schedule-meetings-across-time-zones` retained
+
+### Work Hours Calculator (`/work-hours-calculator`)
+
+- Layout metadata + FAQPage; SEO copy + formula + illustrative example; removed soft unlock gate for results display path consistency with free tools
+- Plain links to new guide + time calculator / hourly-to-salary / timezone planner
+
+### New Blog Article
+
+- **How to Calculate Work Hours (Start Time, End Time, Breaks and Overtime)** → `/blog/how-to-calculate-work-hours`
+- Formula, breaks, decimal hours, overnight shifts, simple overtime check, illustrative examples, FAQ
+- Related tools: work-hours-calculator, time-calculator, hourly-to-salary, timezone-meeting-planner
+- Seed: `scripts/blog-work-hours-article.json` + `seed-blog-posts.json` (build seed path); `TOOL_MAP` + hourly-to-salary
+- `public/llms.txt` / `llms-full.txt` updated (**Recently updated: 2026-12-11**)
+
+### Content Guidelines Followed
+
+- Site remains fully free (no subscriptions / sign-in)
+- No invented statistics or study results
+- Feature claims match tool behavior
+
+---
+
 ## 2026-12-09 - Countdown/pWin/Email/YouTube CTR, Blog FAQPage, Habit Streak Guide
 
 Based on GSC domain property (Nov 10–Dec 7 / last 7 days): impressions rising, avg position ~18.9; strong tool pages still mid-pack for countdown / pWin / AI subject line / YouTube title; **none of 23 blog guides indexed** (14 Discovered, 9 Unknown). Site remains free / no signup. No invented statistics.

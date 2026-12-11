@@ -192,6 +192,11 @@ const TOOL_MAP: Record<string, RelatedTool> = {
     title: "Work Hours Calculator",
     description: "Calculate total work hours for payroll or timesheets"
   },
+  "hourly-to-salary": {
+    slug: "hourly-to-salary",
+    title: "Hourly to Salary Calculator",
+    description: "Convert hourly pay to annual salary (and back)"
+  },
   share: {
     slug: "share",
     title: "Share Files Securely",
@@ -367,6 +372,15 @@ export function parseRelatedTools(relatedToolsString: string | null): RelatedToo
   return slugs
     .map((slug) => TOOL_MAP[slug])
     .filter((tool): tool is RelatedTool => tool !== undefined);
+}
+
+/**
+ * Blog pages already render `<h1>{post.title}</h1>`. Seed markdown often starts with
+ * the same title as `# …`, which produced a second (duplicate) H1 in the HTML.
+ * Strip a leading ATX H1 so the article body starts at H2+.
+ */
+export function stripLeadingMarkdownH1(content: string): string {
+  return content.replace(/^#[ \t]+[^\n]*\n+/, "");
 }
 
 export function generateBlogPostMetadata(post: BlogPost): Metadata {

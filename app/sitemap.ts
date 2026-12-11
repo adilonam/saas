@@ -5,7 +5,7 @@ export const dynamic = 'force-dynamic'
 export const revalidate = 0
 
 /** Stable lastmod for static tool/legal routes (not request-time "now"). Blog posts use DB updatedAt. */
-const CONTENT_LASTMOD = new Date('2026-12-09T00:00:00.000Z')
+const CONTENT_LASTMOD = new Date('2026-12-11T00:00:00.000Z')
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://www.eprod.io'

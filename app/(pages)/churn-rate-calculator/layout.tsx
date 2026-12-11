@@ -3,7 +3,7 @@ import { Metadata } from "next";
 
 const toolName = "Churn Rate Calculator – Free Online Churn Calculator";
 const toolDescription =
-  "Free churn rate calculator for SaaS, subscriptions, or gym memberships. Enter customers at start and lost to get churn and retention—optional revenue impact, no signup.";
+  "Free churn rate calculator (churn calculator) for SaaS, subscriptions, or gyms. Enter start, end, and new customers to get customer churn, retention, and optional revenue churn impact—no signup.";
 const toolPath = "/churn-rate-calculator";
 
 export const metadata: Metadata = generateToolMetadata({

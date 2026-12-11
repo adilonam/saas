@@ -48,7 +48,7 @@ export default function UnifiedLayout({
                 className="object-contain"
               />
             </div>
-            <h1 className="text-xl font-bold text-gray-900 dark:text-white">eProd</h1>
+            <span className="text-xl font-bold text-gray-900 dark:text-white">eProd</span>
           </Link>
 
           {/* Desktop Nav Links (hidden on mobile) */}

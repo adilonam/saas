@@ -13,6 +13,10 @@ const FAQ_ITEMS = [
     a: "Enter customers (or members) at the start of the period, at the end, and how many new customers you acquired. The calculator estimates customers lost and churn rate as a percentage of the starting base. Optionally add average revenue per customer to estimate churn impact (revenue lost).",
   },
   {
+    q: "What is the churn rate formula?",
+    a: "Churned customers = (customers at start + new customers) − customers at end. Customer churn rate = (churned ÷ customers at start) × 100. Retention rate = 100% − churn rate for the same definition.",
+  },
+  {
     q: "What is a gym churn rate calculator?",
     a: "It is the same membership churn math: start members, end members, and new signups in the period. Churned = (start + new) − end; churn rate = churned ÷ start × 100. Use monthly or quarterly periods that match how you report membership.",
   },
@@ -21,12 +25,12 @@ const FAQ_ITEMS = [
     a: "Churn impact estimates revenue lost from customers who left. A simple approach is churned customers × average revenue per customer for the period (for example monthly dues). This tool’s optional ARPU field does that arithmetic so you can discuss retention in money terms as well as headcount.",
   },
   {
-    q: "Should I calculate churn monthly, quarterly, or annually?",
-    a: "Match your billing and reporting cycle. Many SaaS and gym memberships track monthly churn for faster feedback; annual contracts often report annual churn. Keep the period consistent when comparing over time.",
+    q: "What's the difference between customer churn and revenue churn?",
+    a: "Customer churn counts accounts or members lost. Revenue churn measures recurring revenue lost. This churn calculator reports customer churn from start/new/end counts; the optional ARPU field estimates a simple revenue impact (churned × ARPU). If higher-paying customers leave, true revenue churn can look worse than customer churn—track both when pricing tiers differ.",
   },
   {
-    q: "What's the difference between customer churn and revenue churn?",
-    a: "Customer churn counts accounts or members lost. Revenue churn measures recurring revenue lost. If higher-paying customers leave, revenue churn can look worse than customer churn. Track both when pricing tiers differ.",
+    q: "Should I calculate churn monthly, quarterly, or annually?",
+    a: "Match your billing and reporting cycle. Many SaaS and gym memberships track monthly churn for faster feedback; annual contracts often report annual churn. Keep the period consistent when comparing over time.",
   },
   {
     q: "Is this churn calculator free?",
@@ -88,15 +92,16 @@ export default function ChurnRateCalculatorPage() {
               Churn Rate Calculator – Free Online Churn Calculator
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free churn calculator — customer or gym membership churn, plus optional revenue impact
+              Free churn calculator for customer churn or gym memberships—plus optional revenue impact
             </p>
           </div>
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Use this free <strong>churn rate calculator</strong> (churn calculator) to measure customers
-          or members lost in a period—and the matching retention percentage. For formulas and worked
-          examples, see{" "}
+          Use this free <strong>churn rate calculator</strong> (also called a <strong>churn calculator</strong>)
+          to measure customers or members lost in a period—and the matching retention percentage. Enter
+          start, end, and new customers; optionally add ARPU for a simple revenue-churn impact estimate.
+          For formulas and worked examples, see{" "}
           <Link
             href="/blog/how-to-calculate-churn-rate"
             className="text-rose-600 dark:text-rose-400 underline underline-offset-2 hover:text-rose-700"
@@ -217,14 +222,22 @@ export default function ChurnRateCalculatorPage() {
             businesses, SaaS, gyms, and other recurring memberships.
           </p>
 
-          <h3 className="text-xl font-semibold mt-6 mb-3">Formula</h3>
-          <div className="bg-slate-100 dark:bg-slate-800 p-4 rounded-lg font-mono text-sm my-4 not-prose">
-            Churned Customers = (Start + New) − End
-            <br />
-            Churn Rate = (Churned Customers / Customers at Start) × 100
-            <br />
-            Churn Impact (optional) = Churned × Avg revenue per customer
+          <h3 className="text-xl font-semibold mt-6 mb-3">Churn Rate Formula</h3>
+          <p className="text-slate-600 dark:text-slate-300">
+            This <strong>churn rate calculator</strong> uses the standard start-cohort customer churn
+            definition:
+          </p>
+          <div className="bg-slate-100 dark:bg-slate-800 p-4 rounded-lg font-mono text-sm my-4 not-prose space-y-2">
+            <p>Churned customers = (Customers at start + New customers) − Customers at end</p>
+            <p>Customer churn rate = (Churned customers ÷ Customers at start) × 100</p>
+            <p>Retention rate = 100% − Customer churn rate</p>
+            <p>Revenue impact (optional) = Churned × Avg revenue per customer (ARPU)</p>
           </div>
+          <p className="text-slate-600 dark:text-slate-300">
+            <strong>Customer churn</strong> counts accounts or members lost. The optional ARPU field is a
+            simple <strong>revenue churn</strong> impact estimate (lost headcount × average revenue)—not a
+            full MRR contraction model with upgrades and downgrades.
+          </p>
 
           <h3 className="text-xl font-semibold mt-6 mb-3">
             Worked Example: SaaS Subscription (illustrative)

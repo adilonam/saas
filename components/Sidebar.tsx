@@ -79,7 +79,7 @@ export default function Sidebar({
             />
           </div>
           {!collapsed && (
-            <h1 className="text-xl font-bold tracking-tight truncate">eProd</h1>
+            <span className="text-xl font-bold tracking-tight truncate">eProd</span>
           )}
         </Link>
         {showCollapseToggle && (

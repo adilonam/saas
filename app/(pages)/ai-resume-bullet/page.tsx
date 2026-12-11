@@ -10,7 +10,11 @@ import Link from "next/link";
 const FAQ_ITEMS = [
   {
     q: "What is a resume bullet point generator?",
-    a: "It turns rough notes about your role—tasks, tools, scope, and results—into concise achievement-focused bullets. This free AI resume bullet point generator returns one bullet per line so you can edit and paste into a resume or LinkedIn profile.",
+    a: "A resume bullet point generator turns rough notes about your role—tasks, tools, scope, and results—into concise achievement-focused bullets. This free AI resume bullet point generator returns one bullet per line so you can edit and paste into a resume or LinkedIn profile.",
+  },
+  {
+    q: "How is an AI resume bullet point generator different from rewriting by hand?",
+    a: "You still supply the facts. The generator drafts action-verb lines from your notes so you spend time editing accuracy instead of blank-page wording. Always verify every claim; never keep a bullet you cannot defend.",
   },
   {
     q: "What formula should resume bullet points follow?",
@@ -100,17 +104,18 @@ export default function AIResumeBulletPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Resume Bullet Point Generator
+              Resume Bullet Point Generator (Free AI)
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free AI resume bullet point generator—turn duties into achievement-focused bullets. No signup.
+              Free resume bullet point generator—turn duties into achievement-focused AI resume bullets. No signup.
             </p>
           </div>
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Paste your role and raw experience below. For the writing formula, before/after examples, and
-          common mistakes, read{" "}
+          Use this free <strong>resume bullet point generator</strong> (also called an AI resume bullet
+          points tool) to rewrite job notes into clear, achievement-focused lines. Paste your role and raw
+          experience below. For the writing formula, before/after examples, and common mistakes, read{" "}
           <Link
             href="/blog/how-to-write-resume-bullet-points"
             className="text-violet-600 dark:text-violet-400 underline underline-offset-2 hover:text-violet-700"
@@ -269,10 +274,60 @@ export default function AIResumeBulletPage() {
                 delivery dates stayed visible to stakeholders.
               </p>
             </div>
+            <div>
+              <p className="font-semibold text-slate-900 dark:text-white mb-1">Example — Product (weak)</p>
+              <p className="text-sm text-slate-700 dark:text-slate-300">
+                Worked on the product roadmap and talked to users.
+              </p>
+              <p className="font-semibold text-slate-900 dark:text-white mt-3 mb-1">Example — Product (stronger rewrite)</p>
+              <p className="text-sm text-slate-700 dark:text-slate-300">
+                Drafted quarterly roadmap proposals from user interviews and support themes; aligned
+                engineering and design on scope before sprint planning.
+              </p>
+            </div>
+            <div>
+              <p className="font-semibold text-slate-900 dark:text-white mb-1">Example — Data / Analytics (weak)</p>
+              <p className="text-sm text-slate-700 dark:text-slate-300">
+                Created dashboards and pulled reports for the team.
+              </p>
+              <p className="font-semibold text-slate-900 dark:text-white mt-3 mb-1">Example — Data / Analytics (stronger rewrite)</p>
+              <p className="text-sm text-slate-700 dark:text-slate-300">
+                Built recurring dashboards for funnel and retention metrics; documented metric definitions
+                so marketing and product used the same numbers in reviews.
+              </p>
+            </div>
+            <div>
+              <p className="font-semibold text-slate-900 dark:text-white mb-1">Example — HR / People (weak)</p>
+              <p className="text-sm text-slate-700 dark:text-slate-300">
+                Helped with recruiting and onboarding new hires.
+              </p>
+              <p className="font-semibold text-slate-900 dark:text-white mt-3 mb-1">Example — HR / People (stronger rewrite)</p>
+              <p className="text-sm text-slate-700 dark:text-slate-300">
+                Coordinated interview loops for open roles and ran first-week onboarding checklists so new
+                hires had accounts, equipment, and a named buddy on day one.
+              </p>
+            </div>
             <p className="text-xs text-slate-500 dark:text-slate-400">
               All examples above are illustrative only—replace with your real scope and metrics. Do not invent percentages or revenue.
             </p>
           </div>
+
+          <h3 className="text-xl font-semibold mt-6 mb-3">Formula recap</h3>
+          <p className="text-slate-600 dark:text-slate-300">
+            Before you paste into this <strong>resume bullet points generator</strong>, draft each line as:
+          </p>
+          <ol className="list-decimal pl-5 space-y-2 text-slate-600 dark:text-slate-300">
+            <li>
+              <strong>Action verb</strong> — Led, Built, Reduced, Launched, Designed, Owned, Automated…
+            </li>
+            <li>
+              <strong>Task or ownership</strong> — what you personally did (systems, campaigns, processes)
+            </li>
+            <li>
+              <strong>Result or clear scope</strong> — a number you actually know, or honest scope (team size,
+              audience, frequency)
+            </li>
+          </ol>
 
           <h3 className="text-xl font-semibold mt-6 mb-3">Steps to use this generator</h3>
           <ol className="list-decimal pl-5 space-y-2 text-slate-600 dark:text-slate-300">

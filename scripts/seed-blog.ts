@@ -27,6 +27,32 @@ async function seedBlogPosts() {
     
     const seedDataPath = path.join(__dirname, 'seed-blog-posts.json');
     const seedData = JSON.parse(fs.readFileSync(seedDataPath, 'utf8')) as { posts: BlogPostData[] };
+
+    // Merge per-article JSON files (scripts/blog-*-article.json). Article files win on slug match
+    // so new SEO guides can live in a dedicated file and still seed on deploy.
+    const articleFiles = fs
+      .readdirSync(__dirname)
+      .filter((f) => f.startsWith('blog-') && f.endsWith('-article.json'))
+      .sort();
+    for (const file of articleFiles) {
+      try {
+        const articleData = JSON.parse(
+          fs.readFileSync(path.join(__dirname, file), 'utf8')
+        ) as { posts: BlogPostData[] };
+        for (const post of articleData.posts || []) {
+          const idx = seedData.posts.findIndex((p) => p.slug === post.slug);
+          if (idx >= 0) {
+            seedData.posts[idx] = { ...seedData.posts[idx], ...post };
+            console.log(`↪ Merged article file into seed: ${file} (${post.slug})`);
+          } else {
+            seedData.posts.push(post);
+            console.log(`↪ Added from article file: ${file} (${post.slug})`);
+          }
+        }
+      } catch (err) {
+        console.error(`✗ Failed to merge ${file}:`, err instanceof Error ? err.message : err);
+      }
+    }
     
     let created = 0;
     let updated = 0;

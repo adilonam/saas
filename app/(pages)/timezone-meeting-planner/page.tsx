@@ -21,8 +21,16 @@ const COMMON_ZONES: { value: string; label: string }[] = [
 
 const FAQ_ITEMS = [
   {
+    q: "What is a timezone scheduling tool / time zone meeting planner?",
+    a: "A timezone scheduling tool converts one proposed meeting moment into each participant’s local date and clock so you can judge fair overlap before sending invites. This free time zone meeting planner does that conversion in the browser.",
+  },
+  {
     q: "How do I schedule a meeting across time zones with this planner?",
     a: "Enter the proposed date and your local start time, add each participant’s time zone, then click Show times. You will see the same absolute moment in every zone—check that each local clock falls inside a reasonable work window before sending the invite.",
+  },
+  {
+    q: "Can I use this as an international meeting scheduler?",
+    a: "Yes. Add IANA zones for every city or country on the call (for example New York, London, Tokyo, Sydney). Review both the local clock and the calendar date—international meetings often cross the date line.",
   },
   {
     q: "What is the best time for a meeting across time zones?",
@@ -126,18 +134,19 @@ export default function TimezoneMeetingPlannerPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Time Zone Meeting Planner – Schedule Across Zones
+              Time Zone Meeting Planner – Timezone Scheduling Tool
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free time zone meeting planner—see every participant’s local clock for one meeting moment.
+              Free meeting planner for time zones—see every participant’s local clock for one meeting moment.
             </p>
           </div>
         </div>
 
         <p className="text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Use this free <strong>time zone meeting planner</strong> to convert one proposed meeting time
-          into each participant’s local date and clock. For a full walkthrough of overlap hours, UTC as a
-          reference, and daylight saving pitfalls, read{" "}
+          Use this free <strong>time zone meeting planner</strong> (a practical{" "}
+          <strong>timezone scheduling tool</strong> and international meeting scheduler) to convert one
+          proposed meeting time into each participant’s local date and clock. For a full walkthrough of
+          overlap hours, UTC as a reference, and daylight saving pitfalls, read{" "}
           <Link
             href="/blog/how-to-schedule-meetings-across-time-zones"
             className="text-sky-600 dark:text-sky-400 underline underline-offset-2 hover:text-sky-700"
@@ -235,8 +244,9 @@ export default function TimezoneMeetingPlannerPage() {
           <h2 className="text-2xl font-bold mb-4">How to Schedule a Meeting Across Time Zones</h2>
           <p className="text-slate-600 dark:text-slate-300">
             A reliable approach is to treat the meeting as one absolute moment, then check each local
-            clock. This free <strong>time zone meeting planner</strong> does that conversion so you can
-            judge whether a candidate time is a fair overlap before you send invites.
+            clock. This free <strong>meeting planner for time zones</strong> does that conversion so you
+            can judge whether a candidate time is a fair overlap before you send invites—whether the call
+            is domestic multi-city or a fully international schedule.
           </p>
 
           <h3 className="text-xl font-semibold mt-6 mb-3">Steps</h3>

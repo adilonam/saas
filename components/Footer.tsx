@@ -3,38 +3,39 @@
 import Link from "next/link";
 import { LEGAL_BUSINESS_NAME, SITE_BRAND } from "@/lib/business";
 
+/** Prefer guides Google still marks Unknown / Discovered-not-indexed, plus newest SEO guides. */
 const GUIDE_LINKS = [
+  {
+    href: "/blog/how-to-calculate-work-hours",
+    label: "Calculate work hours",
+  },
+  {
+    href: "/blog/how-to-add-and-subtract-time",
+    label: "Add and subtract time",
+  },
+  {
+    href: "/blog/how-to-schedule-meetings-across-time-zones",
+    label: "Schedule across time zones",
+  },
+  {
+    href: "/blog/how-to-calculate-customer-retention-rate",
+    label: "Customer retention rate",
+  },
   {
     href: "/blog/how-to-track-a-habit-streak",
     label: "Track a habit streak",
   },
   {
-    href: "/blog/how-to-create-a-countdown-timer",
-    label: "Create a countdown timer",
+    href: "/blog/calculate-age-accurately",
+    label: "Calculate age accurately",
   },
   {
-    href: "/blog/christmas-countdown-timer",
-    label: "Christmas countdown guide",
+    href: "/blog/how-to-send-files-without-signing-up",
+    label: "Send files without signup",
   },
   {
-    href: "/blog/new-year-countdown-timer",
-    label: "New Year countdown guide",
-  },
-  {
-    href: "/blog/how-to-write-email-subject-lines",
-    label: "Write email subject lines",
-  },
-  {
-    href: "/blog/how-to-write-resume-bullet-points",
-    label: "Write resume bullet points",
-  },
-  {
-    href: "/blog/how-to-sign-pdf-documents",
-    label: "Sign PDF documents",
-  },
-  {
-    href: "/blog/how-to-calculate-pwin-for-bids-and-proposals",
-    label: "Calculate pWin for bids",
+    href: "/blog/ai-writing-tools-guide",
+    label: "AI writing tools guide",
   },
 ];
 
@@ -51,20 +52,20 @@ export default function Footer() {
             aria-label="Guides"
           >
             {GUIDE_LINKS.map((item) => (
-              <Link
+              <a
                 key={item.href}
                 href={item.href}
                 className="hover:text-slate-900 dark:hover:text-white hover:underline"
               >
                 {item.label}
-              </Link>
+              </a>
             ))}
-            <Link
+            <a
               href="/blog"
               className="font-medium text-slate-900 dark:text-white hover:underline"
             >
               All guides
-            </Link>
+            </a>
           </nav>
         </div>
 

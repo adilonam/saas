@@ -12,8 +12,10 @@ import {
   extractFaqFromMarkdown,
   generateFaqPageJsonLd,
   parseRelatedTools,
+  stripLeadingMarkdownH1,
 } from "lib/blog-utils";
 import UnifiedLayout from "components/UnifiedLayout";
+import Footer from "components/Footer";
 import { CalendarIcon, TagIcon, ArrowRightIcon } from "@heroicons/react/24/outline";
 
 export const revalidate = 3600;
@@ -42,6 +44,7 @@ export default async function BlogPostPage(props: { params: Promise<{ slug: stri
   const relatedGuides = await getRelatedGuides(post.slug, post.category, 5);
   const articleJsonLd = generateBlogPostJsonLd(post);
   const breadcrumbJsonLd = generateBreadcrumbJsonLd(post);
+  const bodyMarkdown = stripLeadingMarkdownH1(post.content);
   const faqJsonLd = generateFaqPageJsonLd(extractFaqFromMarkdown(post.content));
 
   return (
@@ -118,10 +121,17 @@ export default async function BlogPostPage(props: { params: Promise<{ slug: stri
           </div>
         </header>
 
-        {/* Content */}
+        {/* Content — leading markdown H1 stripped; any remaining H1 remapped to H2 */}
         <div className="prose prose-lg dark:prose-invert max-w-none mb-12">
-          <ReactMarkdown remarkPlugins={[remarkGfm]}>
-            {post.content}
+          <ReactMarkdown
+            remarkPlugins={[remarkGfm]}
+            components={{
+              h1: ({ children }) => (
+                <h2 className="text-2xl font-bold mt-8 mb-4">{children}</h2>
+              ),
+            }}
+          >
+            {bodyMarkdown}
           </ReactMarkdown>
         </div>
 
@@ -196,6 +206,7 @@ export default async function BlogPostPage(props: { params: Promise<{ slug: stri
           </a>
         </div>
       </article>
+      <Footer />
     </UnifiedLayout>
   );
 }

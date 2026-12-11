@@ -1,5 +1,6 @@
 import { getPublishedPosts } from "lib/blog-utils";
 import UnifiedLayout from "components/UnifiedLayout";
+import Footer from "components/Footer";
 import { CalendarIcon, TagIcon } from "@heroicons/react/24/outline";
 
 export const revalidate = 3600;
@@ -20,10 +21,11 @@ export default async function BlogPage(props: PageProps) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div className="mb-12 text-center">
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
-            Productivity Blog
+            Productivity Guides &amp; Blog
           </h1>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Tips, guides, and insights to help you master productivity tools and get more done.
+            Free how-tos for calculators, AI writing tools, and productivity workflows—no signup.
+            Each guide links to a matching free tool on eProd.
           </p>
           <p className="text-sm text-muted-foreground mt-2">
             {totalPosts} {totalPosts === 1 ? "article" : "articles"}
@@ -43,6 +45,30 @@ export default async function BlogPage(props: PageProps) {
           </div>
         ) : (
           <>
+            {/* Crawlable Guides hub — plain descriptive anchors for every published guide */}
+            <section id="guides" className="mb-12 border rounded-lg p-6 bg-card">
+              <h2 className="text-2xl font-bold mb-2">All Guides</h2>
+              <p className="text-sm text-muted-foreground mb-4 max-w-3xl">
+                Full index of published how-tos. Linked from the homepage Guides section and from
+                matching tool pages—use these descriptive links to open any guide.
+              </p>
+              <ul className="columns-1 sm:columns-2 gap-x-8 space-y-2 text-sm">
+                {posts.map((post) => (
+                  <li key={`hub-${post.slug}`} className="break-inside-avoid">
+                    <a
+                      href={`/blog/${post.slug}`}
+                      className="text-primary underline underline-offset-2 hover:text-foreground"
+                    >
+                      {post.title}
+                    </a>
+                    {post.category ? (
+                      <span className="text-muted-foreground"> — {post.category}</span>
+                    ) : null}
+                  </li>
+                ))}
+              </ul>
+            </section>
+
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
               {posts.map((post) => (
                 <a
@@ -119,6 +145,7 @@ export default async function BlogPage(props: PageProps) {
           </>
         )}
       </div>
+      <Footer />
     </UnifiedLayout>
   );
 }

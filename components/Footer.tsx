@@ -6,6 +6,22 @@ import { LEGAL_BUSINESS_NAME, SITE_BRAND } from "@/lib/business";
 /** Prefer guides Google still marks Unknown / Discovered-not-indexed, plus newest SEO guides. */
 const GUIDE_LINKS = [
   {
+    href: "/blog/leverage-ratio-stocks-forex-crypto",
+    label: "Stock vs forex vs crypto leverage",
+  },
+  {
+    href: "/blog/acceptance-criteria-guide",
+    label: "Acceptance criteria guide",
+  },
+  {
+    href: "/blog/calculate-age-accurately",
+    label: "Calculate age accurately",
+  },
+  {
+    href: "/blog/ai-writing-tools-guide",
+    label: "AI writing tools guide",
+  },
+  {
     href: "/blog/how-to-calculate-work-hours",
     label: "Calculate work hours",
   },
@@ -14,28 +30,12 @@ const GUIDE_LINKS = [
     label: "Add and subtract time",
   },
   {
-    href: "/blog/how-to-schedule-meetings-across-time-zones",
-    label: "Schedule across time zones",
+    href: "/blog/how-to-calculate-leverage-in-trading",
+    label: "Calculate leverage in trading",
   },
   {
-    href: "/blog/how-to-calculate-customer-retention-rate",
-    label: "Customer retention rate",
-  },
-  {
-    href: "/blog/how-to-track-a-habit-streak",
-    label: "Track a habit streak",
-  },
-  {
-    href: "/blog/calculate-age-accurately",
-    label: "Calculate age accurately",
-  },
-  {
-    href: "/blog/how-to-send-files-without-signing-up",
-    label: "Send files without signup",
-  },
-  {
-    href: "/blog/ai-writing-tools-guide",
-    label: "AI writing tools guide",
+    href: "/blog/how-to-create-a-countdown-timer",
+    label: "Create a countdown timer",
   },
 ];
 

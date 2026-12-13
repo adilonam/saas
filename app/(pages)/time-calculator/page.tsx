@@ -172,20 +172,20 @@ export default function DurationCalculatorPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Time Period &amp; Hours Calculator – Free Time Duration Tool
+              Free Time Calculator – Add &amp; Subtract Hours and Minutes
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free time period calculator and hours calculator—add or subtract hours and minutes, or
-              measure elapsed time. No signup.
+              Free time calculator / hours calculator—add or subtract hours and minutes, or measure
+              elapsed time. Instant results, no signup.
             </p>
           </div>
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Use this free <strong>time period calculator</strong> and <strong>hours calculator</strong>{" "}
-          (also a <strong>time duration calculator</strong>) to add and subtract hours and minutes, find
-          elapsed time between two clocks, or combine durations. For a step-by-step method (carrying,
-          borrowing, and crossing midnight), see{" "}
+          Use this free <strong>time calculator</strong> (also a <strong>time period calculator</strong>{" "}
+          and <strong>hours calculator</strong> / time duration tool) to add and subtract hours and
+          minutes, find elapsed time between two clocks, or combine durations. Step-by-step method
+          (carrying, borrowing, midnight):{" "}
           <Link
             href="/blog/how-to-add-and-subtract-time"
             className="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700"

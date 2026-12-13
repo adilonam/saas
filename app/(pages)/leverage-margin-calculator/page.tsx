@@ -41,6 +41,10 @@ export default function LeverageMarginCalculatorPage() {
       a: "Leverage = position size (or position value) ÷ margin. Margin = position size (or position value) ÷ leverage. Margin % = (1 ÷ leverage) × 100. If you trade by quantity, position value = size × entry price first.",
     },
     {
+      q: "What is a leverage ratio calculator?",
+      a: "A leverage ratio calculator divides position value by margin (or rearranges to required margin = value ÷ leverage). This free tool is that calculator for forex, CFDs, crypto, and stock margin—same identity, different broker rules.",
+    },
+    {
       q: "What is the difference between leverage ratio and margin?",
       a: "Leverage ratio (e.g. 10:1) describes how large the position is relative to your capital. Margin is the cash you must deposit. They are inverses: higher leverage means a lower margin percentage for the same position.",
     },
@@ -93,24 +97,32 @@ export default function LeverageMarginCalculatorPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Leverage Calculator
+              Leverage Calculator – Trading &amp; Stock Leverage Ratio
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free leverage trading calculator—margin &amp; position size for forex, CFDs, crypto, and stocks. No signup.
+              Free leverage calculator / leverage ratio calculator—margin &amp; position size for
+              forex, CFDs, crypto, and stocks. No signup.
             </p>
           </div>
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Use this free <strong>leverage calculator</strong> to <strong>calculate leverage</strong>, required
-          margin, and position value for a <strong>leverage trading calculator</strong> workflow—including a
-          first-pass <strong>stock leverage calculator</strong> check on margin accounts. For the how-to
-          guide (formulas and deeper examples), see{" "}
+          Use this free <strong>leverage calculator</strong> to <strong>calculate leverage</strong>,
+          leverage ratio, required margin, and position value—whether you need a{" "}
+          <strong>leverage trading calculator</strong>, a <strong>stock leverage calculator</strong>{" "}
+          check, or a quick <strong>leverage ratio calculator</strong> for forex/CFD/crypto. Guides:{" "}
           <Link
             href="/blog/how-to-calculate-leverage-in-trading"
             className="text-indigo-600 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-700"
           >
             how to calculate leverage in trading
+          </Link>{" "}
+          and{" "}
+          <Link
+            href="/blog/leverage-ratio-stocks-forex-crypto"
+            className="text-indigo-600 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-700"
+          >
+            stock vs forex vs crypto leverage ratio
           </Link>
           .
         </p>
@@ -453,11 +465,22 @@ export default function LeverageMarginCalculatorPage() {
             </Link>
             <Link
               href="/blog/how-to-calculate-leverage-in-trading"
-              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-indigo-500 dark:hover:border-indigo-500 transition-colors bg-white dark:bg-slate-800/50 sm:col-span-2"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-indigo-500 dark:hover:border-indigo-500 transition-colors bg-white dark:bg-slate-800/50"
             >
               <h3 className="font-semibold text-slate-900 dark:text-white mb-1">Guide: How to Calculate Leverage</h3>
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 Formulas, margin examples, CFD and portfolio leverage explained
+              </p>
+            </Link>
+            <Link
+              href="/blog/leverage-ratio-stocks-forex-crypto"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-indigo-500 dark:hover:border-indigo-500 transition-colors bg-white dark:bg-slate-800/50"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">
+                Guide: Stock vs Forex vs Crypto Leverage
+              </h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Leverage ratio, margin, and position size compared across markets
               </p>
             </Link>
           </div>

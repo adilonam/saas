@@ -52,8 +52,8 @@ function splitRemaining(ms: number): {
 
 const FAQ_ITEMS = [
   {
-    q: "What is a countdown timer generator?",
-    a: "A countdown timer generator (also called a countdown maker or online countdown generator) lets you pick a target date and time and shows the live time remaining in days, hours, minutes, and seconds. This free tool also builds a shareable link and a simple iframe embed snippet for websites.",
+    q: "What is a countdown maker or countdown timer generator?",
+    a: "A countdown maker (also called an online countdown generator, countdown clock generator, or countdown creator) lets you pick a target date and time and shows the live time remaining in days, hours, minutes, and seconds. This free tool also builds a shareable link and a simple iframe embed snippet for websites.",
   },
   {
     q: "Can I embed this countdown on my website?",
@@ -165,20 +165,21 @@ export default function CountdownTimerGeneratorPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Countdown Generator – Free Online Countdown Maker &amp; Clock
+              Countdown Maker – Free Online Countdown Generator &amp; Clock
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free countdown generator / countdown maker / countdown clock generator — live timer,
-              shareable link, and website embed
+              Free countdown maker / online countdown generator / countdown clock generator — live
+              timer, shareable link, and website embed
             </p>
           </div>
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Use this free <strong>countdown generator</strong>, <strong>countdown maker</strong>, and{" "}
-          <strong>countdown clock generator</strong> to build an online countdown for launches,
-          events, or a <strong>countdown generator for website</strong> embeds. Pick a date and
-          time, start the clock, then share a link or copy an iframe snippet. Guides:{" "}
+          Use this free <strong>countdown maker</strong>, <strong>online countdown generator</strong>,
+          and <strong>countdown clock generator</strong> (also a <strong>countdown creator</strong>)
+          to build a live timer for launches, events, or a{" "}
+          <strong>countdown generator for website</strong> embeds. Pick a date and time, start the
+          clock, then share a link or copy an iframe snippet. Guides:{" "}
           <Link
             href="/blog/how-to-create-a-countdown-timer"
             className="text-rose-600 dark:text-rose-400 underline underline-offset-2 hover:text-rose-700"

@@ -10,6 +10,10 @@ import Link from "next/link";
 
 const FAQ_ITEMS = [
   {
+    q: "What is an AI email subject line generator?",
+    a: "An AI email subject line generator (also called an AI subject line generator) turns a short brief about your email into several subject line options you can edit and test. This free tool aims for five concise ideas per run—no signup.",
+  },
+  {
     q: "What makes a good AI-generated email subject line?",
     a: "Clarity, relevance, and specificity. The best lines preview the value of the email without clickbait. Keep them short enough to read on mobile and honest about what is inside.",
   },
@@ -98,19 +102,19 @@ export default function AIEmailSubjectLinePage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              AI Email Subject Line Generator – Free AI Subject Lines
+              AI Email Subject Line Generator – Free AI Subject Line Ideas
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free AI email subject line generator / AI subject line generator—five concise ideas.
-              No signup.
+              Free AI email subject line generator / AI subject line generator—five concise ideas per
+              run. No signup.
             </p>
           </div>
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
           Use this free <strong>AI email subject line generator</strong> (also an{" "}
-          <strong>AI subject line generator</strong> / email subject line generator AI) to turn a
-          short brief into options you can edit and test. Writing tips:{" "}
+          <strong>AI subject line generator</strong>) to turn a short brief into subject line ideas
+          you can edit and A/B test for newsletters, launches, and outreach. Writing tips:{" "}
           <Link
             href="/blog/how-to-write-email-subject-lines"
             className="text-indigo-600 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-700"

@@ -4,6 +4,41 @@ This file tracks SEO improvements and optimizations made to eprod.io.
 
 ---
 
+## 2026-12-13 - Leverage/Countdown/Time/Email CTR, Blog Crawl Links, Leverage Ratio Guide
+
+Based on GSC domain property (finalized through Dec 11): last 28d ~8 clicks / 4,215 impr / pos ~18.8; top queries include leverage calculator, resume bullet point generator, calculate leverage, churn rate calculator, leverage rechner, countdown maker/generator variants, AI subject line queries; `/time-calculator` ~353 impr / 0 clicks at avg pos ~7.7 (CTR problem). Of 25 blog guides, 22 Discovered–not indexed and 3 Unknown (`ai-writing-tools-guide`, `calculate-age-accurately`, `acceptance-criteria-guide`). Site remains free / no signup. No invented statistics.
+
+### Tool pages
+
+- `/leverage-margin-calculator` — title/meta/H1/intro for leverage calculator / calculate leverage / leverage trading / stock leverage / leverage ratio; FAQ + FAQPage; links to leverage how-to + new stock/forex/crypto guide
+- `/countdown-timer-generator` — title/H1/meta lead with countdown maker + online countdown generator / clock / creator; FAQ + guide links (how-to + Christmas + New Year)
+- `/time-calculator` — CTR-focused title/meta (“Free Time Calculator – Add & Subtract Hours and Minutes Online”); guide link retained
+- `/ai-email-subject-line` — title/meta/H1 for AI email subject line generator / AI subject line generator; FAQ + guide links retained
+
+### Blog crawl / indexing
+
+- Footer Guides refreshed toward Unknown guides + new leverage-ratio guide + countdown/leverage how-tos
+- Related Guides blocks added in seed content for the three Unknown posts
+- Existing leverage trading article cross-links the new guide
+- Sitemap `CONTENT_LASTMOD` → 2026-12-13; blog posts continue to use DB `updatedAt` after seed
+- Sitemap hygiene: reviewed ~301 URLs; **no removals** (report prune candidates in PR only)
+
+### New Blog Article
+
+- **Stock vs Forex vs Crypto Leverage: How to Calculate Leverage Ratio, Margin and Position Size** → `/blog/leverage-ratio-stocks-forex-crypto`
+- Answer-first intro, formulas, stock/forex/crypto illustrative examples, risk caveats, FAQ + Article/FAQPage via existing blog renderer
+- Ending tools: leverage-margin-calculator, win-probability-calculator, position-size / risk-reward / forex position size (`/vwap-bands-calculator` does not exist—omitted)
+- Seed: `scripts/blog-leverage-ratio-article.json` (build merge path)
+- `public/llms.txt` / `llms-full.txt` updated (**Recently updated: 2026-12-13**)
+
+### Content Guidelines Followed
+
+- Site remains fully free (no subscriptions / sign-in)
+- No invented statistics or study results
+- Feature claims match tool behavior
+
+---
+
 ## 2026-12-11 - Blog Indexing H1 Fix, Resume/Churn/Timezone CTR, Work Hours Guide
 
 Based on GSC domain property (through Dec 9): impressions rising vs prior 28d but CTR still thin; `/ai-resume-bullet` ~348 impr / 0 clicks (pos ~21.6) for “resume bullet point generator”; `/churn-rate-calculator` ~189 impr / pos ~13.4; `/timezone-meeting-planner` impressions up but position slipped; **none of 24 blog guides indexed** (15 Discovered, 9 Unknown) despite `/blog` indexed, sitemap/RSS OK, and guides returning 200. Site remains free / no signup. No invented statistics.

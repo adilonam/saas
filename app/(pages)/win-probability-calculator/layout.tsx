@@ -1,7 +1,7 @@
 import { generateToolMetadata, generateJsonLd } from '@/lib/metadata-utils';
 import { Metadata } from 'next';
 
-const toolName = "pWin Calculator – Win Probability & Odds of Winning";
+const toolName = "pWin Calculator – Free Win Probability Calculator";
 const toolDescription =
   "Free pWin calculator and win probability calculator. Estimate bid win probability with a scorecard, calculate odds of winning from a W/L record, or convert decimal odds—no signup.";
 const toolPath = "/win-probability-calculator";

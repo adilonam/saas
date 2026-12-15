@@ -6,6 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { ChartBarIcon } from "@heroicons/react/24/outline";
 import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 export default function LeverageMarginCalculatorPage() {
   const [positionSize, setPositionSize] = useState("");
@@ -126,6 +127,8 @@ export default function LeverageMarginCalculatorPage() {
           </Link>
           .
         </p>
+
+        <ToolGuideLinks toolPath="leverage-margin-calculator" linkClassName="text-indigo-600 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-700" />
 
         <div className="rounded-3xl border border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40 p-6 sm:p-8 space-y-6">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">

@@ -11,6 +11,7 @@ import { usePDFConversion } from "components/sign-pdf/hooks/usePDFConversion";
 import { signPDF } from "components/sign-pdf/utils/pdfSigning";
 import { SignaturePosition } from "components/sign-pdf/types";
 import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 export default function SignPDFPage() {
   const [signatureType, setSignatureType] = useState<"simple" | "digital">(
@@ -116,6 +117,12 @@ export default function SignPDFPage() {
           </Link>
           .
         </p>
+        <div className="px-4 shrink-0">
+          <ToolGuideLinks
+            toolPath="sign-pdf"
+            linkClassName="text-indigo-600 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-700"
+          />
+        </div>
         <main className="flex flex-col flex-1 overflow-hidden min-h-0">
         <TopBar
           pdfFile={pdfFile}

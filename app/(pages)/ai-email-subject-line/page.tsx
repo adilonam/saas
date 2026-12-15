@@ -7,6 +7,7 @@ import { Label } from "@/components/ui/label";
 import { SparklesIcon } from "@heroicons/react/24/outline";
 import { Loader2 } from "lucide-react";
 import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 const FAQ_ITEMS = [
   {
@@ -123,6 +124,8 @@ export default function AIEmailSubjectLinePage() {
           </Link>
           .
         </p>
+
+        <ToolGuideLinks toolPath="ai-email-subject-line" linkClassName="text-blue-600 dark:text-blue-400 underline underline-offset-2 hover:text-blue-700" />
 
         <div className="rounded-3xl border border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40 p-6 sm:p-8 space-y-6">
           <div className="space-y-2">

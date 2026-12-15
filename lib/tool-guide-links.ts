@@ -1,0 +1,121 @@
+/**
+ * Maps tool page paths to matching blog guides for crawlable internal links.
+ * Titles should match (or closely match) the published BlogPost title.
+ */
+export type ToolGuideLink = {
+  slug: string;
+  title: string;
+};
+
+/** Key = tool path without leading slash (e.g. "time-calculator"). */
+export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
+  "leverage-margin-calculator": [
+    {
+      slug: "how-to-calculate-leverage-in-trading",
+      title: "How to Calculate Leverage in Trading (Formula, Margin & Examples)",
+    },
+    {
+      slug: "leverage-ratio-stocks-forex-crypto",
+      title: "Stock vs Forex vs Crypto Leverage: How to Calculate Leverage Ratio, Margin and Position Size",
+    },
+  ],
+  "countdown-timer-generator": [
+    {
+      slug: "how-to-create-a-countdown-timer",
+      title: "How to Create a Countdown Timer (for a Website, Event or Launch)",
+    },
+  ],
+  "time-calculator": [
+    {
+      slug: "how-to-calculate-duration-between-dates",
+      title: "How to Calculate the Duration Between Two Dates and Times",
+    },
+    {
+      slug: "how-to-add-and-subtract-time",
+      title: "How to Add and Subtract Time (Hours and Minutes)",
+    },
+    {
+      slug: "how-to-calculate-work-hours",
+      title: "How to Calculate Work Hours (Start Time, End Time, Breaks and Overtime)",
+    },
+  ],
+  "work-hours-calculator": [
+    {
+      slug: "how-to-calculate-work-hours",
+      title: "How to Calculate Work Hours (Start Time, End Time, Breaks and Overtime)",
+    },
+    {
+      slug: "how-to-add-and-subtract-time",
+      title: "How to Add and Subtract Time (Hours and Minutes)",
+    },
+  ],
+  "ai-resume-bullet": [
+    {
+      slug: "how-to-write-resume-bullet-points",
+      title: "How to Write Resume Bullet Points (Formula + Examples)",
+    },
+  ],
+  "churn-rate-calculator": [
+    {
+      slug: "how-to-calculate-churn-rate",
+      title: "How to Calculate Churn Rate: Formula, Examples & Free Calculator",
+    },
+    {
+      slug: "how-to-calculate-customer-retention-rate",
+      title: "How to Calculate Customer Retention Rate (and How It Relates to Churn)",
+    },
+  ],
+  "win-probability-calculator": [
+    {
+      slug: "how-to-calculate-pwin-for-bids-and-proposals",
+      title: "How to Calculate pWin (Probability of Win) for Bids and Proposals",
+    },
+  ],
+  "timezone-meeting-planner": [
+    {
+      slug: "how-to-schedule-meetings-across-time-zones",
+      title: "How to Schedule Meetings Across Time Zones",
+    },
+  ],
+  "ai-email-subject-line": [
+    {
+      slug: "how-to-write-email-subject-lines",
+      title: "How to Write Email Subject Lines That Get Opened (With a Free AI Generator)",
+    },
+  ],
+  "youtube-title-length-checker": [
+    {
+      slug: "youtube-title-length-guide",
+      title: "YouTube Title Length: Complete Guide for 2026",
+    },
+  ],
+  "habit-streak-tracker": [
+    {
+      slug: "how-to-track-a-habit-streak",
+      title: "How to Track a Habit Streak (and Actually Keep It Going)",
+    },
+  ],
+  "team-shuffler": [
+    {
+      slug: "how-to-split-a-group-into-random-teams",
+      title: "How to Split a Group into Random Teams (Fair, Fast, Free)",
+    },
+  ],
+  "age-calculator": [
+    {
+      slug: "calculate-age-accurately",
+      title: "How to Calculate Age Accurately (Days, Months & Years)",
+    },
+  ],
+  "sign-pdf": [
+    {
+      slug: "how-to-sign-pdf-documents",
+      title: "How to Sign PDF Documents Online (Free & Secure)",
+    },
+  ],
+};
+
+export function getGuidesForTool(toolPath: string): ToolGuideLink[] {
+  const key = toolPath.replace(/^\//, "");
+  return TOOL_GUIDE_LINKS[key] ?? [];
+}

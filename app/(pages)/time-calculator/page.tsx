@@ -7,6 +7,7 @@ import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
 import { ClockIcon, PlusIcon, TrashIcon } from "@heroicons/react/24/outline";
 import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 type Mode = "elapsed" | "combine";
 
@@ -184,8 +185,15 @@ export default function DurationCalculatorPage() {
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
           Use this free <strong>time calculator</strong> (also a <strong>time period calculator</strong>{" "}
           and <strong>hours calculator</strong> / time duration tool) to add and subtract hours and
-          minutes, find elapsed time between two clocks, or combine durations. Step-by-step method
-          (carrying, borrowing, midnight):{" "}
+          minutes, find elapsed time between two clocks, or combine durations. Calculate duration
+          between dates:{" "}
+          <Link
+            href="/blog/how-to-calculate-duration-between-dates"
+            className="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700"
+          >
+            how to calculate the duration between two dates and times
+          </Link>
+          . Step-by-step add/subtract (carrying, borrowing, midnight):{" "}
           <Link
             href="/blog/how-to-add-and-subtract-time"
             className="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700"
@@ -194,6 +202,8 @@ export default function DurationCalculatorPage() {
           </Link>
           .
         </p>
+
+        <ToolGuideLinks toolPath="time-calculator" linkClassName="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700" />
 
         <div className="flex flex-wrap gap-2 mb-6">
           <button
@@ -608,6 +618,17 @@ export default function DurationCalculatorPage() {
               </p>
             </Link>
             <Link
+              href="/blog/how-to-calculate-duration-between-dates"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-cyan-500 dark:hover:border-cyan-500 transition-colors bg-white dark:bg-slate-800/50"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">
+                Guide: Duration Between Two Dates and Times
+              </h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Calculate duration / hours between two dates—manual steps, spreadsheet formulas, FAQ
+              </p>
+            </Link>
+            <Link
               href="/blog/how-to-add-and-subtract-time"
               className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-cyan-500 dark:hover:border-cyan-500 transition-colors bg-white dark:bg-slate-800/50"
             >
@@ -616,6 +637,17 @@ export default function DurationCalculatorPage() {
               </h3>
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 Carrying, borrowing, crossing midnight, decimal hours, and worked examples
+              </p>
+            </Link>
+            <Link
+              href="/blog/how-to-calculate-work-hours"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-cyan-500 dark:hover:border-cyan-500 transition-colors bg-white dark:bg-slate-800/50"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">
+                Guide: How to Calculate Work Hours
+              </h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Start/end times, breaks, overnight shifts, and decimal hours
               </p>
             </Link>
             <Link

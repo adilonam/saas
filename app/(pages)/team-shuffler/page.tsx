@@ -7,6 +7,7 @@ import { Label } from "@/components/ui/label";
 import { UserGroupIcon } from "@heroicons/react/24/outline";
 import { useToolAccess } from "@/lib/use-tool-access";
 import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -119,6 +120,11 @@ export default function TeamShufflerPage() {
           </Link>
           .
         </p>
+
+        <ToolGuideLinks
+          toolPath="team-shuffler"
+          linkClassName="text-emerald-600 dark:text-emerald-400 underline underline-offset-2 hover:text-emerald-700"
+        />
 
         <div className="space-y-4 rounded-xl border border-input bg-card p-6">
           <div className="space-y-2">

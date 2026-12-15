@@ -7,6 +7,7 @@ import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
 import { CalendarDaysIcon, CalculatorIcon } from "@heroicons/react/24/outline";
 import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 function parseDate(value: string): Date | null {
   if (!value.trim()) return null;
@@ -97,6 +98,8 @@ export default function AgeCalculatorPage() {
           </Link>
           .
         </p>
+
+        <ToolGuideLinks toolPath="age-calculator" linkClassName="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700" />
 
         <div className="rounded-3xl border border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40 p-6 sm:p-8 space-y-6">
           <div className="space-y-2">

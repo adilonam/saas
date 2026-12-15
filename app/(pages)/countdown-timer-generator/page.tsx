@@ -12,6 +12,7 @@ import {
   CheckIcon,
 } from "@heroicons/react/24/outline";
 import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 function parseTarget(dateStr: string, timeStr: string): Date | null {
   if (!dateStr.trim()) return null;
@@ -202,6 +203,8 @@ export default function CountdownTimerGeneratorPage() {
           </Link>
           .
         </p>
+
+        <ToolGuideLinks toolPath="countdown-timer-generator" linkClassName="text-orange-600 dark:text-orange-400 underline underline-offset-2 hover:text-orange-700" />
 
         <div className="rounded-3xl border border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40 p-6 sm:p-8 space-y-6">
           <div className="grid sm:grid-cols-2 gap-6">

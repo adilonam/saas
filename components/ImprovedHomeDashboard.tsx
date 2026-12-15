@@ -158,7 +158,7 @@ export default function ImprovedHomeDashboard({
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center">
             <h1 className="text-3xl md:text-5xl font-bold text-gray-900 dark:text-white mb-3 md:mb-4">
-              eprod – Free Productivity Tools
+              eProd – Free Online Productivity Tools
             </h1>
             <p className="text-base md:text-xl text-gray-700 dark:text-gray-300 mb-6 md:mb-8">
               Free online tools from eprod.io—PDFs, calculators, generators, and more. No sign-up.
@@ -210,13 +210,13 @@ export default function ImprovedHomeDashboard({
         </div>
       </section>
 
-      {/* Guides – all published blog posts (plain <a href> for crawlability) */}
+      {/* Latest guides – newest posts as cards; remaining as plain crawl links */}
       {guides.length > 0 && (
         <section id="guides" className="py-8 border-b border-gray-200 dark:border-gray-800">
           <div className="container mx-auto px-4">
             <div className="flex flex-wrap items-end justify-between gap-3 mb-4">
               <h2 className="text-xl md:text-2xl font-bold text-gray-900 dark:text-white">
-                Guides
+                Latest guides
               </h2>
               <Link
                 href="/blog"
@@ -226,10 +226,10 @@ export default function ImprovedHomeDashboard({
               </Link>
             </div>
             <p className="text-sm text-gray-600 dark:text-gray-400 mb-4 max-w-2xl">
-              All published how-tos for calculators and productivity workflows—each guide is one click from home.
+              Newest how-tos for calculators and productivity workflows—each guide is one click from home.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4">
-              {guides.map((guide) => (
+              {guides.slice(0, 6).map((guide) => (
                 <a
                   key={guide.slug}
                   href={`/blog/${guide.slug}`}
@@ -251,6 +251,25 @@ export default function ImprovedHomeDashboard({
                 </a>
               ))}
             </div>
+            {guides.length > 6 && (
+              <nav className="mt-6" aria-label="More guides">
+                <p className="text-sm font-medium text-gray-900 dark:text-white mb-2">
+                  More guides
+                </p>
+                <ul className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
+                  {guides.slice(6).map((guide) => (
+                    <li key={guide.slug}>
+                      <a
+                        href={`/blog/${guide.slug}`}
+                        className="text-blue-600 dark:text-blue-400 hover:underline"
+                      >
+                        {guide.title}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            )}
           </div>
         </section>
       )}

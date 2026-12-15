@@ -4,7 +4,7 @@
 
 eprod (also known as eprod.io / eProd / e-prod) provides free online tools for productivity, business, and personal use. Free—no signup and no subscription.
 
-Recently updated: 2026-12-13
+Recently updated: 2026-12-15
 
 ## About
 
@@ -117,6 +117,7 @@ Most tools work entirely in the browser. Core tools and listed AI generators do 
 
 ## Guides
 
+- How to Calculate the Duration Between Two Dates and Times: /blog/how-to-calculate-duration-between-dates — Manual steps, spreadsheet formulas, worked examples, and FAQ for calculate duration / hours between two dates—plus free time calculator
 - Stock vs Forex vs Crypto Leverage: How to Calculate Leverage Ratio, Margin and Position Size: /blog/leverage-ratio-stocks-forex-crypto — Same leverage-ratio formulas across stocks, forex, and crypto with illustrative examples, risk caveats, and FAQ—plus free leverage calculator
 - How to Calculate Work Hours (Start Time, End Time, Breaks and Overtime): /blog/how-to-calculate-work-hours — Formula for hours worked with breaks, decimal hours, overnight shifts, overtime check, illustrative examples, FAQ—plus free work hours calculator
 - How to Track a Habit Streak (and Actually Keep It Going): /blog/how-to-track-a-habit-streak — Practical streak tracking with start/last-completed dates, illustrative example, tips after a miss, FAQ—plus free habit streak tracker and goal progress tracker

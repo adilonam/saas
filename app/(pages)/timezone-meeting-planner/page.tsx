@@ -7,6 +7,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { GlobeAltIcon, PlusIcon, TrashIcon } from "@heroicons/react/24/outline";
 import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 const COMMON_ZONES: { value: string; label: string }[] = [
   { value: "America/New_York", label: "New York" },
@@ -134,10 +135,10 @@ export default function TimezoneMeetingPlannerPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Time Zone Meeting Planner – Timezone Scheduling Tool
+              Time Zone Meeting Planner – Schedule Across Time Zones
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free meeting planner for time zones—see every participant’s local clock for one meeting moment.
+              Free time zone meeting planner—schedule across time zones and see every local clock for one meeting moment.
             </p>
           </div>
         </div>
@@ -155,6 +156,11 @@ export default function TimezoneMeetingPlannerPage() {
           </Link>
           .
         </p>
+
+        <ToolGuideLinks
+          toolPath="timezone-meeting-planner"
+          linkClassName="text-sky-600 dark:text-sky-400 underline underline-offset-2 hover:text-sky-700"
+        />
 
         <div className="space-y-4 rounded-3xl border border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40 p-6 sm:p-8">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

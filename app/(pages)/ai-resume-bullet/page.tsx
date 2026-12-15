@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { SparklesIcon } from "@heroicons/react/24/outline";
 import { Loader2 } from "lucide-react";
 import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 const FAQ_ITEMS = [
   {
@@ -104,10 +105,10 @@ export default function AIResumeBulletPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Resume Bullet Point Generator (Free AI)
+              AI Resume Bullet Point Generator – Free Resume Bullets
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free resume bullet point generator—turn duties into achievement-focused AI resume bullets. No signup.
+              Free AI resume bullet point generator—turn duties into achievement-focused resume bullets. No signup.
             </p>
           </div>
         </div>
@@ -124,6 +125,8 @@ export default function AIResumeBulletPage() {
           </Link>
           .
         </p>
+
+        <ToolGuideLinks toolPath="ai-resume-bullet" linkClassName="text-violet-600 dark:text-violet-400 underline underline-offset-2 hover:text-violet-700" />
 
         <div className="rounded-3xl border border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40 p-6 sm:p-8 space-y-6">
           <div className="space-y-2">

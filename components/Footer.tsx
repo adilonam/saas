@@ -6,6 +6,10 @@ import { LEGAL_BUSINESS_NAME, SITE_BRAND } from "@/lib/business";
 /** Prefer guides Google still marks Unknown / Discovered-not-indexed, plus newest SEO guides. */
 const GUIDE_LINKS = [
   {
+    href: "/blog/how-to-calculate-duration-between-dates",
+    label: "Duration between two dates and times",
+  },
+  {
     href: "/blog/leverage-ratio-stocks-forex-crypto",
     label: "Stock vs forex vs crypto leverage",
   },
@@ -32,10 +36,6 @@ const GUIDE_LINKS = [
   {
     href: "/blog/how-to-calculate-leverage-in-trading",
     label: "Calculate leverage in trading",
-  },
-  {
-    href: "/blog/how-to-create-a-countdown-timer",
-    label: "Create a countdown timer",
   },
 ];
 

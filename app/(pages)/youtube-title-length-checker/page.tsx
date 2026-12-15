@@ -6,6 +6,7 @@ import { Label } from "@/components/ui/label";
 import { PlayCircleIcon } from "@heroicons/react/24/outline";
 import { graphemeCount } from "@/lib/grapheme-count";
 import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 const YOUTUBE_TITLE_MAX = 100;
 
@@ -70,7 +71,7 @@ export default function YouTubeTitleLengthCheckerPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              YouTube Title Length Checker (Free Character Counter)
+              YouTube Title Length Checker – Free Character Counter
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
               Free YouTube title length checker—count characters and emoji vs the 100-character limit.
@@ -89,6 +90,8 @@ export default function YouTubeTitleLengthCheckerPage() {
           </Link>
           .
         </p>
+
+        <ToolGuideLinks toolPath="youtube-title-length-checker" linkClassName="text-red-600 dark:text-red-400 underline underline-offset-2 hover:text-red-700" />
 
         <div className="rounded-3xl border border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40 p-6 sm:p-8 space-y-6">
           <div className="space-y-2">

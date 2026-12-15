@@ -15,11 +15,11 @@ const interTight = Inter_Tight({
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.eprod.io'),
   title: {
-    default: "eprod – Free Productivity Tools (No Sign-Up)",
+    default: "eProd – Free Online Productivity Tools (No Sign-Up)",
     template: "%s | eProd",
   },
   description:
-    "eprod (eprod.io) is a free productivity-tools site: PDF tools, calculators, AI generators, converters, and developer utilities. Free to use—no sign-up and no subscription.",
+    "eProd (eprod.io) — free online productivity tools: PDF tools, calculators, AI generators, converters, and developer utilities. Fully free—no sign-up and no subscription.",
   keywords: [
     "eprod",
     "eprod.io",
@@ -48,15 +48,15 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://www.eprod.io",
     siteName: "eprod",
-    title: "eprod – Free Productivity Tools (No Sign-Up)",
+    title: "eProd – Free Online Productivity Tools (No Sign-Up)",
     description:
-      "Free productivity tools from eprod.io: PDFs, calculators, AI generators, converters, and developer utilities. No sign-up and no subscription.",
+      "Free online productivity tools from eprod.io: PDFs, calculators, AI generators, converters, and developer utilities. No sign-up and no subscription.",
   },
   twitter: {
     card: "summary",
-    title: "eprod – Free Productivity Tools (No Sign-Up)",
+    title: "eProd – Free Online Productivity Tools (No Sign-Up)",
     description:
-      "Free productivity tools from eprod.io: PDFs, calculators, AI generators, and more. No sign-up required.",
+      "Free online productivity tools from eprod.io: PDFs, calculators, AI generators, and more. No sign-up required.",
   },
   robots: {
     index: true,
@@ -149,12 +149,12 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              name: "eprod",
-              alternateName: ["eProd", "eprod.io", "e-prod", "e prod"],
+              name: "eprod.io",
+              alternateName: ["eProd", "eprod", "e-prod", "e prod"],
               url: "https://www.eprod.io",
               logo: "https://www.eprod.io/images/logo/apple-touch-icon.png",
               description:
-                "eprod provides free online productivity tools, calculators, and AI utilities. No sign-up and no subscription.",
+                "eprod.io (eProd) provides free online productivity tools, calculators, and AI utilities. No sign-up and no subscription.",
             }),
           }}
         />
@@ -164,15 +164,15 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebSite",
-              name: "eprod",
-              alternateName: ["eProd", "eprod.io", "e-prod", "e prod"],
+              name: "eprod.io",
+              alternateName: ["eProd", "eprod", "e-prod", "e prod"],
               url: "https://www.eprod.io",
               description:
-                "Free productivity tools from eprod.io—PDFs, AI generators, trading and business calculators, and more. No sign-up required.",
+                "Free online productivity tools from eprod.io—PDFs, AI generators, trading and business calculators, and more. No sign-up required.",
               publisher: {
                 "@type": "Organization",
-                name: "eprod",
-                alternateName: "eprod.io",
+                name: "eprod.io",
+                alternateName: ["eProd", "e prod"],
                 url: "https://www.eprod.io",
               },
               // No SearchAction: site search is UI-only (no crawlable ?q= URL).

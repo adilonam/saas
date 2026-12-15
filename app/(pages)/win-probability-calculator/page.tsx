@@ -7,6 +7,7 @@ import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
 import { ChartBarIcon, CalculatorIcon } from "@heroicons/react/24/outline";
 import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 type Mode = "pwin" | "record" | "odds";
 
@@ -193,7 +194,7 @@ export default function WinProbabilityCalculatorPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              pWin Calculator – Win Probability &amp; Odds of Winning
+              pWin Calculator – Free Win Probability Calculator
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
               Free pWin / win probability / win rate calculator—plus calculate odds of winning from
@@ -215,6 +216,8 @@ export default function WinProbabilityCalculatorPage() {
           </Link>
           .
         </p>
+
+        <ToolGuideLinks toolPath="win-probability-calculator" linkClassName="text-emerald-600 dark:text-emerald-400 underline underline-offset-2 hover:text-emerald-700" />
 
         <div className="flex flex-wrap gap-2 mb-6">
           {(

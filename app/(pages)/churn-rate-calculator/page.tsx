@@ -6,6 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { ChartPieIcon } from "@heroicons/react/24/outline";
 import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 const FAQ_ITEMS = [
   {
@@ -89,7 +90,7 @@ export default function ChurnRateCalculatorPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Churn Rate Calculator – Free Online Churn Calculator
+              Churn Rate Calculator – Free Churn Calculator
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
               Free churn calculator for customer churn or gym memberships—plus optional revenue impact
@@ -117,6 +118,8 @@ export default function ChurnRateCalculatorPage() {
           </Link>
           .
         </p>
+
+        <ToolGuideLinks toolPath="churn-rate-calculator" linkClassName="text-rose-600 dark:text-rose-400 underline underline-offset-2 hover:text-rose-700" />
 
         <div className="rounded-3xl border border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40 p-6 sm:p-8 space-y-6">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">

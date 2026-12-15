@@ -4,6 +4,44 @@ This file tracks SEO improvements and optimizations made to eprod.io.
 
 ---
 
+## 2026-12-15 - Blog Crawl Links, Brand/CTR Titles, Duration Guide
+
+Based on GSC domain property (through Dec 14): 28d ~8 clicks / 4,211 impr / pos ~19.0; brand “eprod” ~624 impr / pos ~5.7 with 0 clicks; top tool pages include leverage, countdown, time-calculator, resume bullets, pWin, churn, timezone, YouTube title length. Of 26 blog guides, 18 Discovered–not indexed and 8 Unknown—none crawled. Site remains free / no signup. No invented statistics. Dec 13 retitles (leverage/countdown/time/email) left unchanged.
+
+### Blog crawl / indexing
+
+- Verified `/blog` and `/blog/[slug]` remain SSR with article HTML, 200, self-canonical on www, no noindex, Article + BreadcrumbList (+ FAQ when present)
+- Reusable `ToolGuideLinks` + `TOOL_GUIDE_LINKS` map: visible “Read the guide: …” plain `<a href>` blocks on matching tool pages (leverage, countdown, time, resume, churn, pWin, timezone, email, YouTube, habit streak, team shuffler, age, sign-pdf, work hours)
+- Homepage `#guides` → “Latest guides” (newest ~6 cards) plus crawlable “More guides” text links for the rest; Footer Guides refreshed (new duration guide first)
+- Sitemap `CONTENT_LASTMOD` → 2026-12-15; blog posts continue to use DB `updatedAt` after seed; `/blog` + every guide remain listed
+- `public/llms.txt` / `llms-full.txt` updated (**Recently updated: 2026-12-15**)
+- No page removals
+
+### Tool / homepage titles
+
+- Homepage → `eProd – Free Online Productivity Tools (No Sign-Up)`; Organization/WebSite JSON-LD `name: eprod.io` with alternateName eProd / eprod / e prod
+- `/ai-resume-bullet` → AI Resume Bullet Point Generator – Free Resume Bullets
+- `/churn-rate-calculator` → Churn Rate Calculator – Free Churn Calculator
+- `/win-probability-calculator` → pWin Calculator – Free Win Probability Calculator
+- `/timezone-meeting-planner` → Time Zone Meeting Planner – Schedule Across Time Zones
+- `/youtube-title-length-checker` → YouTube Title Length Checker – Free Character Counter
+- FAQ + FAQPage retained on these tool pages (already present)
+
+### New Blog Article
+
+- **How to Calculate the Duration Between Two Dates and Times** → `/blog/how-to-calculate-duration-between-dates`
+- Manual + spreadsheet methods, illustrative examples, FAQ; tools: time-calculator, age-calculator, work-hours-calculator
+- Seed: `scripts/blog-duration-between-dates-article.json` (build merge path)
+- Linked from `/time-calculator` (ToolGuideLinks + related cards)
+
+### Content Guidelines Followed
+
+- Site remains fully free (no subscriptions / sign-in)
+- No invented statistics or study results
+- Feature claims match tool behavior
+
+---
+
 ## 2026-12-13 - Leverage/Countdown/Time/Email CTR, Blog Crawl Links, Leverage Ratio Guide
 
 Based on GSC domain property (finalized through Dec 11): last 28d ~8 clicks / 4,215 impr / pos ~18.8; top queries include leverage calculator, resume bullet point generator, calculate leverage, churn rate calculator, leverage rechner, countdown maker/generator variants, AI subject line queries; `/time-calculator` ~353 impr / 0 clicks at avg pos ~7.7 (CTR problem). Of 25 blog guides, 22 Discovered–not indexed and 3 Unknown (`ai-writing-tools-guide`, `calculate-age-accurately`, `acceptance-criteria-guide`). Site remains free / no signup. No invented statistics.

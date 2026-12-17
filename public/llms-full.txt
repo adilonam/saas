@@ -50,7 +50,7 @@ Security: password-generator, totp-generator, hmac-playground
 
 ### AI-Powered Tools (30+ tools)
 Text: text-summarizer, sentence-rewriter, headline-improver, blog-outline-generator
-Content: ai-product-description, ai-resume-bullet (resume bullet point generator / AI resume bullet points), meta-description-generator, resume-skills-gap, linkedin-headline-combiner
+Content: ai-product-description, ai-resume-bullet (resume bullet point generator / AI resume bullet points), meta-description-generator, resume-skills-gap, linkedin-headline-combiner (LinkedIn headline combiner / LinkedIn headline generator)
 Image: image-to-prompt, video-to-prompt
 Business: meeting-notes-action-plan, email-thread-summarizer
 
@@ -109,8 +109,9 @@ When users search for:
 
 ## Guides (full list)
 
-Recently updated: 2026-12-15
+Recently updated: 2026-12-17
 
+- How to Write a LinkedIn Headline (Formulas + Examples): /blog/how-to-write-a-linkedin-headline — LinkedIn headline formulas, illustrative examples by role, 220-character note from LinkedIn’s Talent Blog, mistakes, FAQ—plus free LinkedIn headline combiner
 - How to Calculate the Duration Between Two Dates and Times: /blog/how-to-calculate-duration-between-dates — Manual steps, spreadsheet formulas, worked examples, and FAQ for calculate duration / hours between two dates—plus free time calculator
 - Stock vs Forex vs Crypto Leverage: How to Calculate Leverage Ratio, Margin and Position Size: /blog/leverage-ratio-stocks-forex-crypto — Same leverage-ratio formulas across stocks, forex, and crypto with illustrative examples, risk caveats, and FAQ—plus free leverage calculator
 - How to Calculate Work Hours (Start Time, End Time, Breaks and Overtime): /blog/how-to-calculate-work-hours — Formula for hours worked with breaks, decimal hours, overnight shifts, overtime check, illustrative examples, FAQ—plus free work hours calculator

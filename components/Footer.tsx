@@ -6,6 +6,10 @@ import { LEGAL_BUSINESS_NAME, SITE_BRAND } from "@/lib/business";
 /** Prefer guides Google still marks Unknown / Discovered-not-indexed, plus newest SEO guides. */
 const GUIDE_LINKS = [
   {
+    href: "/blog/how-to-write-a-linkedin-headline",
+    label: "How to write a LinkedIn headline",
+  },
+  {
     href: "/blog/how-to-calculate-duration-between-dates",
     label: "Duration between two dates and times",
   },
@@ -26,12 +30,8 @@ const GUIDE_LINKS = [
     label: "AI writing tools guide",
   },
   {
-    href: "/blog/how-to-calculate-work-hours",
-    label: "Calculate work hours",
-  },
-  {
-    href: "/blog/how-to-add-and-subtract-time",
-    label: "Add and subtract time",
+    href: "/blog/how-to-write-resume-bullet-points",
+    label: "How to write resume bullet points",
   },
   {
     href: "/blog/how-to-calculate-leverage-in-trading",

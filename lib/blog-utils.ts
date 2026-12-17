@@ -70,7 +70,7 @@ const TOOL_MAP: Record<string, RelatedTool> = {
   "linkedin-headline-combiner": {
     slug: "linkedin-headline-combiner",
     title: "LinkedIn Headline Combiner",
-    description: "Combine role keywords into a clear LinkedIn headline"
+    description: "Free LinkedIn headline combiner / generator—role, specialty, and proof"
   },
   "ai-cold-outreach": {
     slug: "ai-cold-outreach",

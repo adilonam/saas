@@ -4,6 +4,40 @@ This file tracks SEO improvements and optimizations made to eprod.io.
 
 ---
 
+## 2026-12-17 - Blog Crawl Links, LinkedIn Headline Guide, Striking-Distance Touch-Ups
+
+Based on GSC domain property (through Dec 15): last 7d ~1 click / 899 impr / pos ~20.5; last 28d ~9 clicks / 4,163 impr / pos ~19.0. Of 27 blog guides, 0 indexed (15 Discovered–not indexed, 12 Unknown). Top tools by impressions include /, leverage, countdown, resume bullets, pWin, timezone, churn, email subject, LinkedIn headline combiner. Site remains free / no signup. No invented statistics.
+
+### Blog crawl / indexing
+
+- Extended `TOOL_GUIDE_LINKS`: countdown → Christmas + New Year guides; resume bullets → LinkedIn headline guide; new map entry for `linkedin-headline-combiner`
+- Footer Guides refreshed (new LinkedIn headline guide first; resume bullets retained for crawl)
+- Verified `/blog` remains in header/footer SSR; blog index lists every post; `/blog/[slug]` Related Guides (2–5) unchanged
+- Sitemap `CONTENT_LASTMOD` → 2026-12-17; blog posts continue to use DB `updatedAt` after seed; index,follow + self-canonical retained via `generateBlogPostMetadata`
+- Sitemap hygiene: reviewed ~277 static + published guides (~304 total). **No removals**—prior PRs already dropped `/thank-you`, `/personal-dashboard`, `/robots-txt-generator`, `/file-share`; remaining URLs are real tools/legal/blog with no high-confidence thin/parameter duplicates
+- `public/llms.txt` / `llms-full.txt` updated (**Recently updated: 2026-12-17**)
+
+### Tool / striking-distance pages
+
+- `/leverage-margin-calculator` — intro mentions leverage profit calculator (P&L vs return on margin); title/FAQ/guides already strong from Dec 13—left intact
+- `/ai-resume-bullet`, `/countdown-timer-generator`, `/churn-rate-calculator` — Dec 11–15 title/meta/H1/FAQ already target striking-distance queries; skipped rewrites; countdown ToolGuideLinks now include Christmas/New Year guides
+- `/linkedin-headline-combiner` — new layout metadata, H1/intro for LinkedIn headline generator/combiner queries, FAQ + FAQPage JSON-LD, ToolGuideLinks, related tools
+
+### New Blog Article
+
+- **How to Write a LinkedIn Headline (Formulas + Examples)** → `/blog/how-to-write-a-linkedin-headline`
+- Formulas, illustrative role examples, mistakes, FAQ; 220-character note cited from LinkedIn Talent Blog only; tools: linkedin-headline-combiner, ai-resume-bullet, ai-cold-outreach
+- Seed: `scripts/blog-linkedin-headline-article.json` (build merge path)
+- Linked from `/linkedin-headline-combiner` and `/ai-resume-bullet` (ToolGuideLinks)
+
+### Content Guidelines Followed
+
+- Site remains fully free (no subscriptions / sign-in)
+- No invented statistics or study results
+- Feature claims match tool behavior
+
+---
+
 ## 2026-12-15 - Blog Crawl Links, Brand/CTR Titles, Duration Guide
 
 Based on GSC domain property (through Dec 14): 28d ~8 clicks / 4,211 impr / pos ~19.0; brand “eprod” ~624 impr / pos ~5.7 with 0 clicks; top tool pages include leverage, countdown, time-calculator, resume bullets, pWin, churn, timezone, YouTube title length. Of 26 blog guides, 18 Discovered–not indexed and 8 Unknown—none crawled. Site remains free / no signup. No invented statistics. Dec 13 retitles (leverage/countdown/time/email) left unchanged.

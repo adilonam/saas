@@ -24,6 +24,20 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
       slug: "how-to-create-a-countdown-timer",
       title: "How to Create a Countdown Timer (for a Website, Event or Launch)",
     },
+    {
+      slug: "christmas-countdown-timer",
+      title: "Christmas Countdown: Track Days Until Christmas",
+    },
+    {
+      slug: "new-year-countdown-timer",
+      title: "New Year Countdown: Track Time Until the New Year",
+    },
+  ],
+  "linkedin-headline-combiner": [
+    {
+      slug: "how-to-write-a-linkedin-headline",
+      title: "How to Write a LinkedIn Headline (Formulas + Examples)",
+    },
   ],
   "time-calculator": [
     {
@@ -53,6 +67,10 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
     {
       slug: "how-to-write-resume-bullet-points",
       title: "How to Write Resume Bullet Points (Formula + Examples)",
+    },
+    {
+      slug: "how-to-write-a-linkedin-headline",
+      title: "How to Write a LinkedIn Headline (Formulas + Examples)",
     },
   ],
   "churn-rate-calculator": [

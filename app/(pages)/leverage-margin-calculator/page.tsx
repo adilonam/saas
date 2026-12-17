@@ -109,9 +109,11 @@ export default function LeverageMarginCalculatorPage() {
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
           Use this free <strong>leverage calculator</strong> to <strong>calculate leverage</strong>,
-          leverage ratio, required margin, and position value—whether you need a{" "}
-          <strong>leverage trading calculator</strong>, a <strong>stock leverage calculator</strong>{" "}
-          check, or a quick <strong>leverage ratio calculator</strong> for forex/CFD/crypto. Guides:{" "}
+          leverage ratio, required margin, position value, and a first-pass{" "}
+          <strong>leverage profit calculator</strong> check (P&amp;L on the full position vs return on
+          margin)—whether you need a <strong>leverage trading calculator</strong>, a{" "}
+          <strong>stock leverage calculator</strong> check, or a quick{" "}
+          <strong>leverage ratio calculator</strong> for forex/CFD/crypto. Guides:{" "}
           <Link
             href="/blog/how-to-calculate-leverage-in-trading"
             className="text-indigo-600 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-700"

@@ -4,6 +4,39 @@ This file tracks SEO improvements and optimizations made to eprod.io.
 
 ---
 
+## 2026-12-19 - Tool Metadata Gaps, Cold Outreach Guide, Blog Crawl Links
+
+Based on GSC domain property (through Dec 18): last 7d 1 click / 764 impr / 0.13% CTR / pos 15.64; last 28d 9 clicks / 3,985 impr / 0.23% CTR / pos 18.27. Blog index indexed; inspected guides still Discovered–not indexed or Unknown. Live audit: `/ai-cold-outreach`, `/pdf-to-image`, `/barcode-generator` falling back to homepage title/meta (no FAQPage). Site remains free / no signup. No invented statistics.
+
+### Tool metadata + FAQPage
+
+- `/ai-cold-outreach` — dedicated layout metadata (AI cold outreach email generator / free cold email writer / cold outreach drafter), H1/intro, FAQ + FAQPage JSON-LD, ToolGuideLinks
+- `/pdf-to-image` — dedicated layout metadata (PDF to image / convert PDF to PNG online free), FAQ + FAQPage, ToolGuideLinks → merge + sign guides
+- `/barcode-generator` — dedicated layout metadata (free barcode generator online / create barcode PNG), FAQ + FAQPage, ToolGuideLinks → productivity + file-share guides
+- `/age-calculator` — FAQ + FAQPage; ToolGuideLinks → calculate-age + duration-between-dates
+- `/sign-pdf` — FAQ + FAQPage; ToolGuideLinks → sign-pdf + merge-pdf guides
+
+### Blog crawl / indexing
+
+- Extended `TOOL_GUIDE_LINKS` for cold outreach, PDF-to-image, barcode, age, sign-pdf, email subject line
+- Footer Guides refreshed (new cold outreach guide first)
+- Sitemap `CONTENT_LASTMOD` → 2026-12-19; **no prunes**
+- `public/llms.txt` / `llms-full.txt` updated (**Recently updated: 2026-12-19**); listed `/ai-cold-outreach`, `/pdf-to-image`, `/barcode-generator`
+
+### New Blog Article
+
+- **How to Write a Cold Outreach Email (Frameworks, Examples & Checklist)** → `/blog/how-to-write-a-cold-outreach-email`
+- Structure, PAS / BAB / 3-sentence frameworks, illustrative templates, mistakes, checklist, FAQ; tools: ai-cold-outreach, ai-email-subject-line, linkedin-headline-combiner
+- Seed: `scripts/blog-cold-outreach-email-article.json` (build merge path)
+
+### Content Guidelines Followed
+
+- Site remains fully free (no subscriptions / sign-in)
+- No invented statistics or study results
+- Feature claims match tool behavior
+
+---
+
 ## 2026-12-17 - Blog Crawl Links, LinkedIn Headline Guide, Striking-Distance Touch-Ups
 
 Based on GSC domain property (through Dec 15): last 7d ~1 click / 899 impr / pos ~20.5; last 28d ~9 clicks / 4,163 impr / pos ~19.0. Of 27 blog guides, 0 indexed (15 Discovered–not indexed, 12 Unknown). Top tools by impressions include /, leverage, countdown, resume bullets, pWin, timezone, churn, email subject, LinkedIn headline combiner. Site remains free / no signup. No invented statistics.

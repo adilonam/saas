@@ -100,6 +100,40 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
       slug: "how-to-write-email-subject-lines",
       title: "How to Write Email Subject Lines That Get Opened (With a Free AI Generator)",
     },
+    {
+      slug: "how-to-write-a-cold-outreach-email",
+      title: "How to Write a Cold Outreach Email (Frameworks, Examples & Checklist)",
+    },
+  ],
+  "ai-cold-outreach": [
+    {
+      slug: "how-to-write-a-cold-outreach-email",
+      title: "How to Write a Cold Outreach Email (Frameworks, Examples & Checklist)",
+    },
+    {
+      slug: "how-to-write-email-subject-lines",
+      title: "How to Write Email Subject Lines That Get Opened (With a Free AI Generator)",
+    },
+  ],
+  "pdf-to-image": [
+    {
+      slug: "merge-pdf-files-guide",
+      title: "How to Merge PDF Files: Complete Guide (Free Methods)",
+    },
+    {
+      slug: "how-to-sign-pdf-documents",
+      title: "How to Sign PDF Documents Online (Free & Secure)",
+    },
+  ],
+  "barcode-generator": [
+    {
+      slug: "productivity-tools-guide",
+      title: "Free Online Productivity Tools: Complete Guide for 2026",
+    },
+    {
+      slug: "how-to-send-files-without-signing-up",
+      title: "How to Send Files Between Devices Without Signing Up",
+    },
   ],
   "youtube-title-length-checker": [
     {
@@ -124,11 +158,19 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
       slug: "calculate-age-accurately",
       title: "How to Calculate Age Accurately (Days, Months & Years)",
     },
+    {
+      slug: "how-to-calculate-duration-between-dates",
+      title: "How to Calculate the Duration Between Two Dates and Times",
+    },
   ],
   "sign-pdf": [
     {
       slug: "how-to-sign-pdf-documents",
       title: "How to Sign PDF Documents Online (Free & Secure)",
+    },
+    {
+      slug: "merge-pdf-files-guide",
+      title: "How to Merge PDF Files: Complete Guide (Free Methods)",
     },
   ],
 };

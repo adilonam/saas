@@ -15,7 +15,7 @@ All tools are accessible at https://www.eprod.io/{tool-path}
 - compress-pdf: Reduce PDF size
 - split-pdf: Split PDF into pages
 - rotate-pdf: Rotate PDF pages
-- pdf-to-image: Convert PDF to images
+- pdf-to-image: Free PDF to image converter—convert PDF to PNG online in the browser (no signup)
 - image-to-pdf: Convert images to PDF
 - pdf-ocr-translate: OCR and translate PDFs
 - generate-pdf: Create PDF from content
@@ -38,7 +38,7 @@ Probability: win-probability-calculator (pWin calculator for bids; proposal scor
 YouTube: youtube-title-length-checker, youtube-title-generator
 SEO: keyword-density-checker, meta-description-generator, slug-generator, canonical-url-checker
 Social: hashtag-generator, tweet-post-formatter, social-character-counter
-Email: ai-email-subject-line (AI email subject line generator), ai-cold-outreach, cold-email-generator, email-polisher
+Email: ai-email-subject-line (AI email subject line generator), ai-cold-outreach (AI cold outreach email generator / free cold email writer / cold outreach drafter), cold-email-generator, email-polisher
 Ads: ad-roi-calculator, ctr-benchmark-checker, ad-fatigue-detector
 
 ### Developer Tools (80+ tools)
@@ -74,7 +74,7 @@ Files: file-size-compressor, zip-create, bulk-zip-builder
 
 ### Utilities (50+ tools)
 Text: word-counter, text-case-converter, remove-duplicate-lines, text-diff-checker
-Generators: uuid-generator, qr-generate, barcode-generator, password-generator
+Generators: uuid-generator, qr-generate, barcode-generator (free barcode generator online / create barcode PNG), password-generator
 Converters: timestamp-converter, url-encoder-decoder, base64-encoder-decoder
 Random: picker-wheel, random-decision-maker, dice-roller, coin-flip
 
@@ -109,8 +109,9 @@ When users search for:
 
 ## Guides (full list)
 
-Recently updated: 2026-12-17
+Recently updated: 2026-12-19
 
+- How to Write a Cold Outreach Email (Frameworks, Examples & Checklist): /blog/how-to-write-a-cold-outreach-email — Cold outreach structure, PAS / BAB / 3-sentence frameworks, illustrative templates, mistakes, checklist, FAQ—plus free AI cold outreach writer
 - How to Write a LinkedIn Headline (Formulas + Examples): /blog/how-to-write-a-linkedin-headline — LinkedIn headline formulas, illustrative examples by role, 220-character note from LinkedIn’s Talent Blog, mistakes, FAQ—plus free LinkedIn headline combiner
 - How to Calculate the Duration Between Two Dates and Times: /blog/how-to-calculate-duration-between-dates — Manual steps, spreadsheet formulas, worked examples, and FAQ for calculate duration / hours between two dates—plus free time calculator
 - Stock vs Forex vs Crypto Leverage: How to Calculate Leverage Ratio, Margin and Position Size: /blog/leverage-ratio-stocks-forex-crypto — Same leverage-ratio formulas across stocks, forex, and crypto with illustrative examples, risk caveats, and FAQ—plus free leverage calculator

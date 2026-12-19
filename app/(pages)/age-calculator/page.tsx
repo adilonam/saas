@@ -9,6 +9,29 @@ import { CalendarDaysIcon, CalculatorIcon } from "@heroicons/react/24/outline";
 import Link from "next/link";
 import ToolGuideLinks from "components/ToolGuideLinks";
 
+const FAQ_ITEMS = [
+  {
+    q: "How do I calculate exact age in years, months, and days?",
+    a: "Enter a birth date and an optional “as of” date. This free age calculator subtracts calendar years, months, and days with month-length adjustments so you get an exact age breakdown—not just whole years.",
+  },
+  {
+    q: "Is the age calculator free?",
+    a: "Yes. Calculate age in your browser with no signup or subscription.",
+  },
+  {
+    q: "Does it account for leap years?",
+    a: "Yes for day-of-month math in the browser Date API. For leap-day birthdays and edge cases, see the guide on how to calculate age accurately.",
+  },
+  {
+    q: "Can I calculate age as of a past or future date?",
+    a: "Yes. Uncheck “Calculate age as of today” and pick any “as of” date on or after the birth date.",
+  },
+  {
+    q: "How is this different from duration between two dates?",
+    a: "Age is a calendar breakdown from a birth date. For hours or a raw duration between any two timestamps, use the time calculator and the guide on how to calculate duration between dates and times.",
+  },
+];
+
 function parseDate(value: string): Date | null {
   if (!value.trim()) return null;
   const d = new Date(value);
@@ -72,6 +95,21 @@ export default function AgeCalculatorPage() {
 
   return (
     <DashboardLayout>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: FAQ_ITEMS.map((item) => ({
+              "@type": "Question",
+              name: item.q,
+              acceptedAnswer: { "@type": "Answer", text: item.a },
+            })),
+          }),
+        }}
+      />
+
       <div className="max-w-2xl mx-auto">
         <div className="flex items-center gap-3 mb-8">
           <div className="size-12 rounded-2xl bg-cyan-100 dark:bg-cyan-900/30 flex items-center justify-center text-cyan-600">
@@ -95,6 +133,13 @@ export default function AgeCalculatorPage() {
             className="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700"
           >
             how to calculate age accurately
+          </Link>
+          . For raw duration between two timestamps, see{" "}
+          <Link
+            href="/blog/how-to-calculate-duration-between-dates"
+            className="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700"
+          >
+            how to calculate the duration between two dates and times
           </Link>
           .
         </p>
@@ -170,6 +215,21 @@ export default function AgeCalculatorPage() {
         <p className="text-xs text-slate-500 dark:text-slate-400 mt-6">
           Enter your birth date to see your exact age. You can optionally set an &quot;as of&quot; date instead of today.
         </p>
+
+        <div className="mt-10">
+          <h2 className="text-xl font-bold mb-4">FAQ</h2>
+          <div className="space-y-4">
+            {FAQ_ITEMS.map((item) => (
+              <div
+                key={item.q}
+                className="rounded-xl border border-slate-200 dark:border-slate-700 p-4"
+              >
+                <h3 className="font-semibold text-slate-900 dark:text-white">{item.q}</h3>
+                <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{item.a}</p>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </DashboardLayout>
   );

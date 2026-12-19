@@ -1,12 +1,13 @@
 "use client";
 
 import { useState, useCallback, useRef } from "react";
-import { useRouter, usePathname } from "next/navigation";
 import DashboardLayout from "components/DashboardLayout";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Bars3BottomLeftIcon } from "@heroicons/react/24/outline";
+import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 const FORMATS = [
   { value: "CODE128", label: "CODE128 (alphanumeric)" },
@@ -18,6 +19,29 @@ const FORMATS = [
 ] as const;
 
 type Format = (typeof FORMATS)[number]["value"];
+
+const FAQ_ITEMS = [
+  {
+    q: "What is a free barcode generator online?",
+    a: "A free barcode generator online creates a scannable barcode image from text or digits. This tool supports CODE128, CODE39, EAN-13, EAN-8, UPC, and ITF—no signup required.",
+  },
+  {
+    q: "Can I create a barcode PNG or SVG?",
+    a: "This page draws the barcode on a canvas you can save as a PNG (right-click the image or use your browser’s save tools). For SVG workflows, export PNG first or use a design tool that re-traces or embeds the PNG.",
+  },
+  {
+    q: "Which barcode format should I choose?",
+    a: "CODE128 works for most alphanumeric labels. Use EAN-13 or UPC for retail product codes when you already have valid digits. Match the format your scanner or marketplace expects.",
+  },
+  {
+    q: "Is the barcode generator free?",
+    a: "Yes. Generate barcodes in your browser with no signup or subscription.",
+  },
+  {
+    q: "Where else can I find free productivity tools?",
+    a: "Browse the free online productivity tools guide for calculators, PDF tools, and generators—or use QR generate when you need a QR code instead of a linear barcode.",
+  },
+];
 
 function validateValue(format: Format, value: string): string | null {
   const digits = value.replace(/\s/g, "");
@@ -38,16 +62,13 @@ function validateValue(format: Format, value: string): string | null {
 }
 
 export default function BarcodeGeneratorPage() {
-  const router = useRouter();
-  const pathname = usePathname();
-const canvasRef = useRef<HTMLCanvasElement>(null);
+  const canvasRef = useRef<HTMLCanvasElement>(null);
   const [value, setValue] = useState("");
   const [format, setFormat] = useState<Format>("CODE128");
   const [generated, setGenerated] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   const handleSubmit = useCallback(async () => {
-
     const v = format === "CODE128" || format === "CODE39" ? value.trim() : value.replace(/\s/g, "");
     const validationError = validateValue(format, v);
     if (validationError) {
@@ -83,13 +104,54 @@ const canvasRef = useRef<HTMLCanvasElement>(null);
 
   return (
     <DashboardLayout>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: FAQ_ITEMS.map((item) => ({
+              "@type": "Question",
+              name: item.q,
+              acceptedAnswer: { "@type": "Answer", text: item.a },
+            })),
+          }),
+        }}
+      />
+
       <div className="mx-auto max-w-lg space-y-6">
         <div>
-          <h1 className="text-2xl font-semibold text-foreground">Barcode Generator</h1>
+          <h1 className="text-2xl font-semibold text-foreground">
+            Free Barcode Generator Online – Create Barcode PNG
+          </h1>
           <p className="mt-1 text-muted-foreground">
-            Create a barcode image (CODE128, EAN, UPC, and more) for labels or testing.
+            Create CODE128, EAN, UPC, and more barcode images in your browser. No signup.
           </p>
         </div>
+
+        <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300">
+          Use this <strong>free barcode generator online</strong> to{" "}
+          <strong>create barcode PNG</strong> images for labels or testing. Need a QR code instead? Try{" "}
+          <Link
+            href="/qr-generate"
+            className="text-slate-900 underline underline-offset-2 hover:text-slate-700 dark:text-slate-100"
+          >
+            QR generate
+          </Link>
+          . More free utilities:{" "}
+          <Link
+            href="/blog/productivity-tools-guide"
+            className="text-slate-900 underline underline-offset-2 hover:text-slate-700 dark:text-slate-100"
+          >
+            free online productivity tools guide
+          </Link>
+          .
+        </p>
+
+        <ToolGuideLinks
+          toolPath="barcode-generator"
+          linkClassName="text-slate-900 dark:text-slate-100 underline underline-offset-2 hover:text-slate-700"
+        />
 
         <div className="space-y-4 rounded-xl border border-input bg-card p-6">
           <div className="space-y-2">
@@ -113,7 +175,9 @@ const canvasRef = useRef<HTMLCanvasElement>(null);
               id="val"
               value={value}
               onChange={(e) => setValue(e.target.value)}
-              placeholder={format.startsWith("EAN") || format === "UPC" ? "5901234123457" : "HELLO-123"}
+              placeholder={
+                format.startsWith("EAN") || format === "UPC" ? "5901234123457" : "HELLO-123"
+              }
             />
           </div>
 
@@ -137,6 +201,21 @@ const canvasRef = useRef<HTMLCanvasElement>(null);
             {error}
           </p>
         )}
+
+        <div className="mt-10">
+          <h2 className="text-xl font-bold mb-4">FAQ</h2>
+          <div className="space-y-4">
+            {FAQ_ITEMS.map((item) => (
+              <div
+                key={item.q}
+                className="rounded-xl border border-slate-200 dark:border-slate-700 p-4"
+              >
+                <h3 className="font-semibold text-slate-900 dark:text-white">{item.q}</h3>
+                <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{item.a}</p>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </DashboardLayout>
   );

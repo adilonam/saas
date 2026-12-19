@@ -6,36 +6,36 @@ import { LEGAL_BUSINESS_NAME, SITE_BRAND } from "@/lib/business";
 /** Prefer guides Google still marks Unknown / Discovered-not-indexed, plus newest SEO guides. */
 const GUIDE_LINKS = [
   {
+    href: "/blog/how-to-write-a-cold-outreach-email",
+    label: "How to write a cold outreach email",
+  },
+  {
     href: "/blog/how-to-write-a-linkedin-headline",
     label: "How to write a LinkedIn headline",
+  },
+  {
+    href: "/blog/how-to-write-email-subject-lines",
+    label: "How to write email subject lines",
   },
   {
     href: "/blog/how-to-calculate-duration-between-dates",
     label: "Duration between two dates and times",
   },
   {
-    href: "/blog/leverage-ratio-stocks-forex-crypto",
-    label: "Stock vs forex vs crypto leverage",
-  },
-  {
-    href: "/blog/acceptance-criteria-guide",
-    label: "Acceptance criteria guide",
-  },
-  {
     href: "/blog/calculate-age-accurately",
     label: "Calculate age accurately",
   },
   {
-    href: "/blog/ai-writing-tools-guide",
-    label: "AI writing tools guide",
+    href: "/blog/how-to-sign-pdf-documents",
+    label: "How to sign PDF documents",
+  },
+  {
+    href: "/blog/merge-pdf-files-guide",
+    label: "How to merge PDF files",
   },
   {
     href: "/blog/how-to-write-resume-bullet-points",
     label: "How to write resume bullet points",
-  },
-  {
-    href: "/blog/how-to-calculate-leverage-in-trading",
-    label: "Calculate leverage in trading",
   },
 ];
 

@@ -10,6 +10,31 @@ import {
   ArrowUpTrayIcon,
 } from "@heroicons/react/24/outline";
 import { Loader2 } from "lucide-react";
+import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
+
+const FAQ_ITEMS = [
+  {
+    q: "What is a PDF to image converter?",
+    a: "A PDF to image converter turns each page of a PDF into an image file (this free tool exports PNG). Useful for previews, slides, social posts, or when a recipient needs a picture instead of a PDF.",
+  },
+  {
+    q: "Is this PDF to PNG converter free?",
+    a: "Yes. Convert PDF pages to PNG in your browser with no signup or subscription.",
+  },
+  {
+    q: "Does conversion happen in my browser?",
+    a: "Yes. This page renders PDF pages locally with PDF.js and exports PNG data URLs you can download. Prefer smaller files for smoother performance.",
+  },
+  {
+    q: "Can I convert PDF to JPG as well?",
+    a: "This tool downloads PNG by default. You can open a PNG in any image editor and export JPG if you need that format. The workflow still starts from a free browser-based PDF conversion.",
+  },
+  {
+    q: "What if I need to merge or sign PDFs first?",
+    a: "Combine files with the free merge PDF tool, or add a signature with Sign PDF, then convert pages to images here. Guides: how to merge PDF files and how to sign PDF documents online.",
+  },
+];
 
 export default function PDFToImagePage() {
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -93,15 +118,55 @@ export default function PDFToImagePage() {
 
   return (
     <DashboardLayout>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: FAQ_ITEMS.map((item) => ({
+              "@type": "Question",
+              name: item.q,
+              acceptedAnswer: { "@type": "Answer", text: item.a },
+            })),
+          }),
+        }}
+      />
+
       <div className="mx-auto max-w-4xl space-y-6">
         <div>
           <h1 className="text-2xl font-semibold text-foreground">
-            PDF → Image Converter
+            PDF to Image Converter – Convert PDF to PNG Online Free
           </h1>
           <p className="mt-1 text-muted-foreground">
-            Upload a PDF and convert each page to a PNG image.
+            Free browser-based PDF to image converter—turn each page into a PNG. No signup.
           </p>
         </div>
+
+        <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300">
+          Use this free <strong>PDF to image converter</strong> to{" "}
+          <strong>convert PDF to PNG</strong> (or start from PDF when you need JPG via an editor). Need
+          to combine files first? See{" "}
+          <Link
+            href="/blog/merge-pdf-files-guide"
+            className="text-indigo-600 underline underline-offset-2 hover:text-indigo-700 dark:text-indigo-400"
+          >
+            how to merge PDF files
+          </Link>
+          . Signing before export?{" "}
+          <Link
+            href="/blog/how-to-sign-pdf-documents"
+            className="text-indigo-600 underline underline-offset-2 hover:text-indigo-700 dark:text-indigo-400"
+          >
+            how to sign PDF documents online
+          </Link>
+          .
+        </p>
+
+        <ToolGuideLinks
+          toolPath="pdf-to-image"
+          linkClassName="text-indigo-600 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-700"
+        />
 
         <div className="rounded-xl border border-input bg-card p-6 space-y-4">
           <div className="flex items-center gap-4">
@@ -184,7 +249,8 @@ export default function PDFToImagePage() {
                       onClick={() => {
                         const a = document.createElement("a");
                         a.href = url;
-                        a.download = (file?.name ?? "page").replace(/\.pdf$/i, "") + `-page-${i + 1}.png`;
+                        a.download =
+                          (file?.name ?? "page").replace(/\.pdf$/i, "") + `-page-${i + 1}.png`;
                         a.click();
                       }}
                     >
@@ -196,6 +262,21 @@ export default function PDFToImagePage() {
             </div>
           </div>
         )}
+
+        <div className="mt-10">
+          <h2 className="text-xl font-bold mb-4">FAQ</h2>
+          <div className="space-y-4">
+            {FAQ_ITEMS.map((item) => (
+              <div
+                key={item.q}
+                className="rounded-xl border border-slate-200 dark:border-slate-700 p-4"
+              >
+                <h3 className="font-semibold text-slate-900 dark:text-white">{item.q}</h3>
+                <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{item.a}</p>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </DashboardLayout>
   );

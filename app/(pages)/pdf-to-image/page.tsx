@@ -145,8 +145,15 @@ export default function PDFToImagePage() {
 
         <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300">
           Use this free <strong>PDF to image converter</strong> to{" "}
-          <strong>convert PDF to PNG</strong> (or start from PDF when you need JPG via an editor). Need
-          to combine files first? See{" "}
+          <strong>convert PDF to PNG</strong> (or start from PDF when you need JPG via an editor). Full
+          walkthrough:{" "}
+          <Link
+            href="/blog/how-to-convert-pdf-to-image"
+            className="text-indigo-600 underline underline-offset-2 hover:text-indigo-700 dark:text-indigo-400"
+          >
+            how to convert PDF to image (PNG &amp; JPG)
+          </Link>
+          . Need to combine files first? See{" "}
           <Link
             href="/blog/merge-pdf-files-guide"
             className="text-indigo-600 underline underline-offset-2 hover:text-indigo-700 dark:text-indigo-400"

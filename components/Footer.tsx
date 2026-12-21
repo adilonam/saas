@@ -6,6 +6,10 @@ import { LEGAL_BUSINESS_NAME, SITE_BRAND } from "@/lib/business";
 /** Prefer guides Google still marks Unknown / Discovered-not-indexed, plus newest SEO guides. */
 const GUIDE_LINKS = [
   {
+    href: "/blog/how-to-convert-pdf-to-image",
+    label: "How to convert PDF to image",
+  },
+  {
     href: "/blog/how-to-write-a-cold-outreach-email",
     label: "How to write a cold outreach email",
   },
@@ -18,20 +22,16 @@ const GUIDE_LINKS = [
     label: "How to write email subject lines",
   },
   {
-    href: "/blog/how-to-calculate-duration-between-dates",
-    label: "Duration between two dates and times",
-  },
-  {
-    href: "/blog/calculate-age-accurately",
-    label: "Calculate age accurately",
-  },
-  {
     href: "/blog/how-to-sign-pdf-documents",
     label: "How to sign PDF documents",
   },
   {
     href: "/blog/merge-pdf-files-guide",
     label: "How to merge PDF files",
+  },
+  {
+    href: "/blog/how-to-send-files-without-signing-up",
+    label: "Send files without signing up",
   },
   {
     href: "/blog/how-to-write-resume-bullet-points",

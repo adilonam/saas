@@ -12,11 +12,35 @@ import {
 } from "@heroicons/react/24/outline";
 import { Loader2 } from "lucide-react";
 import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 interface SelectedFile {
   file: File;
   id: string;
 }
+
+const FAQ_ITEMS = [
+  {
+    q: "What is a free PDF merger?",
+    a: "A free PDF merger combines multiple PDF files into one document. This tool lets you merge PDFs online in your browser without installing desktop software.",
+  },
+  {
+    q: "Is merge PDF online free?",
+    a: "Yes. Merge PDFs on this page with no signup or subscription.",
+  },
+  {
+    q: "Can I choose the order of PDFs when merging?",
+    a: "Add files in the order you want them combined, then review the list before you merge. Remove or re-add files if you need a different sequence.",
+  },
+  {
+    q: "What if I need images or signatures instead of a merged PDF?",
+    a: "Convert pages with the free PDF to image tool, or add a signature with Sign PDF. Guides cover merge PDF files, convert PDF to image, and sign PDF documents online.",
+  },
+  {
+    q: "Do I need to install software to combine PDFs?",
+    a: "No. Use this browser-based merge PDF tool for quick combines without a desktop installer.",
+  },
+];
 
 export default function MergePDFPage() {
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -128,6 +152,21 @@ export default function MergePDFPage() {
 
   return (
     <DashboardLayout>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: FAQ_ITEMS.map((item) => ({
+              "@type": "Question",
+              name: item.q,
+              acceptedAnswer: { "@type": "Answer", text: item.a },
+            })),
+          }),
+        }}
+      />
+
       <div className="mb-12">
         <div className="flex items-center gap-3 mb-2">
           <div className="size-10 rounded-xl bg-purple-50 dark:bg-purple-900/20 flex items-center justify-center text-purple-600">
@@ -138,7 +177,7 @@ export default function MergePDFPage() {
           </h1>
         </div>
         <p className="text-slate-500 dark:text-slate-400 text-lg">
-          Select multiple PDF files and merge them into a single document
+          Select multiple PDF files and merge them into a single document—no signup.
         </p>
         <p className="mt-3 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
           Need a walkthrough of free merge methods? Read{" "}
@@ -148,9 +187,28 @@ export default function MergePDFPage() {
           >
             how to merge PDF files
           </Link>
+          . Also useful:{" "}
+          <Link
+            href="/blog/how-to-convert-pdf-to-image"
+            className="text-purple-600 dark:text-purple-400 underline underline-offset-2 hover:text-purple-700"
+          >
+            how to convert PDF to image
+          </Link>{" "}
+          and{" "}
+          <Link
+            href="/blog/how-to-sign-pdf-documents"
+            className="text-purple-600 dark:text-purple-400 underline underline-offset-2 hover:text-purple-700"
+          >
+            how to sign PDF documents online
+          </Link>
           .
         </p>
       </div>
+
+      <ToolGuideLinks
+        toolPath="merge-pdf"
+        linkClassName="text-purple-600 dark:text-purple-400 underline underline-offset-2 hover:text-purple-700"
+      />
 
       {error && (
         <div className="mb-6 p-4 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-2xl">
@@ -263,6 +321,21 @@ export default function MergePDFPage() {
           <li>Click &quot;Merge PDFs&quot; to combine them</li>
           <li>The merged PDF will be downloaded automatically</li>
         </ol>
+      </div>
+
+      <div className="mt-10">
+        <h2 className="text-xl font-bold mb-4">FAQ</h2>
+        <div className="space-y-4">
+          {FAQ_ITEMS.map((item) => (
+            <div
+              key={item.q}
+              className="rounded-xl border border-slate-200 dark:border-slate-700 p-4"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white">{item.q}</h3>
+              <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{item.a}</p>
+            </div>
+          ))}
+        </div>
       </div>
     </DashboardLayout>
   );

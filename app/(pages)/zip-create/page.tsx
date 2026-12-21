@@ -11,11 +11,36 @@ import {
   XMarkIcon,
   CubeIcon,
 } from "@heroicons/react/24/outline";
+import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 interface SelectedFile {
   file: File;
   id: string;
 }
+
+const FAQ_ITEMS = [
+  {
+    q: "What is a free online ZIP creator?",
+    a: "A free online ZIP creator packages one or more files into a single .zip archive you can download. This tool lets you create a ZIP file online without installing desktop software or signing up.",
+  },
+  {
+    q: "Is creating a ZIP file online free?",
+    a: "Yes. Create a ZIP archive on this page with no signup or subscription.",
+  },
+  {
+    q: "Can I zip PDFs, images, and mixed file types?",
+    a: "Yes. Select any combination of files your browser can upload, then download one archive. For PDF workflows, you may want to convert PDF pages to images or merge PDFs before packaging.",
+  },
+  {
+    q: "Do I need to install software to create a ZIP?",
+    a: "No. Use this browser-based ZIP creator instead of installing a desktop archive utility for quick one-off packs.",
+  },
+  {
+    q: "How else can I share files without signing up?",
+    a: "See the guide on how to send files between devices without signing up, or use related PDF tools when your archive starts as documents.",
+  },
+];
 
 export default function ZipCreatePage() {
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -111,19 +136,64 @@ export default function ZipCreatePage() {
 
   return (
     <DashboardLayout>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: FAQ_ITEMS.map((item) => ({
+              "@type": "Question",
+              name: item.q,
+              acceptedAnswer: { "@type": "Answer", text: item.a },
+            })),
+          }),
+        }}
+      />
+
       <div className="mb-12">
         <div className="flex items-center gap-3 mb-2">
           <div className="size-10 rounded-xl bg-amber-100 dark:bg-amber-900/30 flex items-center justify-center text-amber-600">
             <CubeIcon className="size-5" />
           </div>
           <h1 className="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
-            Zip Create
+            Free Online ZIP Creator – Create ZIP File Online
           </h1>
         </div>
         <p className="text-slate-500 dark:text-slate-400 text-lg">
-          Select one or more files and package them into a single ZIP archive.
+          Select one or more files and package them into a single ZIP archive—no signup.
+        </p>
+        <p className="mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-300">
+          Use this free <strong>online ZIP creator</strong> to{" "}
+          <strong>create a ZIP file online</strong>. Working with PDFs first? See{" "}
+          <Link
+            href="/blog/how-to-convert-pdf-to-image"
+            className="text-amber-700 dark:text-amber-400 underline underline-offset-2 hover:text-amber-800"
+          >
+            how to convert PDF to image
+          </Link>
+          ,{" "}
+          <Link
+            href="/blog/merge-pdf-files-guide"
+            className="text-amber-700 dark:text-amber-400 underline underline-offset-2 hover:text-amber-800"
+          >
+            how to merge PDF files
+          </Link>
+          , or{" "}
+          <Link
+            href="/blog/how-to-send-files-without-signing-up"
+            className="text-amber-700 dark:text-amber-400 underline underline-offset-2 hover:text-amber-800"
+          >
+            how to send files without signing up
+          </Link>
+          .
         </p>
       </div>
+
+      <ToolGuideLinks
+        toolPath="zip-create"
+        linkClassName="text-amber-700 dark:text-amber-400 underline underline-offset-2 hover:text-amber-800"
+      />
 
       {error && (
         <div className="mb-6 p-4 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-2xl">
@@ -224,7 +294,21 @@ export default function ZipCreatePage() {
           </Button>
         )}
       </div>
+
+      <div className="mt-10">
+        <h2 className="text-xl font-bold mb-4">FAQ</h2>
+        <div className="space-y-4">
+          {FAQ_ITEMS.map((item) => (
+            <div
+              key={item.q}
+              className="rounded-xl border border-slate-200 dark:border-slate-700 p-4"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white">{item.q}</h3>
+              <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{item.a}</p>
+            </div>
+          ))}
+        </div>
+      </div>
     </DashboardLayout>
   );
 }
-

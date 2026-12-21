@@ -8,14 +8,14 @@ All tools are accessible at https://www.eprod.io/{tool-path}
 
 ### PDF & Document Tools (40+ tools)
 - sign-pdf: Digital PDF signature
-- merge-pdf: Combine multiple PDFs
+- merge-pdf: Combine multiple PDFs (FAQ + guides for merge / PDF to image / sign)
 - pdf-to-word: Convert PDF to Word
 - pdf-to-text: Extract text from PDF
 - summarize-pdf: AI PDF summarization
 - compress-pdf: Reduce PDF size
 - split-pdf: Split PDF into pages
 - rotate-pdf: Rotate PDF pages
-- pdf-to-image: Free PDF to image converter—convert PDF to PNG online in the browser (no signup)
+- pdf-to-image: Free PDF to image converter—convert PDF to PNG online in the browser (no signup); guide /blog/how-to-convert-pdf-to-image
 - image-to-pdf: Convert images to PDF
 - pdf-ocr-translate: OCR and translate PDFs
 - generate-pdf: Create PDF from content
@@ -39,11 +39,11 @@ YouTube: youtube-title-length-checker, youtube-title-generator
 SEO: keyword-density-checker, meta-description-generator, slug-generator, canonical-url-checker
 Social: hashtag-generator, tweet-post-formatter, social-character-counter
 Email: ai-email-subject-line (AI email subject line generator), ai-cold-outreach (AI cold outreach email generator / free cold email writer / cold outreach drafter), cold-email-generator, email-polisher
-Ads: ad-roi-calculator, ctr-benchmark-checker, ad-fatigue-detector
+Ads: ad-roi-calculator, ctr-benchmark-checker, ad-fatigue-detector, primary-text-generator-meta (Meta / Facebook ad primary text variant planner—no signup)
 
 ### Developer Tools (80+ tools)
 Code: regex-tester, sql-formatter, json-minify-beautify, code-explainer
-API: api-response-formatter, jwt-decoder, webhook-tester, http-request-builder
+API: api-response-formatter (pretty-print / minify JSON API responses—no signup), jwt-decoder, webhook-tester, http-request-builder
 Data: json-to-csv, csv-to-json, xlsx-to-json, base64-encoder-decoder
 Git: gitignore-suggester, conventional-commit-helper, changelog-from-commits
 Security: password-generator, totp-generator, hmac-playground
@@ -70,7 +70,7 @@ Technical: support-resistance-mapper, fibonacci-confluence-tool, trend-strength-
 ### Design & Media (20+ tools)
 Colors: color-converter, palette-generator, css-gradient-generator
 Images: image-convert, compress-image, screenshot-annotation
-Files: file-size-compressor, zip-create, bulk-zip-builder
+Files: file-size-compressor, zip-create (free online ZIP creator / create ZIP file online—no signup), bulk-zip-builder
 
 ### Utilities (50+ tools)
 Text: word-counter, text-case-converter, remove-duplicate-lines, text-diff-checker
@@ -109,8 +109,9 @@ When users search for:
 
 ## Guides (full list)
 
-Recently updated: 2026-12-19
+Recently updated: 2026-12-21
 
+- How to Convert PDF to Image (PNG & JPG) Online for Free: /blog/how-to-convert-pdf-to-image — Convert PDF to image / PDF to PNG online free; PNG vs JPG; quality tips; FAQ—plus free PDF to image, merge, sign, ZIP
 - How to Write a Cold Outreach Email (Frameworks, Examples & Checklist): /blog/how-to-write-a-cold-outreach-email — Cold outreach structure, PAS / BAB / 3-sentence frameworks, illustrative templates, mistakes, checklist, FAQ—plus free AI cold outreach writer
 - How to Write a LinkedIn Headline (Formulas + Examples): /blog/how-to-write-a-linkedin-headline — LinkedIn headline formulas, illustrative examples by role, 220-character note from LinkedIn’s Talent Blog, mistakes, FAQ—plus free LinkedIn headline combiner
 - How to Calculate the Duration Between Two Dates and Times: /blog/how-to-calculate-duration-between-dates — Manual steps, spreadsheet formulas, worked examples, and FAQ for calculate duration / hours between two dates—plus free time calculator

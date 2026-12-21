@@ -117,12 +117,60 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
   ],
   "pdf-to-image": [
     {
+      slug: "how-to-convert-pdf-to-image",
+      title: "How to Convert PDF to Image (PNG & JPG) Online for Free",
+    },
+    {
       slug: "merge-pdf-files-guide",
       title: "How to Merge PDF Files: Complete Guide (Free Methods)",
     },
     {
       slug: "how-to-sign-pdf-documents",
       title: "How to Sign PDF Documents Online (Free & Secure)",
+    },
+  ],
+  "zip-create": [
+    {
+      slug: "how-to-convert-pdf-to-image",
+      title: "How to Convert PDF to Image (PNG & JPG) Online for Free",
+    },
+    {
+      slug: "how-to-send-files-without-signing-up",
+      title: "How to Send Files Between Devices Without Signing Up",
+    },
+    {
+      slug: "merge-pdf-files-guide",
+      title: "How to Merge PDF Files: Complete Guide (Free Methods)",
+    },
+  ],
+  "merge-pdf": [
+    {
+      slug: "merge-pdf-files-guide",
+      title: "How to Merge PDF Files: Complete Guide (Free Methods)",
+    },
+    {
+      slug: "how-to-convert-pdf-to-image",
+      title: "How to Convert PDF to Image (PNG & JPG) Online for Free",
+    },
+    {
+      slug: "how-to-sign-pdf-documents",
+      title: "How to Sign PDF Documents Online (Free & Secure)",
+    },
+  ],
+  "primary-text-generator-meta": [
+    {
+      slug: "how-to-write-email-subject-lines",
+      title: "How to Write Email Subject Lines That Get Opened (With a Free AI Generator)",
+    },
+    {
+      slug: "ai-writing-tools-guide",
+      title: "AI Writing Tools Guide: Boost Productivity in 2026",
+    },
+  ],
+  "api-response-formatter": [
+    {
+      slug: "productivity-tools-guide",
+      title: "Free Online Productivity Tools: Complete Guide for 2026",
     },
   ],
   "barcode-generator": [

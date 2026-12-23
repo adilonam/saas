@@ -4,7 +4,7 @@
 
 eprod (also known as eprod.io / eProd / e-prod) provides free online tools for productivity, business, and personal use. Free—no signup and no subscription.
 
-Recently updated: 2026-12-21
+Recently updated: 2026-12-23
 
 ## About
 
@@ -29,9 +29,11 @@ eProd is a comprehensive collection of free online utilities including:
 - Sign PDF: /sign-pdf - Digital signature for PDF documents; FAQ + guides for signing and merging PDFs
 - Merge PDF: /merge-pdf - Combine multiple PDFs into one; FAQ + guides for merge, PDF to image, and sign PDF
 - PDF to Image: /pdf-to-image - Free PDF to image converter; convert PDF to PNG online in the browser—no signup; guide: /blog/how-to-convert-pdf-to-image
-- PDF to Word: /pdf-to-word - Convert PDF to editable Word document
-- Summarize PDF: /summarize-pdf - AI-powered PDF summarization
-- Compress PDF: /compress-pdf - Reduce PDF file size
+- PDF to Word: /pdf-to-word - Free PDF to Word converter; upload PDF → editable .docx—no signup; FAQ + guides for compress / PDF to image
+- Summarize PDF: /summarize-pdf - Free AI PDF summarizer; summarize PDF online in the browser—no signup; FAQ + compress / PDF to image guides
+- Generate PDF: /generate-pdf - Free online PDF generator; create PDFs from a prompt via LaTeX compile—no signup; FAQ + related PDF tools
+- Compress PDF: /compress-pdf - Free Compress PDF online; reduce PDF file size with quality presets—no signup; guide: /blog/how-to-compress-a-pdf-online
+- Job Application Tracker: /job-application-tracker - Free job application tracker; stages, dates, contacts in browser + CSV export—no signup; links to resume bullet guide
 
 ### Calculators
 - Age Calculator: /age-calculator - Exact age in years, months, and days from a birth date
@@ -123,6 +125,7 @@ Most tools work entirely in the browser. Core tools and listed AI generators do 
 
 ## Guides
 
+- How to Compress a PDF Online Without Losing Quality (Free, No Sign-Up): /blog/how-to-compress-a-pdf-online — Answer-first guide to compress PDF online / reduce PDF file size for email or uploads, quality presets, methods table, FAQ—plus free Compress PDF, merge, PDF to Word, PDF to image, and Sign PDF
 - How to Convert PDF to Image (PNG & JPG) Online for Free: /blog/how-to-convert-pdf-to-image — Step-by-step convert PDF to image / PDF to PNG online free, PNG vs JPG table, quality tips, privacy notes, FAQ—plus free PDF to image, merge, sign, and ZIP tools
 - How to Write a Cold Outreach Email (Frameworks, Examples & Checklist): /blog/how-to-write-a-cold-outreach-email — Cold outreach structure, PAS / BAB / 3-sentence frameworks, illustrative templates, mistakes, checklist, FAQ—plus free AI cold outreach writer
 - How to Write a LinkedIn Headline (Formulas + Examples): /blog/how-to-write-a-linkedin-headline — LinkedIn headline formulas, illustrative examples by role, character-limit note from LinkedIn’s Talent Blog (220), mistakes to avoid, FAQ—plus free LinkedIn headline combiner

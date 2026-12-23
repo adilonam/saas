@@ -10,6 +10,31 @@ import {
   ArrowDownTrayIcon,
 } from "@heroicons/react/24/outline";
 import { Loader2 } from "lucide-react";
+import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
+
+const FAQ_ITEMS = [
+  {
+    q: "What is a free PDF to Word converter?",
+    a: "A free PDF to Word converter turns a PDF into an editable Word document (.docx). This tool lets you convert PDF to Word online in your browser without installing desktop software.",
+  },
+  {
+    q: "Is PDF to Word online free?",
+    a: "Yes. Convert a PDF to Word on this page with no signup or subscription.",
+  },
+  {
+    q: "Can I compress or merge a PDF before converting?",
+    a: "Yes. Use Compress PDF to reduce file size, Merge PDF to combine files, PDF to Image for page images, or Sign PDF before conversion. Guides cover compressing a PDF and converting PDF to image.",
+  },
+  {
+    q: "Do I need to install software to convert PDF to Word?",
+    a: "No. Use this browser-based PDF to Word converter for quick conversions without a desktop installer.",
+  },
+  {
+    q: "What file do I get after conversion?",
+    a: "You download an editable .docx Word document generated from your PDF.",
+  },
+];
 
 export default function PDFToWordPage() {
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -106,19 +131,84 @@ export default function PDFToWordPage() {
 
   return (
     <DashboardLayout>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: FAQ_ITEMS.map((item) => ({
+              "@type": "Question",
+              name: item.q,
+              acceptedAnswer: { "@type": "Answer", text: item.a },
+            })),
+          }),
+        }}
+      />
+
       <div className="mb-12">
         <div className="flex items-center gap-3 mb-2">
           <div className="size-10 rounded-xl bg-rose-50 dark:bg-rose-900/20 flex items-center justify-center text-rose-600">
             <PhotoIcon className="size-5" />
           </div>
           <h1 className="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
-            Convert PDF to Word
+            PDF to Word Converter – Free Online Tool
           </h1>
         </div>
         <p className="text-slate-500 dark:text-slate-400 text-lg">
-          Upload a PDF file and convert it to an editable Word document (.docx).
+          Upload a PDF file and convert it to an editable Word document (.docx)—no signup.
+        </p>
+        <p className="mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-300">
+          Related PDF tools:{" "}
+          <Link
+            href="/compress-pdf"
+            className="text-rose-700 dark:text-rose-400 underline underline-offset-2 hover:text-rose-800"
+          >
+            Compress PDF
+          </Link>
+          ,{" "}
+          <Link
+            href="/merge-pdf"
+            className="text-rose-700 dark:text-rose-400 underline underline-offset-2 hover:text-rose-800"
+          >
+            Merge PDF
+          </Link>
+          ,{" "}
+          <Link
+            href="/pdf-to-image"
+            className="text-rose-700 dark:text-rose-400 underline underline-offset-2 hover:text-rose-800"
+          >
+            PDF to Image
+          </Link>
+          ,{" "}
+          <Link
+            href="/sign-pdf"
+            className="text-rose-700 dark:text-rose-400 underline underline-offset-2 hover:text-rose-800"
+          >
+            Sign PDF
+          </Link>
+          . Guides:{" "}
+          <Link
+            href="/blog/how-to-compress-a-pdf-online"
+            className="text-rose-700 dark:text-rose-400 underline underline-offset-2 hover:text-rose-800"
+          >
+            how to compress a PDF online
+          </Link>
+          ,{" "}
+          <Link
+            href="/blog/how-to-convert-pdf-to-image"
+            className="text-rose-700 dark:text-rose-400 underline underline-offset-2 hover:text-rose-800"
+          >
+            how to convert PDF to image
+          </Link>
+          .
         </p>
       </div>
+
+      <ToolGuideLinks
+        toolPath="pdf-to-word"
+        linkClassName="text-rose-700 dark:text-rose-400 underline underline-offset-2 hover:text-rose-800"
+      />
 
       {error && (
         <div className="mb-6 p-4 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-2xl">
@@ -218,6 +308,21 @@ export default function PDFToWordPage() {
           <li>Click &quot;Convert to Word&quot; to start the conversion.</li>
           <li>Your .docx file will be downloaded automatically.</li>
         </ol>
+      </div>
+
+      <div className="mt-10">
+        <h2 className="text-xl font-bold mb-4">FAQ</h2>
+        <div className="space-y-4">
+          {FAQ_ITEMS.map((item) => (
+            <div
+              key={item.q}
+              className="rounded-xl border border-slate-200 dark:border-slate-700 p-4"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white">{item.q}</h3>
+              <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{item.a}</p>
+            </div>
+          ))}
+        </div>
       </div>
     </DashboardLayout>
   );

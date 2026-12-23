@@ -10,6 +10,8 @@ import {
   ArrowUpTrayIcon,
 } from "@heroicons/react/24/outline";
 import { Loader2 } from "lucide-react";
+import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 interface SelectedFile {
   file: File;
@@ -21,6 +23,29 @@ interface SummaryResult {
   total_pages: number;
   summary: string;
 }
+
+const FAQ_ITEMS = [
+  {
+    q: "What is an AI PDF summarizer?",
+    a: "An AI PDF summarizer extracts text from a PDF and produces a shorter overview of the main points. This free tool lets you summarize a PDF online in your browser.",
+  },
+  {
+    q: "Is summarize PDF free online?",
+    a: "Yes. Summarize PDFs on this page with no signup or subscription.",
+  },
+  {
+    q: "Can I summarize more than one PDF?",
+    a: "Yes. Select one or more PDF files, then run summarize to get a summary card for each file.",
+  },
+  {
+    q: "What if my PDF is too large to upload?",
+    a: "Try Compress PDF first to reduce file size, or convert pages with PDF to Image when you only need a visual overview. See the guide on how to compress a PDF online.",
+  },
+  {
+    q: "Do I need desktop software to summarize a PDF?",
+    a: "No. Use this browser-based AI PDF summarizer instead of installing a desktop app for quick summaries.",
+  },
+];
 
 export default function SummarizePDFPage() {
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -128,20 +153,84 @@ const data = (await response.json()) as { summaries: SummaryResult[] };
 
   return (
     <DashboardLayout>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: FAQ_ITEMS.map((item) => ({
+              "@type": "Question",
+              name: item.q,
+              acceptedAnswer: { "@type": "Answer", text: item.a },
+            })),
+          }),
+        }}
+      />
+
       <div className="mb-12">
         <div className="flex items-center gap-3 mb-2">
           <div className="size-10 rounded-xl bg-indigo-50 dark:bg-indigo-900/20 flex items-center justify-center text-indigo-600">
             <DocumentMagnifyingGlassIcon className="size-5" />
           </div>
           <h1 className="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
-            Summarize PDFs
+            Summarize PDF Free Online – AI PDF Summarizer
           </h1>
         </div>
         <p className="text-slate-500 dark:text-slate-400 text-lg">
-          Upload PDF files to extract text and get an AI-generated summary for
-          each (1 token per PDF).
+          Upload PDF files to extract text and get an AI-generated summary for each—no signup.
+        </p>
+        <p className="mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-300">
+          Related tools:{" "}
+          <Link
+            href="/compress-pdf"
+            className="text-indigo-700 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-800"
+          >
+            Compress PDF
+          </Link>
+          ,{" "}
+          <Link
+            href="/pdf-to-word"
+            className="text-indigo-700 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-800"
+          >
+            PDF to Word
+          </Link>
+          ,{" "}
+          <Link
+            href="/pdf-to-image"
+            className="text-indigo-700 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-800"
+          >
+            PDF to Image
+          </Link>
+          ,{" "}
+          <Link
+            href="/merge-pdf"
+            className="text-indigo-700 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-800"
+          >
+            Merge PDF
+          </Link>
+          . Guides:{" "}
+          <Link
+            href="/blog/how-to-compress-a-pdf-online"
+            className="text-indigo-700 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-800"
+          >
+            how to compress a PDF online
+          </Link>
+          ,{" "}
+          <Link
+            href="/blog/how-to-convert-pdf-to-image"
+            className="text-indigo-700 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-800"
+          >
+            how to convert PDF to image
+          </Link>
+          .
         </p>
       </div>
+
+      <ToolGuideLinks
+        toolPath="summarize-pdf"
+        linkClassName="text-indigo-700 dark:text-indigo-400 underline underline-offset-2 hover:text-indigo-800"
+      />
 
       {error && (
         <div className="mb-6 p-4 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-2xl">
@@ -282,10 +371,25 @@ const data = (await response.json()) as { summaries: SummaryResult[] };
         </h3>
         <ol className="text-sm text-indigo-800 dark:text-indigo-400 list-decimal list-inside space-y-1">
           <li>Select or drag and drop one or more PDF files</li>
-          <li>Click &quot;Summarize PDFs&quot; (requires sign-in and 1 token per PDF)</li>
-          <li>Text is extracted via our backend, then summarized with AI (Groq)</li>
+          <li>Click &quot;Summarize PDFs&quot; to start</li>
+          <li>Text is extracted via our backend, then summarized with AI</li>
           <li>Each PDF&apos;s summary is shown in a card below</li>
         </ol>
+      </div>
+
+      <div className="mt-10">
+        <h2 className="text-xl font-bold mb-4">FAQ</h2>
+        <div className="space-y-4">
+          {FAQ_ITEMS.map((item) => (
+            <div
+              key={item.q}
+              className="rounded-xl border border-slate-200 dark:border-slate-700 p-4"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white">{item.q}</h3>
+              <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{item.a}</p>
+            </div>
+          ))}
+        </div>
       </div>
     </DashboardLayout>
   );

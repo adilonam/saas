@@ -6,6 +6,10 @@ import { LEGAL_BUSINESS_NAME, SITE_BRAND } from "@/lib/business";
 /** Prefer guides Google still marks Unknown / Discovered-not-indexed, plus newest SEO guides. */
 const GUIDE_LINKS = [
   {
+    href: "/blog/how-to-compress-a-pdf-online",
+    label: "How to compress a PDF online",
+  },
+  {
     href: "/blog/how-to-convert-pdf-to-image",
     label: "How to convert PDF to image",
   },

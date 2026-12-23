@@ -6,8 +6,34 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { ClipboardDocumentListIcon, PlusIcon, TrashIcon } from "@heroicons/react/24/outline";
 import { useSubscribedToolAccess } from "@/hooks/useSubscribedToolAccess";
+import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 const STORAGE_KEY = "eprod:job-application-tracker";
+
+const FAQ_ITEMS = [
+  {
+    q: "What is a free job application tracker?",
+    a: "A free job application tracker helps you log companies, roles, stages, dates, and contacts while you job hunt. This tool stores rows in your browser and lets you export CSV—no signup.",
+  },
+  {
+    q: "Do I need an account to track applications?",
+    a: "No. Use this job application tracker with no signup or subscription. Data stays in your browser’s local storage until you clear it or export.",
+  },
+  {
+    q: "Can I export my applications?",
+    a: "Yes. Open the tracker, then use Export CSV to download your rows for spreadsheets or backups.",
+  },
+  {
+    q: "How do I improve resume bullets for applications?",
+    a: "Use the free AI resume bullet point generator and the guide on how to write resume bullet points for a clear action–task–result formula.",
+  },
+  {
+    q: "What stages can I track?",
+    a: "Built-in stages include Wishlist, Applied, Recruiter screen, Interview, Offer, Rejected, and Withdrawn—edit any row as your process changes.",
+  },
+];
+
 
 export type AppRow = {
   id: string;
@@ -112,13 +138,50 @@ export default function JobApplicationTrackerPage() {
 
   return (
     <DashboardLayout>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: FAQ_ITEMS.map((item) => ({
+              "@type": "Question",
+              name: item.q,
+              acceptedAnswer: { "@type": "Answer", text: item.a },
+            })),
+          }),
+        }}
+      />
+
       <div className="mx-auto max-w-6xl space-y-6">
         <div>
-          <h1 className="text-2xl font-semibold text-foreground">Job application tracker</h1>
+          <h1 className="text-2xl font-semibold text-foreground">
+            Free Job Application Tracker – No Sign-Up
+          </h1>
           <p className="mt-1 text-muted-foreground">
-            Stages, dates, and contacts — stored in your browser. Export CSV anytime.
+            Track companies, roles, interview stages, dates, and contacts in one simple table—stored
+            in your browser, export CSV anytime. Free, no signup.
+          </p>
+          <p className="mt-2 text-sm text-muted-foreground">
+            Strengthen applications with the{" "}
+            <Link
+              href="/ai-resume-bullet"
+              className="text-blue-600 dark:text-blue-400 underline underline-offset-2"
+            >
+              AI resume bullet point generator
+            </Link>{" "}
+            and the guide{" "}
+            <Link
+              href="/blog/how-to-write-resume-bullet-points"
+              className="text-blue-600 dark:text-blue-400 underline underline-offset-2"
+            >
+              how to write resume bullet points
+            </Link>
+            .
           </p>
         </div>
+
+        <ToolGuideLinks toolPath="job-application-tracker" />
 
         {!unlocked ? (
           <Button type="button" onClick={handleOpen} className="gap-2">
@@ -227,6 +290,21 @@ export default function JobApplicationTrackerPage() {
             </p>
           </>
         )}
+
+        <div className="mt-10">
+          <h2 className="text-xl font-bold mb-4">FAQ</h2>
+          <div className="space-y-4">
+            {FAQ_ITEMS.map((item) => (
+              <div
+                key={item.q}
+                className="rounded-xl border border-slate-200 dark:border-slate-700 p-4"
+              >
+                <h3 className="font-semibold text-slate-900 dark:text-white">{item.q}</h3>
+                <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{item.a}</p>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </DashboardLayout>
   );

@@ -121,12 +121,78 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
       title: "How to Convert PDF to Image (PNG & JPG) Online for Free",
     },
     {
+      slug: "how-to-compress-a-pdf-online",
+      title: "How to Compress a PDF Online Without Losing Quality (Free, No Sign-Up)",
+    },
+    {
       slug: "merge-pdf-files-guide",
       title: "How to Merge PDF Files: Complete Guide (Free Methods)",
     },
     {
       slug: "how-to-sign-pdf-documents",
       title: "How to Sign PDF Documents Online (Free & Secure)",
+    },
+  ],
+  "pdf-to-word": [
+    {
+      slug: "how-to-compress-a-pdf-online",
+      title: "How to Compress a PDF Online Without Losing Quality (Free, No Sign-Up)",
+    },
+    {
+      slug: "how-to-convert-pdf-to-image",
+      title: "How to Convert PDF to Image (PNG & JPG) Online for Free",
+    },
+    {
+      slug: "merge-pdf-files-guide",
+      title: "How to Merge PDF Files: Complete Guide (Free Methods)",
+    },
+  ],
+  "summarize-pdf": [
+    {
+      slug: "how-to-compress-a-pdf-online",
+      title: "How to Compress a PDF Online Without Losing Quality (Free, No Sign-Up)",
+    },
+    {
+      slug: "how-to-convert-pdf-to-image",
+      title: "How to Convert PDF to Image (PNG & JPG) Online for Free",
+    },
+  ],
+  "generate-pdf": [
+    {
+      slug: "how-to-compress-a-pdf-online",
+      title: "How to Compress a PDF Online Without Losing Quality (Free, No Sign-Up)",
+    },
+    {
+      slug: "how-to-convert-pdf-to-image",
+      title: "How to Convert PDF to Image (PNG & JPG) Online for Free",
+    },
+    {
+      slug: "merge-pdf-files-guide",
+      title: "How to Merge PDF Files: Complete Guide (Free Methods)",
+    },
+  ],
+  "compress-pdf": [
+    {
+      slug: "how-to-compress-a-pdf-online",
+      title: "How to Compress a PDF Online Without Losing Quality (Free, No Sign-Up)",
+    },
+    {
+      slug: "how-to-convert-pdf-to-image",
+      title: "How to Convert PDF to Image (PNG & JPG) Online for Free",
+    },
+    {
+      slug: "merge-pdf-files-guide",
+      title: "How to Merge PDF Files: Complete Guide (Free Methods)",
+    },
+  ],
+  "job-application-tracker": [
+    {
+      slug: "how-to-write-resume-bullet-points",
+      title: "How to Write Resume Bullet Points (Formula + Examples)",
+    },
+    {
+      slug: "how-to-write-a-linkedin-headline",
+      title: "How to Write a LinkedIn Headline (Formulas + Examples)",
     },
   ],
   "zip-create": [
@@ -147,6 +213,10 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
     {
       slug: "merge-pdf-files-guide",
       title: "How to Merge PDF Files: Complete Guide (Free Methods)",
+    },
+    {
+      slug: "how-to-compress-a-pdf-online",
+      title: "How to Compress a PDF Online Without Losing Quality (Free, No Sign-Up)",
     },
     {
       slug: "how-to-convert-pdf-to-image",

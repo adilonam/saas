@@ -4,12 +4,36 @@ import { useState } from "react";
 import DashboardLayout from "components/DashboardLayout";
 import { Button } from "@/components/ui/button";
 import {
-  DocumentPlusIcon,
   CodeBracketSquareIcon,
   ArrowDownTrayIcon,
   SparklesIcon,
 } from "@heroicons/react/24/outline";
 import { Loader2 } from "lucide-react";
+import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
+
+const FAQ_ITEMS = [
+  {
+    q: "What is a free online PDF generator?",
+    a: "A free online PDF generator creates a PDF from a description or LaTeX source. This tool lets you generate LaTeX from a prompt, edit it, then compile and download a PDF—no desktop TeX install required for the compile step on this page.",
+  },
+  {
+    q: "Is create PDF online free?",
+    a: "Yes. Generate and compile PDFs on this page with no signup or subscription.",
+  },
+  {
+    q: "Can I edit the LaTeX before downloading?",
+    a: "Yes. After generation, edit the LaTeX in the editor, then click Get PDF to compile the current code.",
+  },
+  {
+    q: "What if I already have a PDF to shrink or convert?",
+    a: "Use Compress PDF to reduce size, PDF to Word for editable docs, or PDF to Image for page images. See the compress and PDF-to-image guides for step-by-step help.",
+  },
+  {
+    q: "Do I need to install LaTeX locally?",
+    a: "No. Use this browser workflow to generate LaTeX and compile to PDF without installing a local TeX distribution for this tool’s compile step.",
+  },
+];
 
 export default function GeneratePDFPage() {
   const [prompt, setPrompt] = useState(
@@ -96,15 +120,77 @@ export default function GeneratePDFPage() {
 
   return (
     <DashboardLayout>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: FAQ_ITEMS.map((item) => ({
+              "@type": "Question",
+              name: item.q,
+              acceptedAnswer: { "@type": "Answer", text: item.a },
+            })),
+          }),
+        }}
+      />
+
       <div className="mx-auto max-w-4xl space-y-6">
         <div>
           <h1 className="text-2xl font-semibold text-foreground">
-            AI Generate PDF (LaTeX)
+            Free Online PDF Generator – Create PDFs
           </h1>
           <p className="mt-1 text-muted-foreground">
-            Describe what you want, get LaTeX code, then compile to PDF.
+            Describe what you want, get LaTeX code, then compile to PDF—no signup.
+          </p>
+          <p className="mt-2 text-sm text-muted-foreground">
+            Related tools:{" "}
+            <Link
+              href="/compress-pdf"
+              className="text-blue-600 dark:text-blue-400 underline underline-offset-2"
+            >
+              Compress PDF
+            </Link>
+            ,{" "}
+            <Link
+              href="/pdf-to-word"
+              className="text-blue-600 dark:text-blue-400 underline underline-offset-2"
+            >
+              PDF to Word
+            </Link>
+            ,{" "}
+            <Link
+              href="/merge-pdf"
+              className="text-blue-600 dark:text-blue-400 underline underline-offset-2"
+            >
+              Merge PDF
+            </Link>
+            ,{" "}
+            <Link
+              href="/pdf-to-image"
+              className="text-blue-600 dark:text-blue-400 underline underline-offset-2"
+            >
+              PDF to Image
+            </Link>
+            . Guides:{" "}
+            <Link
+              href="/blog/how-to-compress-a-pdf-online"
+              className="text-blue-600 dark:text-blue-400 underline underline-offset-2"
+            >
+              how to compress a PDF online
+            </Link>
+            ,{" "}
+            <Link
+              href="/blog/how-to-convert-pdf-to-image"
+              className="text-blue-600 dark:text-blue-400 underline underline-offset-2"
+            >
+              how to convert PDF to image
+            </Link>
+            .
           </p>
         </div>
+
+        <ToolGuideLinks toolPath="generate-pdf" />
 
         <div className="space-y-2">
           <label
@@ -185,6 +271,21 @@ export default function GeneratePDFPage() {
             {error}
           </p>
         )}
+
+        <div className="mt-10">
+          <h2 className="text-xl font-bold mb-4">FAQ</h2>
+          <div className="space-y-4">
+            {FAQ_ITEMS.map((item) => (
+              <div
+                key={item.q}
+                className="rounded-xl border border-slate-200 dark:border-slate-700 p-4"
+              >
+                <h3 className="font-semibold text-slate-900 dark:text-white">{item.q}</h3>
+                <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{item.a}</p>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </DashboardLayout>
   );

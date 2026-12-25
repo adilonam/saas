@@ -16,8 +16,43 @@ export default async function BlogPage(props: PageProps) {
   // in the initial HTML (no JS-only pagination required for discovery).
   const { posts, totalPages, totalPosts } = await getPublishedPosts(page, 100);
 
+  const collectionJsonLd = {
+    "@context": "https://schema.org",
+    "@type": ["CollectionPage", "Blog"],
+    name: "Productivity Guides & Free Tool Tutorials",
+    description:
+      "Free productivity guides and tool tutorials for PDF, calculators, AI writing, and workflows. Practical how-tos that link to free eProd tools—no sign-up.",
+    url: "https://www.eprod.io/blog",
+    isPartOf: {
+      "@type": "WebSite",
+      name: "eProd",
+      url: "https://www.eprod.io",
+    },
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: posts.length,
+      itemListElement: posts.map((post, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        url: `https://www.eprod.io/blog/${post.slug}`,
+        name: post.title,
+        item: {
+          "@type": "BlogPosting",
+          headline: post.title,
+          url: `https://www.eprod.io/blog/${post.slug}`,
+          datePublished: post.publishedAt?.toISOString() ?? undefined,
+          description: post.metaDescription ?? undefined,
+        },
+      })),
+    },
+  };
+
   return (
     <UnifiedLayout>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionJsonLd) }}
+      />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div className="mb-12 text-center">
           <h1 className="text-4xl md:text-5xl font-bold mb-4">

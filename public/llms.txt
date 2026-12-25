@@ -4,7 +4,7 @@
 
 eprod (also known as eprod.io / eProd / e-prod) provides free online tools for productivity, business, and personal use. Free—no signup and no subscription.
 
-Recently updated: 2026-12-23
+Recently updated: 2026-12-25
 
 ## About
 
@@ -25,6 +25,9 @@ eProd is a comprehensive collection of free online utilities including:
 
 ## Top Tools
 
+### File Sharing
+- Encrypted Share: /share - Free end-to-end encrypted file & text sharing via 6-digit room codes or QR; encrypted relay; up to 20 GB; no database storage; no sign-up; guide: /blog/how-to-send-files-without-signing-up
+
 ### PDF Tools
 - Sign PDF: /sign-pdf - Digital signature for PDF documents; FAQ + guides for signing and merging PDFs
 - Merge PDF: /merge-pdf - Combine multiple PDFs into one; FAQ + guides for merge, PDF to image, and sign PDF
@@ -43,7 +46,7 @@ eProd is a comprehensive collection of free online utilities including:
 - ROI Calculator: /roi-calculator
 - Leverage Calculator: /leverage-margin-calculator - Free leverage calculator / calculate leverage / leverage trading calculator / stock leverage calculator / leverage ratio calculator (forex, CFD, crypto, stocks)—formulas, worked examples, FAQ
 - Churn Rate Calculator: /churn-rate-calculator - Free churn rate calculator / churn calculator (customer or gym) with formula, worked examples, optional revenue impact; links to churn + retention guides
-- Time Calculator: /time-calculator - Free time calculator / hours calculator—add & subtract hours and minutes, elapsed time, combine durations
+- Time Calculator: /time-calculator - Free time calculator / hours calculator—add & subtract hours and minutes, elapsed time, combine durations; guide: /blog/how-to-calculate-elapsed-time
 - Countdown Maker & Generator: /countdown-timer-generator - Free countdown maker / online countdown generator / countdown clock generator / countdown creator; live timer, shareable link, and website embed
 - Time Zone Meeting Planner: /timezone-meeting-planner - Free time zone meeting planner / timezone scheduling tool / international meeting scheduler; see every local clock for one moment
 - Work Hours Calculator: /work-hours-calculator - Free work hours calculator; start/end/break → net and decimal hours; overnight shifts
@@ -125,6 +128,7 @@ Most tools work entirely in the browser. Core tools and listed AI generators do 
 
 ## Guides
 
+- How to Calculate Elapsed Time: Hours, Minutes, and Days (Free Calculator): /blog/how-to-calculate-elapsed-time — Answer-first elapsed time formula (End − Start), same-day / overnight / multi-day examples, methods table, FAQ—plus free time calculator, work hours, age calculator, and timezone meeting planner
 - How to Compress a PDF Online Without Losing Quality (Free, No Sign-Up): /blog/how-to-compress-a-pdf-online — Answer-first guide to compress PDF online / reduce PDF file size for email or uploads, quality presets, methods table, FAQ—plus free Compress PDF, merge, PDF to Word, PDF to image, and Sign PDF
 - How to Convert PDF to Image (PNG & JPG) Online for Free: /blog/how-to-convert-pdf-to-image — Step-by-step convert PDF to image / PDF to PNG online free, PNG vs JPG table, quality tips, privacy notes, FAQ—plus free PDF to image, merge, sign, and ZIP tools
 - How to Write a Cold Outreach Email (Frameworks, Examples & Checklist): /blog/how-to-write-a-cold-outreach-email — Cold outreach structure, PAS / BAB / 3-sentence frameworks, illustrative templates, mistakes, checklist, FAQ—plus free AI cold outreach writer

@@ -41,6 +41,11 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
   ],
   "time-calculator": [
     {
+      slug: "how-to-calculate-elapsed-time",
+      title:
+        "How to Calculate Elapsed Time: Hours, Minutes, and Days (Free Calculator)",
+    },
+    {
       slug: "how-to-calculate-duration-between-dates",
       title: "How to Calculate the Duration Between Two Dates and Times",
     },
@@ -51,6 +56,12 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
     {
       slug: "how-to-calculate-work-hours",
       title: "How to Calculate Work Hours (Start Time, End Time, Breaks and Overtime)",
+    },
+  ],
+  share: [
+    {
+      slug: "how-to-send-files-without-signing-up",
+      title: "How to Send Files Between Devices Without Signing Up",
     },
   ],
   "work-hours-calculator": [

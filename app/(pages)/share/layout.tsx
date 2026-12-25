@@ -1,8 +1,9 @@
 import { generateToolMetadata, generateJsonLd } from '@/lib/metadata-utils';
 import { Metadata } from 'next';
 
-const toolName = "Secure File & Text Share";
-const toolDescription = "Free encrypted file and text sharing. Send files and messages peer-to-peer with end-to-end encryption. No uploads, no storage - completely private and secure sharing via 6-digit room codes.";
+const toolName = "Free Encrypted File & Text Sharing – No Sign-Up";
+const toolDescription =
+  "Free end-to-end encrypted file & text sharing via 6-digit room codes or QR. Up to 20 GB, encrypted relay, no database storage, no sign-up on eProd.";
 const toolPath = "/share";
 
 export const metadata: Metadata = generateToolMetadata({
@@ -10,14 +11,15 @@ export const metadata: Metadata = generateToolMetadata({
   description: toolDescription,
   path: toolPath,
   keywords: [
+    "encrypted file sharing",
     "secure file share",
     "encrypted file transfer",
-    "p2p file sharing",
     "private file share",
     "end-to-end encryption",
     "secure text share",
-    "webrtc file transfer",
+    "room code file share",
     "anonymous file sharing",
+    "send files without signup",
   ],
   category: "File Tools",
 });

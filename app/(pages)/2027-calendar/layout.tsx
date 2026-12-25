@@ -1,8 +1,9 @@
 import { generateToolMetadata, generateJsonLd } from '@/lib/metadata-utils';
 import { Metadata } from 'next';
 
-const toolName = "2027 Calendar";
-const toolDescription = "Free printable 2027 calendar. View full year or individual months. Print-friendly layouts for planning, scheduling, and organization. Downloadable PDF calendar for 2027.";
+const toolName = "Free Printable 2027 Calendar (PDF & Monthly)";
+const toolDescription =
+  "Free printable 2027 calendar with full-year and monthly views. Print-friendly layouts for planning—download or print PDF-style pages, no signup needed.";
 const toolPath = "/2027-calendar";
 
 export const metadata: Metadata = generateToolMetadata({

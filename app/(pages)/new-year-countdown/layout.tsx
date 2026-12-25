@@ -1,8 +1,9 @@
 import { generateToolMetadata, generateJsonLd } from '@/lib/metadata-utils';
 import { Metadata } from 'next';
 
-const toolName = "New Year Countdown 2027";
-const toolDescription = "Free New Year countdown timer. Count down to 2027 with a live real-time timer showing days, hours, minutes, and seconds until midnight January 1st, 2027.";
+const toolName = "New Year 2027 Countdown Timer – Live Clock";
+const toolDescription =
+  "Free New Year 2027 countdown timer with a live real-time clock. Track days, hours, minutes, and seconds until midnight on January 1, 2027—no signup.";
 const toolPath = "/new-year-countdown";
 
 export const metadata: Metadata = generateToolMetadata({

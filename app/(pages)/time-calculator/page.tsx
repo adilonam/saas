@@ -185,8 +185,15 @@ export default function DurationCalculatorPage() {
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
           Use this free <strong>time calculator</strong> (also a <strong>time period calculator</strong>{" "}
           and <strong>hours calculator</strong> / time duration tool) to add and subtract hours and
-          minutes, find elapsed time between two clocks, or combine durations. Calculate duration
-          between dates:{" "}
+          minutes, find elapsed time between two clocks, or combine durations. Elapsed time
+          walkthrough (same-day, overnight, multi-day):{" "}
+          <Link
+            href="/blog/how-to-calculate-elapsed-time"
+            className="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700"
+          >
+            how to calculate elapsed time
+          </Link>
+          . Calculate duration between dates:{" "}
           <Link
             href="/blog/how-to-calculate-duration-between-dates"
             className="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700"

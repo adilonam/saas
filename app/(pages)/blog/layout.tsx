@@ -1,9 +1,11 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Blog",
-  description: "Tips, guides, and insights on productivity tools, PDF management, calculators, and more. Learn how to get more done with free online tools.",
-  keywords: "productivity blog, productivity tips, PDF tools guide, calculator tutorials, free online tools",
+  title: "Productivity Guides & Free Tool Tutorials",
+  description:
+    "Free productivity guides and tool tutorials for PDF, calculators, AI writing, and workflows. Practical how-tos that link to free eProd tools—no sign-up.",
+  keywords:
+    "productivity blog, productivity tips, PDF tools guide, calculator tutorials, free online tools, eProd guides",
   alternates: {
     canonical: "https://www.eprod.io/blog",
     types: {
@@ -11,8 +13,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Blog | eProd",
-    description: "Tips, guides, and insights on productivity tools, PDF management, calculators, and more.",
+    title: "Productivity Guides & Free Tool Tutorials | eProd",
+    description:
+      "Free productivity guides and tool tutorials for PDF, calculators, AI writing, and workflows. Practical how-tos that link to free eProd tools—no sign-up.",
     url: "https://www.eprod.io/blog",
     siteName: "eProd",
     locale: "en_US",
@@ -20,8 +23,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Blog | eProd",
-    description: "Tips, guides, and insights on productivity tools, PDF management, calculators, and more.",
+    title: "Productivity Guides & Free Tool Tutorials | eProd",
+    description:
+      "Free productivity guides and tool tutorials for PDF, calculators, AI writing, and workflows. Practical how-tos that link to free eProd tools—no sign-up.",
   },
 };
 

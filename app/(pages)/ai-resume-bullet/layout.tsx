@@ -1,9 +1,9 @@
 import { generateToolMetadata, generateJsonLd } from '@/lib/metadata-utils';
 import { Metadata } from 'next';
 
-const toolName = "AI Resume Bullet Point Generator – Free Resume Bullets";
+const toolName = "Resume Bullet Point Generator – Free AI Bullets";
 const toolDescription =
-  "Free AI resume bullet point generator. Turn job duties into achievement-focused resume bullet points with action verbs and clear results—labelled examples included. No signup.";
+  "Free AI resume bullet point generator. Turn job duties into achievement-focused resume bullets with action verbs and measurable results—no signup.";
 const toolPath = "/ai-resume-bullet";
 
 export const metadata: Metadata = generateToolMetadata({

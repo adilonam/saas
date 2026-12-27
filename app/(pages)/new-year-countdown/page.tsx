@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { SparklesIcon, ShareIcon, ClipboardDocumentCheckIcon } from "@heroicons/react/24/outline";
 import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 interface TimeRemaining {
   days: number;
@@ -180,7 +181,14 @@ export default function NewYearCountdownPage() {
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Pick a timezone and watch the live countdown to January 1, 2027. More context in the{" "}
+          Pick a timezone and watch the live countdown to January 1, 2027. Plan goals that stick with{" "}
+          <Link
+            href="/blog/how-to-set-new-years-resolutions"
+            className="text-purple-600 dark:text-purple-400 underline underline-offset-2 hover:text-purple-700"
+          >
+            how to set New Year&apos;s resolutions
+          </Link>
+          , or read the{" "}
           <Link
             href="/blog/new-year-countdown-timer"
             className="text-purple-600 dark:text-purple-400 underline underline-offset-2 hover:text-purple-700"
@@ -189,6 +197,11 @@ export default function NewYearCountdownPage() {
           </Link>
           .
         </p>
+
+        <ToolGuideLinks
+          toolPath="new-year-countdown"
+          linkClassName="text-purple-600 dark:text-purple-400 underline underline-offset-2 hover:text-purple-700"
+        />
 
         <div className="rounded-3xl border border-slate-200 dark:border-slate-700 bg-gradient-to-br from-purple-50 to-blue-50 dark:from-purple-950/20 dark:to-blue-950/20 p-8 sm:p-12 space-y-8">
           <div className="space-y-4">

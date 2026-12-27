@@ -1,9 +1,9 @@
 import { generateToolMetadata, generateJsonLd } from '@/lib/metadata-utils';
 import { Metadata } from 'next';
 
-const toolName = "Time & Elapsed Duration Calculator – Free";
+const toolName = "Date & Time Duration Calculator – Free";
 const toolDescription =
-  "Free time & elapsed duration calculator. Add or subtract hours and minutes, combine durations, or find elapsed time between two clocks—no signup on eProd.";
+  "Free date & time duration calculator. Measure elapsed time or time since a past clock, and add or subtract hours and minutes—no signup on eProd.";
 const toolPath = "/time-calculator";
 
 export const metadata: Metadata = generateToolMetadata({
@@ -11,6 +11,10 @@ export const metadata: Metadata = generateToolMetadata({
   description: toolDescription,
   path: toolPath,
   keywords: [
+    "date & time duration calculator",
+    "date and time duration calculator",
+    "elapsed time calculator",
+    "time since calculator",
     "time period calculator",
     "hours calculator",
     "time calculator",
@@ -20,15 +24,9 @@ export const metadata: Metadata = generateToolMetadata({
     "duration between two dates",
     "hours and minutes calculator",
     "add and subtract time",
-    "elapsed time calculator",
     "duration calculator",
-    "add time",
-    "subtract time",
-    "time calculator hours and minutes",
-    "how to calculate elapsed time",
-    "add hours and minutes",
     "time difference calculator",
-    "combine durations",
+    "how to calculate elapsed time",
   ],
   category: "Calculators",
 });

@@ -272,8 +272,71 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
   ],
   "habit-streak-tracker": [
     {
+      slug: "how-to-set-new-years-resolutions",
+      title:
+        "How to Set New Year's Resolutions You'll Actually Keep (2027 Goal Planning Guide)",
+    },
+    {
       slug: "how-to-track-a-habit-streak",
       title: "How to Track a Habit Streak (and Actually Keep It Going)",
+    },
+  ],
+  "goal-progress-tracker": [
+    {
+      slug: "how-to-set-new-years-resolutions",
+      title:
+        "How to Set New Year's Resolutions You'll Actually Keep (2027 Goal Planning Guide)",
+    },
+    {
+      slug: "how-to-track-a-habit-streak",
+      title: "How to Track a Habit Streak (and Actually Keep It Going)",
+    },
+  ],
+  "goal-breakdown-planner": [
+    {
+      slug: "how-to-set-new-years-resolutions",
+      title:
+        "How to Set New Year's Resolutions You'll Actually Keep (2027 Goal Planning Guide)",
+    },
+  ],
+  "habit-chain-calendar": [
+    {
+      slug: "how-to-set-new-years-resolutions",
+      title:
+        "How to Set New Year's Resolutions You'll Actually Keep (2027 Goal Planning Guide)",
+    },
+    {
+      slug: "how-to-track-a-habit-streak",
+      title: "How to Track a Habit Streak (and Actually Keep It Going)",
+    },
+  ],
+  "daily-planner": [
+    {
+      slug: "how-to-set-new-years-resolutions",
+      title:
+        "How to Set New Year's Resolutions You'll Actually Keep (2027 Goal Planning Guide)",
+    },
+  ],
+  "new-year-countdown": [
+    {
+      slug: "how-to-set-new-years-resolutions",
+      title:
+        "How to Set New Year's Resolutions You'll Actually Keep (2027 Goal Planning Guide)",
+    },
+    {
+      slug: "new-year-countdown-timer",
+      title: "New Year Countdown: Track Time Until the New Year",
+    },
+  ],
+  "2027-calendar": [
+    {
+      slug: "how-to-set-new-years-resolutions",
+      title:
+        "How to Set New Year's Resolutions You'll Actually Keep (2027 Goal Planning Guide)",
+    },
+    {
+      slug: "2027-calendar-guide",
+      title: "2027 Calendar: Full Year View with Holidays",
     },
   ],
   "team-shuffler": [

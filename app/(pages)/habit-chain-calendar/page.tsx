@@ -5,6 +5,8 @@ import DashboardLayout from "components/DashboardLayout";
 import { Button } from "@/components/ui/button";
 import { CalendarDaysIcon, ChevronLeftIcon, ChevronRightIcon } from "@heroicons/react/24/outline";
 import { useToolAccess } from "@/lib/use-tool-access";
+import ToolGuideLinks from "components/ToolGuideLinks";
+import Link from "next/link";
 
 const STORAGE_KEY = "saas-habit-chain-days";
 
@@ -114,9 +116,25 @@ export default function HabitChainCalendarPage() {
         <div>
           <h1 className="text-2xl font-semibold text-foreground">Habit chain calendar</h1>
           <p className="mt-1 text-muted-foreground">
-            Mark days you completed your habit and keep a running streak in the browser.
+            Mark days you completed your habit and keep a running streak in the browser. Pair with{" "}
+            <Link
+              href="/blog/how-to-set-new-years-resolutions"
+              className="text-blue-600 dark:text-blue-400 underline underline-offset-2"
+            >
+              how to set New Year&apos;s resolutions
+            </Link>{" "}
+            and{" "}
+            <Link
+              href="/blog/how-to-track-a-habit-streak"
+              className="text-blue-600 dark:text-blue-400 underline underline-offset-2"
+            >
+              how to track a habit streak
+            </Link>
+            .
           </p>
         </div>
+
+        <ToolGuideLinks toolPath="habit-chain-calendar" />
 
         <div className="rounded-xl border border-input bg-card p-6 space-y-4">
           <Button onClick={handleOpen} className="gap-2 w-full sm:w-auto">

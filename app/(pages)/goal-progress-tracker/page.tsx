@@ -7,6 +7,7 @@ import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
 import { FlagIcon, CalculatorIcon } from "@heroicons/react/24/outline";
 import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 const FAQ_ITEMS = [
   {
@@ -79,15 +80,22 @@ export default function GoalProgressTrackerPage() {
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Enter a target and current value to see percent complete. For day-based habits, pair this
-          with the{" "}
+          Enter a target and current value to see percent complete. For 2027 resolutions and weekly
+          actions, read{" "}
+          <Link
+            href="/blog/how-to-set-new-years-resolutions"
+            className="text-blue-600 dark:text-blue-400 underline underline-offset-2 hover:text-blue-700"
+          >
+            how to set New Year&apos;s resolutions
+          </Link>
+          . For day-based habits, pair this with the{" "}
           <Link
             href="/habit-streak-tracker"
             className="text-blue-600 dark:text-blue-400 underline underline-offset-2 hover:text-blue-700"
           >
             habit streak tracker
           </Link>{" "}
-          and read{" "}
+          and{" "}
           <Link
             href="/blog/how-to-track-a-habit-streak"
             className="text-blue-600 dark:text-blue-400 underline underline-offset-2 hover:text-blue-700"
@@ -96,6 +104,8 @@ export default function GoalProgressTrackerPage() {
           </Link>
           .
         </p>
+
+        <ToolGuideLinks toolPath="goal-progress-tracker" linkClassName="text-blue-600 dark:text-blue-400 underline underline-offset-2 hover:text-blue-700" />
 
         <div className="rounded-3xl border border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40 p-6 sm:p-8 space-y-6">
           <div className="space-y-2">

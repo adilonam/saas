@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { CalendarIcon, PrinterIcon } from "@heroicons/react/24/outline";
 import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
@@ -124,7 +125,14 @@ export default function Calendar2027Page() {
           </div>
 
           <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base no-print">
-            Browse the full year or a single month. For planning notes and holidays context, see the{" "}
+            Browse the full year or a single month. Plan resolutions with{" "}
+            <Link
+              href="/blog/how-to-set-new-years-resolutions"
+              className="text-blue-600 dark:text-blue-400 underline underline-offset-2 hover:text-blue-700"
+            >
+              how to set New Year&apos;s resolutions
+            </Link>
+            , or see the{" "}
             <Link
               href="/blog/2027-calendar-guide"
               className="text-blue-600 dark:text-blue-400 underline underline-offset-2 hover:text-blue-700"
@@ -133,6 +141,13 @@ export default function Calendar2027Page() {
             </Link>
             .
           </p>
+
+          <div className="no-print">
+            <ToolGuideLinks
+              toolPath="2027-calendar"
+              linkClassName="text-blue-600 dark:text-blue-400 underline underline-offset-2 hover:text-blue-700"
+            />
+          </div>
 
           <div className="rounded-3xl border border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40 p-6 space-y-6 no-print">
             <div className="grid sm:grid-cols-3 gap-4">

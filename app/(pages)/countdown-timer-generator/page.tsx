@@ -53,11 +53,15 @@ function splitRemaining(ms: number): {
 
 const FAQ_ITEMS = [
   {
-    q: "What is a countdown maker or countdown timer generator?",
-    a: "A countdown maker (also called an online countdown generator, countdown clock generator, or countdown creator) lets you pick a target date and time and shows the live time remaining in days, hours, minutes, and seconds. This free tool also builds a shareable link and a simple iframe embed snippet for websites.",
+    q: "What is a countdown maker or online countdown generator?",
+    a: "A countdown maker (also called an online countdown generator, countdown generator, countdown clock generator, or countdown creator) lets you pick a target date and time and shows the live time remaining in days, hours, minutes, and seconds. This free tool also builds a shareable link and a simple iframe embed snippet for websites.",
   },
   {
-    q: "Can I embed this countdown on my website?",
+    q: "How do I create a countdown with this countdown maker?",
+    a: "Enter the target date and time, click Start countdown, then copy the shareable link or the embed snippet. The live clock updates every second in your browser—no account required.",
+  },
+  {
+    q: "Can I embed this online countdown generator on my website?",
     a: "Yes. After you set a date and time, copy the embed snippet and paste it into your HTML. It loads this countdown page with your target in the URL—no backend or account required. Style and layout follow the eProd page; for fully custom design you would build your own timer.",
   },
   {
@@ -74,7 +78,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "Is the online countdown generator free?",
-    a: "Yes. Creating, sharing, and embedding the countdown is free with no signup.",
+    a: "Yes. Creating, sharing, and embedding the countdown with this free countdown maker is free with no signup.",
   },
 ];
 

@@ -82,16 +82,20 @@ function emptyRow(): DurationRow {
 
 const FAQ_ITEMS = [
   {
+    q: "What is a date & time duration calculator?",
+    a: "A date & time duration calculator measures the span between a start date-time and an end date-time (elapsed duration), or totals known lengths when you add and subtract hours and minutes. This free tool does both in the browser.",
+  },
+  {
     q: "What can this time calculator do?",
-    a: "It is a free time period calculator and hours calculator with two modes: elapsed time between two date-times, and add/combine durations (hours, minutes, seconds). Use it to add and subtract time, measure a time period, or total video and session lengths.",
+    a: "It is a free date & time duration calculator, elapsed time calculator, and hours calculator with two modes: elapsed / time since between two date-times, and add/combine durations (hours, minutes, seconds).",
+  },
+  {
+    q: "How do I calculate elapsed time or time since a past clock?",
+    a: "Use Elapsed / time period mode. Enter the start date and time and the end date and time (or “now” as the end). The result is days, hours, minutes, and seconds—the same idea as a time since calculator.",
   },
   {
     q: "What is a time period calculator?",
     a: "A time period calculator measures the span between a start and end clock (elapsed duration). Use Elapsed / time period mode, set both dates and times, and read the result in days, hours, minutes, and seconds.",
-  },
-  {
-    q: "What is an hours calculator?",
-    a: "An hours calculator adds or subtracts hours and minutes (and optionally seconds) to get a total duration. Use Add / combine durations mode, or convert each length to minutes, add or subtract, then convert back.",
   },
   {
     q: "How do I add and subtract hours and minutes?",
@@ -114,7 +118,7 @@ const FAQ_ITEMS = [
     a: "The elapsed mode uses your local time zone. Convert one of the times to your local zone first, or enter the wall-clock times you actually experienced if you want local elapsed time. For planning across zones, try the timezone meeting planner.",
   },
   {
-    q: "Is this hours and minutes calculator free?",
+    q: "Is this date & time duration calculator free?",
     a: "Yes. It runs in your browser with no signup or payment.",
   },
 ];
@@ -173,20 +177,21 @@ export default function DurationCalculatorPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Free Time Calculator – Add &amp; Subtract Hours and Minutes
+              Date &amp; Time Duration Calculator – Elapsed Time &amp; Hours
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free time calculator / hours calculator—add or subtract hours and minutes, or measure
-              elapsed time. Instant results, no signup.
+              Free date &amp; time duration calculator—elapsed time, time since, and add/subtract
+              hours and minutes. No signup.
             </p>
           </div>
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Use this free <strong>time calculator</strong> (also a <strong>time period calculator</strong>{" "}
-          and <strong>hours calculator</strong> / time duration tool) to add and subtract hours and
-          minutes, find elapsed time between two clocks, or combine durations. Elapsed time
-          walkthrough (same-day, overnight, multi-day):{" "}
+          Use this free <strong>date &amp; time duration calculator</strong> (also an{" "}
+          <strong>elapsed time calculator</strong>, <strong>time since calculator</strong>, and{" "}
+          <strong>hours calculator</strong>) to measure the span between two clocks, find time since
+          a past date-time, or add and subtract hours and minutes. Elapsed time walkthrough
+          (same-day, overnight, multi-day):{" "}
           <Link
             href="/blog/how-to-calculate-elapsed-time"
             className="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700"

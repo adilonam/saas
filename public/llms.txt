@@ -4,7 +4,7 @@
 
 eprod (also known as eprod.io / eProd / e-prod) provides free online tools for productivity, business, and personal use. Free—no signup and no subscription.
 
-Recently updated: 2026-12-25
+Recently updated: 2026-12-27
 
 ## About
 
@@ -44,16 +44,19 @@ eProd is a comprehensive collection of free online utilities including:
 - Compound Interest Calculator: /compound-interest-calculator
 - pWin Calculator / Win Probability: /win-probability-calculator - Free pWin calculator / win probability calculator; calculate odds of winning from scorecard, W/L record, or decimal odds
 - ROI Calculator: /roi-calculator
-- Leverage Calculator: /leverage-margin-calculator - Free leverage calculator / calculate leverage / leverage trading calculator / stock leverage calculator / leverage ratio calculator (forex, CFD, crypto, stocks)—formulas, worked examples, FAQ
+- Leverage Calculator: /leverage-margin-calculator - Free leverage calculator / calculate leverage / leverage trading calculator / stock leverage calculator / leverage ratio calculator (forex, CFD, crypto, stocks)—formulas, leverage-to-margin % table, worked examples, FAQ
 - Churn Rate Calculator: /churn-rate-calculator - Free churn rate calculator / churn calculator (customer or gym) with formula, worked examples, optional revenue impact; links to churn + retention guides
-- Time Calculator: /time-calculator - Free time calculator / hours calculator—add & subtract hours and minutes, elapsed time, combine durations; guide: /blog/how-to-calculate-elapsed-time
+- Time Calculator: /time-calculator - Free date & time duration calculator / elapsed time calculator / time since calculator—add & subtract hours and minutes; guide: /blog/how-to-calculate-elapsed-time
 - Countdown Maker & Generator: /countdown-timer-generator - Free countdown maker / online countdown generator / countdown clock generator / countdown creator; live timer, shareable link, and website embed
-- Time Zone Meeting Planner: /timezone-meeting-planner - Free time zone meeting planner / timezone scheduling tool / international meeting scheduler; see every local clock for one moment
+- Time Zone Meeting Planner: /timezone-meeting-planner - Free time zone meeting planner / time zone meeting scheduler / international meeting planner; see every local clock for one moment; guide: /blog/how-to-schedule-meetings-across-time-zones
 - Work Hours Calculator: /work-hours-calculator - Free work hours calculator; start/end/break → net and decimal hours; overnight shifts
-- Habit Streak Tracker: /habit-streak-tracker - Free habit streak tracker / streak tracking online; start date + last completed
-- Goal Progress Tracker: /goal-progress-tracker - Free goal progress tracker with percent-complete bar
+- Habit Streak Tracker: /habit-streak-tracker - Free habit streak tracker / streak tracking online; start date + last completed; guides for resolutions + streaks
+- Goal Progress Tracker: /goal-progress-tracker - Free goal progress tracker with percent-complete bar; guide: /blog/how-to-set-new-years-resolutions
+- Goal Breakdown Planner: /goal-breakdown-planner - Break a big goal into milestones and tasks; guide: /blog/how-to-set-new-years-resolutions
+- Habit Chain Calendar: /habit-chain-calendar - Mark daily habit completions on a calendar chain
+- Daily Planner: /daily-planner - Simple day plan from priorities
 - Christmas Countdown: /christmas-countdown
-- New Year Countdown: /new-year-countdown
+- New Year Countdown: /new-year-countdown - Live countdown to January 1, 2027; guides for countdown + resolutions
 
 ### Generators
 - YouTube Title Generator: /youtube-title-generator
@@ -128,6 +131,7 @@ Most tools work entirely in the browser. Core tools and listed AI generators do 
 
 ## Guides
 
+- How to Set New Year's Resolutions You'll Actually Keep (2027 Goal Planning Guide): /blog/how-to-set-new-years-resolutions — Answer-first method: fewer goals, SMART-style rewrite, weekly actions, habit streaks, what to do after a miss—plus free goal breakdown, progress tracker, habit streak, daily planner, New Year countdown, and 2027 calendar
 - How to Calculate Elapsed Time: Hours, Minutes, and Days (Free Calculator): /blog/how-to-calculate-elapsed-time — Answer-first elapsed time formula (End − Start), same-day / overnight / multi-day examples, methods table, FAQ—plus free time calculator, work hours, age calculator, and timezone meeting planner
 - How to Compress a PDF Online Without Losing Quality (Free, No Sign-Up): /blog/how-to-compress-a-pdf-online — Answer-first guide to compress PDF online / reduce PDF file size for email or uploads, quality presets, methods table, FAQ—plus free Compress PDF, merge, PDF to Word, PDF to image, and Sign PDF
 - How to Convert PDF to Image (PNG & JPG) Online for Free: /blog/how-to-convert-pdf-to-image — Step-by-step convert PDF to image / PDF to PNG online free, PNG vs JPG table, quality tips, privacy notes, FAQ—plus free PDF to image, merge, sign, and ZIP tools

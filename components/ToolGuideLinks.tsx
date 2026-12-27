@@ -22,17 +22,20 @@ export default function ToolGuideLinks({
 
   return (
     <aside
-      className={`mb-8 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-900/40 px-4 py-3 ${className}`}
-      aria-label="Related guides"
+      className={`mb-8 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-900/40 px-4 py-4 ${className}`}
+      aria-label="Step-by-step guides"
     >
-      <p className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400 mb-2">
-        Guides
+      <h2 className="text-sm font-semibold tracking-tight text-slate-900 dark:text-white mb-1">
+        Step-by-step guide
+      </h2>
+      <p className="text-xs text-slate-500 dark:text-slate-400 mb-3">
+        Walk through the method, then use the free tool above—no signup.
       </p>
-      <ul className="space-y-1.5 text-sm">
+      <ul className="space-y-2 text-sm">
         {guides.map((guide) => (
           <li key={guide.slug}>
             <a href={`/blog/${guide.slug}`} className={linkClassName}>
-              Read the guide: {guide.title}
+              {guide.title}
             </a>
           </li>
         ))}

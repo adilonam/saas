@@ -4,8 +4,13 @@ import prisma from 'lib/prisma'
 export const dynamic = 'force-dynamic'
 export const revalidate = 0
 
-/** Stable lastmod for static tool/legal routes (not request-time "now"). Blog posts use DB updatedAt. */
+/**
+ * Stable lastmod for unchanged static tool/legal routes (not request-time "now").
+ * Blog posts use each post's real DB updatedAt. Pages touched in the latest SEO
+ * pass use SEO_PASS_LASTMOD so the sitemap does not stamp every tool with one build date.
+ */
 const CONTENT_LASTMOD = new Date('2026-12-25T00:00:00.000Z')
+const SEO_PASS_LASTMOD = new Date('2026-12-27T12:00:00.000Z')
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://www.eprod.io'
@@ -13,49 +18,49 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const routes: MetadataRoute.Sitemap = [
     {
       url: baseUrl,
-      lastModified: CONTENT_LASTMOD,
+      lastModified: SEO_PASS_LASTMOD,
       changeFrequency: 'weekly',
       priority: 1,
     },
     {
       url: `${baseUrl}/blog`,
-      lastModified: CONTENT_LASTMOD,
+      lastModified: SEO_PASS_LASTMOD,
       changeFrequency: 'weekly',
       priority: 0.95,
     },
     {
       url: `${baseUrl}/time-calculator`,
-      lastModified: CONTENT_LASTMOD,
+      lastModified: SEO_PASS_LASTMOD,
       changeFrequency: 'monthly',
       priority: 0.95,
     },
     {
       url: `${baseUrl}/leverage-margin-calculator`,
-      lastModified: CONTENT_LASTMOD,
+      lastModified: SEO_PASS_LASTMOD,
       changeFrequency: 'monthly',
       priority: 0.95,
     },
     {
       url: `${baseUrl}/ai-resume-bullet`,
-      lastModified: CONTENT_LASTMOD,
+      lastModified: SEO_PASS_LASTMOD,
       changeFrequency: 'monthly',
       priority: 0.95,
     },
     {
       url: `${baseUrl}/churn-rate-calculator`,
-      lastModified: CONTENT_LASTMOD,
+      lastModified: SEO_PASS_LASTMOD,
       changeFrequency: 'monthly',
       priority: 0.95,
     },
     {
       url: `${baseUrl}/countdown-timer-generator`,
-      lastModified: CONTENT_LASTMOD,
+      lastModified: SEO_PASS_LASTMOD,
       changeFrequency: 'monthly',
       priority: 0.95,
     },
     {
       url: `${baseUrl}/win-probability-calculator`,
-      lastModified: CONTENT_LASTMOD,
+      lastModified: SEO_PASS_LASTMOD,
       changeFrequency: 'monthly',
       priority: 0.95,
     },
@@ -67,7 +72,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${baseUrl}/timezone-meeting-planner`,
-      lastModified: CONTENT_LASTMOD,
+      lastModified: SEO_PASS_LASTMOD,
       changeFrequency: 'monthly',
       priority: 0.95,
     },
@@ -91,7 +96,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${baseUrl}/new-year-countdown`,
-      lastModified: CONTENT_LASTMOD,
+      lastModified: SEO_PASS_LASTMOD,
       changeFrequency: 'daily',
       priority: 0.95,
     },
@@ -127,7 +132,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${baseUrl}/2027-calendar`,
-      lastModified: CONTENT_LASTMOD,
+      lastModified: SEO_PASS_LASTMOD,
       changeFrequency: 'monthly',
       priority: 0.95,
     },
@@ -463,7 +468,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${baseUrl}/daily-planner`,
-      lastModified: CONTENT_LASTMOD,
+      lastModified: SEO_PASS_LASTMOD,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
@@ -613,13 +618,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${baseUrl}/goal-breakdown-planner`,
-      lastModified: CONTENT_LASTMOD,
+      lastModified: SEO_PASS_LASTMOD,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/goal-progress-tracker`,
-      lastModified: CONTENT_LASTMOD,
+      lastModified: SEO_PASS_LASTMOD,
       changeFrequency: 'monthly',
       priority: 0.9,
     },
@@ -631,7 +636,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${baseUrl}/habit-chain-calendar`,
-      lastModified: CONTENT_LASTMOD,
+      lastModified: SEO_PASS_LASTMOD,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
@@ -643,7 +648,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${baseUrl}/habit-streak-tracker`,
-      lastModified: CONTENT_LASTMOD,
+      lastModified: SEO_PASS_LASTMOD,
       changeFrequency: 'monthly',
       priority: 0.9,
     },
@@ -1676,6 +1681,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       select: { slug: true, publishedAt: true, updatedAt: true },
       orderBy: { updatedAt: 'desc' },
     })
+
+    // /blog hub lastmod = newest guide updatedAt (not a frozen build stamp)
+    if (blogPosts.length > 0) {
+      const blogIndex = routes.find((r) => r.url === `${baseUrl}/blog`)
+      if (blogIndex) {
+        blogIndex.lastModified = blogPosts[0].updatedAt
+      }
+    }
 
     const guideEntries: MetadataRoute.Sitemap = blogPosts.map((post) => ({
       url: `${baseUrl}/blog/${post.slug}`,

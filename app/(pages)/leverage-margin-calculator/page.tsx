@@ -98,11 +98,11 @@ export default function LeverageMarginCalculatorPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Leverage Calculator – Trading &amp; Stock Leverage Ratio
+              Leverage Calculator – Margin, Ratio &amp; Position Size
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free leverage calculator / leverage ratio calculator—margin &amp; position size for
-              forex, CFDs, crypto, and stocks. No signup.
+              Free leverage calculator—required margin and leverage ratio for forex, CFDs, crypto,
+              and stocks. No signup.
             </p>
           </div>
         </div>
@@ -220,10 +220,65 @@ export default function LeverageMarginCalculatorPage() {
 
           <h3 className="text-xl font-semibold mt-6 mb-3">Leverage and Margin Formulas</h3>
           <div className="bg-slate-100 dark:bg-slate-800 p-4 rounded-lg font-mono text-sm my-4 space-y-2 not-prose">
-            <div>Leverage = Position Size / Margin</div>
-            <div>Margin = Position Size / Leverage</div>
+            <div>Leverage = Position Size ÷ Margin</div>
+            <div>Margin = Position Size ÷ Leverage</div>
+            <div>Margin % = (1 ÷ Leverage) × 100</div>
             <div>(When price is known: use Position Value = Size × Entry Price in place of Size.)</div>
           </div>
+
+          <h3 className="text-xl font-semibold mt-6 mb-3">Leverage-to-Margin % Table</h3>
+          <p className="text-slate-600 dark:text-slate-300 mb-3">
+            Margin percentage is the inverse of leverage. These are illustrative ratios only—broker
+            product rules still apply.
+          </p>
+          <div className="overflow-x-auto not-prose my-4">
+            <table className="w-full text-sm border border-slate-200 dark:border-slate-700 rounded-lg overflow-hidden">
+              <thead className="bg-slate-100 dark:bg-slate-800">
+                <tr>
+                  <th className="text-left px-3 py-2 font-semibold">Leverage</th>
+                  <th className="text-left px-3 py-2 font-semibold">Margin %</th>
+                  <th className="text-left px-3 py-2 font-semibold">Example: $10,000 position</th>
+                </tr>
+              </thead>
+              <tbody className="text-slate-700 dark:text-slate-300">
+                <tr className="border-t border-slate-200 dark:border-slate-700">
+                  <td className="px-3 py-2">1:2</td>
+                  <td className="px-3 py-2">50%</td>
+                  <td className="px-3 py-2">$5,000 margin</td>
+                </tr>
+                <tr className="border-t border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-900/30">
+                  <td className="px-3 py-2">1:10</td>
+                  <td className="px-3 py-2">10%</td>
+                  <td className="px-3 py-2">$1,000 margin</td>
+                </tr>
+                <tr className="border-t border-slate-200 dark:border-slate-700">
+                  <td className="px-3 py-2">1:30</td>
+                  <td className="px-3 py-2">≈ 3.33%</td>
+                  <td className="px-3 py-2">≈ $333 margin</td>
+                </tr>
+                <tr className="border-t border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-900/30">
+                  <td className="px-3 py-2">1:50</td>
+                  <td className="px-3 py-2">2%</td>
+                  <td className="px-3 py-2">$200 margin</td>
+                </tr>
+                <tr className="border-t border-slate-200 dark:border-slate-700">
+                  <td className="px-3 py-2">1:100</td>
+                  <td className="px-3 py-2">1%</td>
+                  <td className="px-3 py-2">$100 margin</td>
+                </tr>
+                <tr className="border-t border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-900/30">
+                  <td className="px-3 py-2">1:500</td>
+                  <td className="px-3 py-2">0.2%</td>
+                  <td className="px-3 py-2">$20 margin</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-slate-500 dark:text-slate-400 mb-4">
+            Higher leverage means less cash posted up front and a shorter distance to a margin call
+            when price moves against you. Prefer lower leverage until risk limits—not maximum buying
+            power—drive position size.
+          </p>
 
           <h3 className="text-xl font-semibold mt-6 mb-3">Leverage Ratio vs Margin</h3>
           <p className="text-slate-600 dark:text-slate-300">

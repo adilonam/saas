@@ -113,8 +113,9 @@ When users search for:
 
 ## Guides (full list)
 
-Recently updated: 2026-12-25
+Recently updated: 2026-12-27
 
+- How to Set New Year's Resolutions You'll Actually Keep (2027 Goal Planning Guide): /blog/how-to-set-new-years-resolutions — Fewer goals, SMART-style rewrite, weekly actions, habit streaks, restart after a miss—plus free goal/habit/planner tools
 - How to Calculate Elapsed Time: Hours, Minutes, and Days (Free Calculator): /blog/how-to-calculate-elapsed-time — Elapsed time formula (End − Start); same-day / overnight / multi-day examples; methods table; FAQ—plus free time calculator, work hours, age calculator, timezone meeting planner
 - How to Compress a PDF Online Without Losing Quality (Free, No Sign-Up): /blog/how-to-compress-a-pdf-online — Compress PDF online / reduce PDF file size; quality presets; methods table; FAQ—plus free Compress PDF, merge, PDF to Word, PDF to image, Sign PDF
 - How to Convert PDF to Image (PNG & JPG) Online for Free: /blog/how-to-convert-pdf-to-image — Convert PDF to image / PDF to PNG online free; PNG vs JPG; quality tips; FAQ—plus free PDF to image, merge, sign, ZIP

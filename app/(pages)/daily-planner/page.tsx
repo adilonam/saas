@@ -4,6 +4,8 @@ import { useMemo, useState } from "react";
 import DashboardLayout from "components/DashboardLayout";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 export default function DailyPlannerPage() {
   const [wake, setWake] = useState("07:00");
@@ -24,8 +26,19 @@ export default function DailyPlannerPage() {
       <div className="mx-auto max-w-3xl space-y-6">
         <div>
           <h1 className="text-2xl font-semibold">Daily Planner Generator</h1>
-          <p className="mt-1 text-muted-foreground">Create a simple day plan from your priorities.</p>
+          <p className="mt-1 text-muted-foreground">
+            Create a simple day plan from your priorities. For yearly resolutions turned into weekly
+            actions, see{" "}
+            <Link
+              href="/blog/how-to-set-new-years-resolutions"
+              className="text-blue-600 dark:text-blue-400 underline underline-offset-2"
+            >
+              how to set New Year&apos;s resolutions
+            </Link>
+            .
+          </p>
         </div>
+        <ToolGuideLinks toolPath="daily-planner" />
         <div className="grid grid-cols-2 gap-4">
           <div><p className="text-sm mb-2">Wake time</p><Input type="time" value={wake} onChange={(e) => setWake(e.target.value)} /></div>
           <div><p className="text-sm mb-2">Sleep time</p><Input type="time" value={sleep} onChange={(e) => setSleep(e.target.value)} /></div>

@@ -1,9 +1,9 @@
 import { generateToolMetadata, generateJsonLd } from '@/lib/metadata-utils';
 import { Metadata } from 'next';
 
-const toolName = "Leverage Calculator – Free Margin & Ratio Tool";
+const toolName = "Leverage Calculator – Margin & Ratio Tool";
 const toolDescription =
-  "Free leverage & margin calculator for stocks, forex, and crypto. Calculate leverage ratio, required margin, and position size in your browser—no signup.";
+  "Free leverage calculator for stocks, forex, and crypto. Calculate leverage ratio, required margin, and position size in your browser—no signup on eProd.";
 const toolPath = "/leverage-margin-calculator";
 
 export const metadata: Metadata = generateToolMetadata({
@@ -20,6 +20,7 @@ export const metadata: Metadata = generateToolMetadata({
     "cfd leverage ratio calculator",
     "leverage rechner",
     "leverage berekenen",
+    "leverage effekt rechner",
     "margin calculator",
     "leverage profit calculator",
     "portfolio leverage calculator",

@@ -29,7 +29,7 @@ export default function ToolGuideLinks({
         Step-by-step guide
       </h2>
       <p className="text-xs text-slate-500 dark:text-slate-400 mb-3">
-        Walk through the method, then use the free tool above—no signup.
+        Learn how to use this free tool with worked examples and practical steps—no signup.
       </p>
       <ul className="space-y-2 text-sm">
         {guides.map((guide) => (

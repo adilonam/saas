@@ -88,6 +88,23 @@ async function seedBlogPosts() {
                 existing.publishedAt.getTime() === nextPublishedAt.getTime()));
 
           if (contentUnchanged) {
+            // One-time repair: the Dec 25, 2026 build rewrote every post's updatedAt.
+            // Restore the date of the last actual content change recorded in Git.
+            const repairStart = new Date('2026-12-25T09:31:38.000Z');
+            const repairEnd = new Date('2026-12-25T09:31:40.000Z');
+            if (existing.updatedAt >= repairStart && existing.updatedAt < repairEnd) {
+              const repairDates = JSON.parse(
+                fs.readFileSync(path.join(__dirname, 'blog-lastmod-repair.json'), 'utf8')
+              ) as Record<string, string>;
+              const repaired = repairDates[post.slug];
+              if (repaired) {
+                await prisma.blogPost.updateMany({
+                  where: { slug: post.slug, updatedAt: existing.updatedAt },
+                  data: { updatedAt: new Date(repaired) },
+                });
+                console.log(`↷ Restored last modified date: ${post.slug} (${repaired})`);
+              }
+            }
             skipped++;
             console.log(`↷ Unchanged (skip): ${post.slug}`);
           } else {

@@ -168,6 +168,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
               name: "eProd",
               alternateName: ["eprod.io", "eprod", "e-prod", "e prod"],
               url: "https://www.eprod.io",
+              logo: "https://www.eprod.io/images/logo/apple-touch-icon.png",
               description:
                 "Free online productivity tools from eProd (eprod.io)—PDFs, AI generators, trading and business calculators, and more. No sign-up required.",
               publisher: {

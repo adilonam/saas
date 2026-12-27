@@ -302,7 +302,9 @@ export async function getPostBySlug(slug: string): Promise<BlogPost | null> {
     });
   } catch (error) {
     console.error("Error fetching blog post:", error);
-    return null;
+    // Return a server error for database failures so crawlers retry instead of
+    // treating a temporary outage as a deleted article (404).
+    throw error;
   }
 }
 

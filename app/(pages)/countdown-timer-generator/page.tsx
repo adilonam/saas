@@ -180,11 +180,11 @@ export default function CountdownTimerGeneratorPage() {
         </div>
 
         <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-          Use this free <strong>countdown maker</strong>, <strong>online countdown generator</strong>,
-          and <strong>countdown clock generator</strong> (also a <strong>countdown creator</strong>)
-          to build a live timer for launches, events, or a{" "}
-          <strong>countdown generator for website</strong> embeds. Pick a date and time, start the
-          clock, then share a link or copy an iframe snippet. Guides:{" "}
+          This free <strong>countdown maker</strong> creates a live countdown to any date and time
+          directly in your browser. Use the <strong>online countdown generator</strong> for a
+          birthday, product launch, webinar, or deadline: choose the target date and time, start the
+          clock, then share the link or copy the iframe code to embed the countdown on your website.
+          No download or account is needed. Guides:{" "}
           <Link
             href="/blog/how-to-create-a-countdown-timer"
             className="text-rose-600 dark:text-rose-400 underline underline-offset-2 hover:text-rose-700"

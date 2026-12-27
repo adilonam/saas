@@ -5,6 +5,7 @@ import DashboardLayout from "components/DashboardLayout";
 import { Button } from "@/components/ui/button";
 import { SparklesIcon } from "@heroicons/react/24/outline";
 import { Loader2 } from "lucide-react";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 type AiTextToolPageProps = {
   title: string;
@@ -14,6 +15,8 @@ type AiTextToolPageProps = {
   placeholder: string;
   submitLabel: string;
   textareaMinHeightClass?: string;
+  /** Optional tool path for crawlable Step-by-step guide links (e.g. "goal-breakdown-planner"). */
+  toolPath?: string;
   /** Optional controls shown between the label and the textarea (e.g. tone select). */
   children?: ReactNode;
   buildBody: (text: string) => Record<string, string>;
@@ -27,6 +30,7 @@ export default function AiTextToolPage({
   placeholder,
   submitLabel,
   textareaMinHeightClass = "min-h-[140px]",
+  toolPath,
   children,
   buildBody,
 }: AiTextToolPageProps) {
@@ -76,6 +80,8 @@ export default function AiTextToolPage({
           <h1 className="text-2xl font-semibold text-foreground">{title}</h1>
           <p className="mt-1 text-muted-foreground">{description}</p>
         </div>
+
+        {toolPath ? <ToolGuideLinks toolPath={toolPath} /> : null}
 
         <div className="space-y-2">
           <label htmlFor="ai-tool-input" className="text-sm font-medium text-foreground">

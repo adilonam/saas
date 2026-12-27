@@ -149,12 +149,13 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              name: "eprod.io",
-              alternateName: ["eProd", "eprod", "e-prod", "e prod"],
+              name: "eProd",
+              alternateName: ["eprod.io", "eprod", "e-prod", "e prod"],
               url: "https://www.eprod.io",
               logo: "https://www.eprod.io/images/logo/apple-touch-icon.png",
               description:
-                "eprod.io (eProd) provides free online productivity tools, calculators, and AI utilities. No sign-up and no subscription.",
+                "eProd (eprod.io) provides free online productivity tools, calculators, and AI utilities. No sign-up and no subscription.",
+              // sameAs omitted: no verified public social profile URLs in this repo.
             }),
           }}
         />
@@ -164,16 +165,18 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebSite",
-              name: "eprod.io",
-              alternateName: ["eProd", "eprod", "e-prod", "e prod"],
+              name: "eProd",
+              alternateName: ["eprod.io", "eprod", "e-prod", "e prod"],
               url: "https://www.eprod.io",
+              logo: "https://www.eprod.io/images/logo/apple-touch-icon.png",
               description:
-                "Free online productivity tools from eprod.io—PDFs, AI generators, trading and business calculators, and more. No sign-up required.",
+                "Free online productivity tools from eProd (eprod.io)—PDFs, AI generators, trading and business calculators, and more. No sign-up required.",
               publisher: {
                 "@type": "Organization",
-                name: "eprod.io",
-                alternateName: ["eProd", "e prod"],
+                name: "eProd",
+                alternateName: ["eprod.io", "eprod"],
                 url: "https://www.eprod.io",
+                logo: "https://www.eprod.io/images/logo/apple-touch-icon.png",
               },
               // No SearchAction: site search is UI-only (no crawlable ?q= URL).
             }),

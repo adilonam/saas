@@ -65,26 +65,66 @@ async function seedBlogPosts() {
         });
         
         if (existing) {
-          // Update existing post. Only set publishedAt when the seed provides one —
-          // otherwise preserve the DB value so every build does not bump "newest" guides.
-          await prisma.blogPost.update({
-            where: { slug: post.slug },
-            data: {
-              title: post.title,
-              metaDescription: post.metaDescription,
-              keywords: post.keywords,
-              content: post.content,
-              coverImage: post.coverImage || null,
-              relatedTools: post.relatedTools || null,
-              category: post.category || null,
-              ...(post.publishedAt
-                ? { publishedAt: new Date(post.publishedAt) }
-                : {}),
-              status: 'PUBLISHED',
-            },
-          });
-          updated++;
-          console.log(`✓ Updated: ${post.slug}`);
+          // Skip no-op updates so Prisma @updatedAt stays stable across deploys.
+          // Sitemap lastmod uses updatedAt — rewriting every post on every build
+          // made all /blog/* look freshly changed and hurt crawl/index signals.
+          const nextCover = post.coverImage || null;
+          const nextRelated = post.relatedTools || null;
+          const nextCategory = post.category || null;
+          const nextPublishedAt = post.publishedAt
+            ? new Date(post.publishedAt)
+            : null;
+          const contentUnchanged =
+            existing.title === post.title &&
+            existing.metaDescription === post.metaDescription &&
+            existing.keywords === post.keywords &&
+            existing.content === post.content &&
+            (existing.coverImage ?? null) === nextCover &&
+            (existing.relatedTools ?? null) === nextRelated &&
+            (existing.category ?? null) === nextCategory &&
+            existing.status === 'PUBLISHED' &&
+            (nextPublishedAt === null ||
+              (existing.publishedAt !== null &&
+                existing.publishedAt.getTime() === nextPublishedAt.getTime()));
+
+          if (contentUnchanged) {
+            // One-time repair: the Dec 25, 2026 build rewrote every post's updatedAt.
+            // Restore the date of the last actual content change recorded in Git.
+            const repairStart = new Date('2026-12-25T09:31:38.000Z');
+            const repairEnd = new Date('2026-12-25T09:31:40.000Z');
+            if (existing.updatedAt >= repairStart && existing.updatedAt < repairEnd) {
+              const repairDates = JSON.parse(
+                fs.readFileSync(path.join(__dirname, 'blog-lastmod-repair.json'), 'utf8')
+              ) as Record<string, string>;
+              const repaired = repairDates[post.slug];
+              if (repaired) {
+                await prisma.blogPost.updateMany({
+                  where: { slug: post.slug, updatedAt: existing.updatedAt },
+                  data: { updatedAt: new Date(repaired) },
+                });
+                console.log(`↷ Restored last modified date: ${post.slug} (${repaired})`);
+              }
+            }
+            skipped++;
+            console.log(`↷ Unchanged (skip): ${post.slug}`);
+          } else {
+            await prisma.blogPost.update({
+              where: { slug: post.slug },
+              data: {
+                title: post.title,
+                metaDescription: post.metaDescription,
+                keywords: post.keywords,
+                content: post.content,
+                coverImage: nextCover,
+                relatedTools: nextRelated,
+                category: nextCategory,
+                ...(nextPublishedAt ? { publishedAt: nextPublishedAt } : {}),
+                status: 'PUBLISHED',
+              },
+            });
+            updated++;
+            console.log(`✓ Updated: ${post.slug}`);
+          }
         } else {
           // Create new post
           await prisma.blogPost.create({

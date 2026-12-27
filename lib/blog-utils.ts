@@ -247,6 +247,16 @@ const TOOL_MAP: Record<string, RelatedTool> = {
     title: "Habit Chain Calendar",
     description: "Mark daily habit completions on a calendar chain"
   },
+  "goal-breakdown-planner": {
+    slug: "goal-breakdown-planner",
+    title: "Goal Breakdown Planner",
+    description: "Convert a big goal into milestones, tasks, and a practical sequence"
+  },
+  "daily-planner": {
+    slug: "daily-planner",
+    title: "Daily Planner",
+    description: "Create a simple day plan from your priorities"
+  },
 };
 
 export async function getPublishedPosts(page = 1, pageSize = 12): Promise<{
@@ -292,7 +302,9 @@ export async function getPostBySlug(slug: string): Promise<BlogPost | null> {
     });
   } catch (error) {
     console.error("Error fetching blog post:", error);
-    return null;
+    // Return a server error for database failures so crawlers retry instead of
+    // treating a temporary outage as a deleted article (404).
+    throw error;
   }
 }
 
@@ -484,7 +496,8 @@ export type FaqItem = { q: string; a: string };
  * for FAQPage JSON-LD.
  */
 export function extractFaqFromMarkdown(content: string): FaqItem[] {
-  const start = content.search(/^## FAQ\s*$/m);
+  // Accept "## FAQ" or "## Frequently Asked Questions" (both used in guides)
+  const start = content.search(/^## (?:FAQ|Frequently Asked Questions)\s*$/m);
   if (start < 0) return [];
 
   const afterHeading = content.indexOf("\n", start);

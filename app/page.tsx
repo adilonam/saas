@@ -2,6 +2,8 @@ import { Suspense } from "react";
 import HomePage from "components/HomePage";
 import { getPublishedPosts } from "lib/blog-utils";
 
+export const revalidate = 3600;
+
 export default async function Page() {
   // Link every published guide from the homepage for crawl discovery (1 click).
   const { posts } = await getPublishedPosts(1, 100);

@@ -25,6 +25,11 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
       title: "How to Create a Countdown Timer (for a Website, Event or Launch)",
     },
     {
+      slug: "how-to-plan-your-week-time-blocking",
+      title:
+        "How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools",
+    },
+    {
       slug: "christmas-countdown-timer",
       title: "Christmas Countdown: Track Days Until Christmas",
     },
@@ -52,6 +57,11 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
     {
       slug: "how-to-add-and-subtract-time",
       title: "How to Add and Subtract Time (Hours and Minutes)",
+    },
+    {
+      slug: "how-to-plan-your-week-time-blocking",
+      title:
+        "How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools",
     },
     {
       slug: "how-to-calculate-work-hours",
@@ -104,6 +114,11 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
     {
       slug: "how-to-schedule-meetings-across-time-zones",
       title: "How to Schedule Meetings Across Time Zones",
+    },
+    {
+      slug: "how-to-plan-your-week-time-blocking",
+      title:
+        "How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools",
     },
   ],
   "ai-email-subject-line": [
@@ -272,6 +287,11 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
   ],
   "habit-streak-tracker": [
     {
+      slug: "how-to-plan-your-week-time-blocking",
+      title:
+        "How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools",
+    },
+    {
       slug: "how-to-set-new-years-resolutions",
       title:
         "How to Set New Year's Resolutions You'll Actually Keep (2027 Goal Planning Guide)",
@@ -298,8 +318,18 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
       title:
         "How to Set New Year's Resolutions You'll Actually Keep (2027 Goal Planning Guide)",
     },
+    {
+      slug: "how-to-plan-your-week-time-blocking",
+      title:
+        "How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools",
+    },
   ],
   "habit-chain-calendar": [
+    {
+      slug: "how-to-plan-your-week-time-blocking",
+      title:
+        "How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools",
+    },
     {
       slug: "how-to-set-new-years-resolutions",
       title:
@@ -310,7 +340,26 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
       title: "How to Track a Habit Streak (and Actually Keep It Going)",
     },
   ],
+  "daily-time-block-planner": [
+    {
+      slug: "how-to-plan-your-week-time-blocking",
+      title:
+        "How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools",
+    },
+  ],
+  "weekly-calendar-notes": [
+    {
+      slug: "how-to-plan-your-week-time-blocking",
+      title:
+        "How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools",
+    },
+  ],
   "daily-planner": [
+    {
+      slug: "how-to-plan-your-week-time-blocking",
+      title:
+        "How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools",
+    },
     {
       slug: "how-to-set-new-years-resolutions",
       title:
@@ -329,6 +378,11 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
     },
   ],
   "2027-calendar": [
+    {
+      slug: "how-to-plan-your-week-time-blocking",
+      title:
+        "How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools",
+    },
     {
       slug: "how-to-set-new-years-resolutions",
       title:

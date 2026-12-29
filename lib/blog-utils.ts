@@ -257,6 +257,16 @@ const TOOL_MAP: Record<string, RelatedTool> = {
     title: "Daily Planner",
     description: "Create a simple day plan from your priorities"
   },
+  "daily-time-block-planner": {
+    slug: "daily-time-block-planner",
+    title: "Daily Time Block Planner",
+    description: "Plan your day with labeled start and end time blocks"
+  },
+  "weekly-calendar-notes": {
+    slug: "weekly-calendar-notes",
+    title: "Weekly Calendar Notes",
+    description: "Keep planning notes for each day of the week"
+  },
 };
 
 export async function getPublishedPosts(page = 1, pageSize = 12): Promise<{

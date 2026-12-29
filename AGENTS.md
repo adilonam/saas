@@ -19,3 +19,17 @@
 - you can use ai with openai
 - use always for new tools single-segment URL dont use slug 
 - dont create new type if they are a modal import them from prisma client
+
+## Colour palette & design principles
+Tokens live in `styles/globals.css` (Tailwind v4 `@theme inline`, shadcn neutral base). Prefer semantic tokens (`bg-background`, `text-foreground`, `text-muted-foreground`, `border`, `text-primary`) on blog and marketing surfaces. Tool pages use one accent colour (for example cyan, sky, indigo, rose, violet, or emerald) for the icon tile and link underlines.
+
+Light:
+- Background / card: white (`oklch(1 0 0)`)
+- Foreground: near-black (`oklch(0.145 0 0)`); primary: `oklch(0.205 0 0)`
+- Muted text: mid gray (`oklch(0.556 0 0)`)
+- Border / input: light gray (`oklch(0.922 0 0)`)
+- Dashboard: `--background-light: #f8fafc`, `--background-dark: #0a0f1a`, `--sidebar-dark: #111827`, `--dashboard-primary: #135bec`
+- Homepage links: `text-blue-600` (dark: `text-blue-400`)
+- Tool cards and related-guide boxes: slate borders on `bg-slate-50` (dark: `slate-900/40`)
+
+Dark mode inverts these tokens via `.dark`. Keep SEO content in plain text links and simple bordered cards that match the surrounding page.

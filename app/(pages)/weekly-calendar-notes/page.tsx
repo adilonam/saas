@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { CalendarIcon } from "@heroicons/react/24/outline";
 import { useSubscribedToolAccess } from "@/hooks/useSubscribedToolAccess";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 const STORAGE_KEY = "eprod:weekly-notes";
 
@@ -85,6 +86,8 @@ export default function WeeklyCalendarNotesPage() {
             Monday–Sunday grid for the selected week. Each cell is saved locally.
           </p>
         </div>
+
+        <ToolGuideLinks toolPath="weekly-calendar-notes" />
 
         {!unlocked ? (
           <div className="rounded-xl border border-input bg-card p-6 space-y-4">

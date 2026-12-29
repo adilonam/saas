@@ -6,6 +6,10 @@ import { LEGAL_BUSINESS_NAME, SITE_BRAND } from "@/lib/business";
 /** Prefer guides Google still marks Unknown / Discovered-not-indexed, plus newest SEO guides. */
 const GUIDE_LINKS = [
   {
+    href: "/blog/how-to-plan-your-week-time-blocking",
+    label: "How to plan your week with time-blocking",
+  },
+  {
     href: "/blog/how-to-set-new-years-resolutions",
     label: "How to set New Year's resolutions",
   },
@@ -14,36 +18,32 @@ const GUIDE_LINKS = [
     label: "How to calculate elapsed time",
   },
   {
-    href: "/blog/how-to-compress-a-pdf-online",
-    label: "How to compress a PDF online",
+    href: "/blog/how-to-calculate-duration-between-dates",
+    label: "How to calculate duration between dates",
   },
   {
-    href: "/blog/how-to-convert-pdf-to-image",
-    label: "How to convert PDF to image",
+    href: "/blog/how-to-create-a-countdown-timer",
+    label: "How to create a countdown timer",
   },
   {
-    href: "/blog/how-to-write-a-cold-outreach-email",
-    label: "How to write a cold outreach email",
+    href: "/blog/how-to-write-resume-bullet-points",
+    label: "How to write resume bullet points",
   },
   {
-    href: "/blog/how-to-write-a-linkedin-headline",
-    label: "How to write a LinkedIn headline",
+    href: "/blog/how-to-calculate-churn-rate",
+    label: "How to calculate churn rate",
   },
   {
-    href: "/blog/how-to-write-email-subject-lines",
-    label: "How to write email subject lines",
+    href: "/blog/how-to-calculate-pwin-for-bids-and-proposals",
+    label: "How to calculate pWin for bids",
   },
   {
-    href: "/blog/how-to-sign-pdf-documents",
-    label: "How to sign PDF documents",
+    href: "/blog/how-to-calculate-leverage-in-trading",
+    label: "How to calculate leverage in trading",
   },
   {
-    href: "/blog/merge-pdf-files-guide",
-    label: "How to merge PDF files",
-  },
-  {
-    href: "/blog/how-to-send-files-without-signing-up",
-    label: "Send files without signing up",
+    href: "/blog/how-to-schedule-meetings-across-time-zones",
+    label: "How to schedule meetings across time zones",
   },
 ];
 

@@ -7,6 +7,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { CalendarDaysIcon, PlusIcon, TrashIcon } from "@heroicons/react/24/outline";
 import { useSubscribedToolAccess } from "@/hooks/useSubscribedToolAccess";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 const STORAGE_KEY = "eprod:daily-blocks";
 
@@ -90,6 +91,8 @@ export default function DailyTimeBlockPlannerPage() {
             Sketch your day with start, end, and labels. Stored only in this browser.
           </p>
         </div>
+
+        <ToolGuideLinks toolPath="daily-time-block-planner" />
 
         {!unlocked ? (
           <div className="rounded-xl border border-input bg-card p-6 space-y-4">

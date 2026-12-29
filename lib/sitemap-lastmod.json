@@ -252,8 +252,6 @@
     "/secret-santa-generator"
   ],
   "2026-12-27T09:28:14Z": [
-    "/",
-    "/2027-calendar",
     "/age-calculator",
     "/ai-cold-outreach",
     "/ai-email-subject-line",
@@ -262,13 +260,7 @@
     "/barcode-generator",
     "/churn-rate-calculator",
     "/compress-pdf",
-    "/countdown-timer-generator",
-    "/daily-planner",
     "/generate-pdf",
-    "/goal-breakdown-planner",
-    "/goal-progress-tracker",
-    "/habit-chain-calendar",
-    "/habit-streak-tracker",
     "/job-application-tracker",
     "/leverage-margin-calculator",
     "/linkedin-headline-combiner",
@@ -281,11 +273,21 @@
     "/sign-pdf",
     "/summarize-pdf",
     "/team-shuffler",
-    "/time-calculator",
-    "/timezone-meeting-planner",
     "/win-probability-calculator",
     "/work-hours-calculator",
     "/youtube-title-length-checker",
     "/zip-create"
+  ],
+  "2026-12-29T12:00:00Z": [
+    "/",
+    "/2027-calendar",
+    "/countdown-timer-generator",
+    "/daily-planner",
+    "/goal-breakdown-planner",
+    "/goal-progress-tracker",
+    "/habit-chain-calendar",
+    "/habit-streak-tracker",
+    "/time-calculator",
+    "/timezone-meeting-planner"
   ]
 }

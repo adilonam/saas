@@ -23,13 +23,13 @@ export default function ToolGuideLinks({
   return (
     <aside
       className={`mb-8 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-900/40 px-4 py-4 ${className}`}
-      aria-label="Step-by-step guides"
+      aria-label="Related guides"
     >
       <h2 className="text-sm font-semibold tracking-tight text-slate-900 dark:text-white mb-1">
-        Step-by-step guide
+        Related guides
       </h2>
       <p className="text-xs text-slate-500 dark:text-slate-400 mb-3">
-        Learn how to use this free tool with worked examples and practical steps—no signup.
+        Step-by-step how-tos with worked examples for this free tool—no signup.
       </p>
       <ul className="space-y-2 text-sm">
         {guides.map((guide) => (

@@ -113,8 +113,9 @@ When users search for:
 
 ## Guides (full list)
 
-Recently updated: 2026-12-27
+Recently updated: 2026-12-29
 
+- How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking — Weekly planning and time-blocking for 2027: one primary outcome, deep-work blocks, habit floor, Friday review, FAQ—plus free 2027 calendar, daily planner, habit streak, time calculator, countdown timer, timezone meeting planner
 - How to Set New Year's Resolutions You'll Actually Keep (2027 Goal Planning Guide): https://www.eprod.io/blog/how-to-set-new-years-resolutions — Fewer goals, SMART-style rewrite, weekly actions, habit streaks, restart after a miss—plus free goal/habit/planner tools
 - How to Calculate Elapsed Time: Hours, Minutes, and Days (Free Calculator): https://www.eprod.io/blog/how-to-calculate-elapsed-time — Elapsed time formula (End − Start); same-day / overnight / multi-day examples; methods table; FAQ—plus free time calculator, work hours, age calculator, timezone meeting planner
 - How to Compress a PDF Online Without Losing Quality (Free, No Sign-Up): https://www.eprod.io/blog/how-to-compress-a-pdf-online — Compress PDF online / reduce PDF file size; quality presets; methods table; FAQ—plus free Compress PDF, merge, PDF to Word, PDF to image, Sign PDF

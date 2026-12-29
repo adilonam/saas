@@ -4,7 +4,7 @@
 
 eprod (also known as eprod.io / eProd / e-prod) provides free online tools for productivity, business, and personal use. Free—no signup and no subscription.
 
-Recently updated: 2026-12-27
+Recently updated: 2026-12-29
 
 ## About
 
@@ -46,15 +46,16 @@ eProd is a comprehensive collection of free online utilities including:
 - ROI Calculator: https://www.eprod.io/roi-calculator
 - Leverage Calculator: https://www.eprod.io/leverage-margin-calculator - Free leverage calculator / calculate leverage / leverage trading calculator / stock leverage calculator / leverage ratio calculator (forex, CFD, crypto, stocks)—formulas, leverage-to-margin % table, worked examples, FAQ
 - Churn Rate Calculator: https://www.eprod.io/churn-rate-calculator - Free churn rate calculator / churn calculator (customer or gym) with formula, worked examples, optional revenue impact; links to churn + retention guides
-- Time Calculator: https://www.eprod.io/time-calculator - Free date & time duration calculator / elapsed time calculator / time since calculator—add & subtract hours and minutes; guide: https://www.eprod.io/blog/how-to-calculate-elapsed-time
-- Countdown Maker & Generator: https://www.eprod.io/countdown-timer-generator - Free countdown maker / online countdown generator / countdown clock generator / countdown creator; live timer, shareable link, and website embed
-- Time Zone Meeting Planner: https://www.eprod.io/timezone-meeting-planner - Free time zone meeting planner / time zone meeting scheduler / international meeting planner; see every local clock for one moment; guide: https://www.eprod.io/blog/how-to-schedule-meetings-across-time-zones
+- Time Calculator: https://www.eprod.io/time-calculator - Free date & time duration calculator / elapsed time calculator / time since calculator—add & subtract hours and minutes; guides: https://www.eprod.io/blog/how-to-calculate-elapsed-time and https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
+- Countdown Maker & Generator: https://www.eprod.io/countdown-timer-generator - Free countdown maker / online countdown generator / countdown clock generator / countdown creator; live timer, shareable link, and website embed; guide: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
+- Time Zone Meeting Planner: https://www.eprod.io/timezone-meeting-planner - Free time zone meeting planner / time zone meeting scheduler / international meeting planner; see every local clock for one moment; guides: https://www.eprod.io/blog/how-to-schedule-meetings-across-time-zones and https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
 - Work Hours Calculator: https://www.eprod.io/work-hours-calculator - Free work hours calculator; start/end/break → net and decimal hours; overnight shifts
-- Habit Streak Tracker: https://www.eprod.io/habit-streak-tracker - Free habit streak tracker / streak tracking online; start date + last completed; guides for resolutions + streaks
-- Goal Progress Tracker: https://www.eprod.io/goal-progress-tracker - Free goal progress tracker with percent-complete bar; guide: https://www.eprod.io/blog/how-to-set-new-years-resolutions
-- Goal Breakdown Planner: https://www.eprod.io/goal-breakdown-planner - Break a big goal into milestones and tasks; guide: https://www.eprod.io/blog/how-to-set-new-years-resolutions
-- Habit Chain Calendar: https://www.eprod.io/habit-chain-calendar - Mark daily habit completions on a calendar chain
-- Daily Planner: https://www.eprod.io/daily-planner - Simple day plan from priorities
+- Habit Streak Tracker: https://www.eprod.io/habit-streak-tracker - Free habit streak tracker / streak tracking online; start date + last completed; guides for weekly time-blocking, resolutions, and streaks
+- Goal Progress Tracker: https://www.eprod.io/goal-progress-tracker - Free goal progress tracker with percent-complete bar; guides for resolutions + weekly time-blocking
+- Goal Breakdown Planner: https://www.eprod.io/goal-breakdown-planner - Break a big goal into milestones and tasks; guides for resolutions + weekly time-blocking
+- Habit Chain Calendar: https://www.eprod.io/habit-chain-calendar - Mark daily habit completions on a calendar chain; guide: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
+- Daily Planner: https://www.eprod.io/daily-planner - Simple day plan from priorities; guide: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
+- 2027 Calendar: https://www.eprod.io/2027-calendar - Full-year printable calendar; guides for weekly time-blocking + resolutions
 - Christmas Countdown: https://www.eprod.io/christmas-countdown
 - New Year Countdown: https://www.eprod.io/new-year-countdown - Live countdown to January 1, 2027; guides for countdown + resolutions
 
@@ -131,6 +132,7 @@ Most tools work entirely in the browser. Core tools and listed AI generators do 
 
 ## Guides
 
+- How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking — Answer-first weekly planning and time-blocking for 2027: one primary outcome, deep-work blocks, habit floor, Friday review, FAQ—plus free 2027 calendar, daily planner, habit streak tracker, time calculator, countdown timer, and timezone meeting planner
 - How to Set New Year's Resolutions You'll Actually Keep (2027 Goal Planning Guide): https://www.eprod.io/blog/how-to-set-new-years-resolutions — Answer-first method: fewer goals, SMART-style rewrite, weekly actions, habit streaks, what to do after a miss—plus free goal breakdown, progress tracker, habit streak, daily planner, New Year countdown, and 2027 calendar
 - How to Calculate Elapsed Time: Hours, Minutes, and Days (Free Calculator): https://www.eprod.io/blog/how-to-calculate-elapsed-time — Answer-first elapsed time formula (End − Start), same-day / overnight / multi-day examples, methods table, FAQ—plus free time calculator, work hours, age calculator, and timezone meeting planner
 - How to Compress a PDF Online Without Losing Quality (Free, No Sign-Up): https://www.eprod.io/blog/how-to-compress-a-pdf-online — Answer-first guide to compress PDF online / reduce PDF file size for email or uploads, quality presets, methods table, FAQ—plus free Compress PDF, merge, PDF to Word, PDF to image, and Sign PDF

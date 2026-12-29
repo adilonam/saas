@@ -15,7 +15,7 @@ type AiTextToolPageProps = {
   placeholder: string;
   submitLabel: string;
   textareaMinHeightClass?: string;
-  /** Optional tool path for crawlable Related guides links (e.g. "goal-breakdown-planner"). */
+  /** Optional tool path for crawlable Step-by-step guide links (e.g. "goal-breakdown-planner"). */
   toolPath?: string;
   /** Optional controls shown between the label and the textarea (e.g. tone select). */
   children?: ReactNode;

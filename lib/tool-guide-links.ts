@@ -308,11 +308,6 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
         "How to Set New Year's Resolutions You'll Actually Keep (2027 Goal Planning Guide)",
     },
     {
-      slug: "how-to-plan-your-week-time-blocking",
-      title:
-        "How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools",
-    },
-    {
       slug: "how-to-track-a-habit-streak",
       title: "How to Track a Habit Streak (and Actually Keep It Going)",
     },
@@ -343,6 +338,20 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
     {
       slug: "how-to-track-a-habit-streak",
       title: "How to Track a Habit Streak (and Actually Keep It Going)",
+    },
+  ],
+  "daily-time-block-planner": [
+    {
+      slug: "how-to-plan-your-week-time-blocking",
+      title:
+        "How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools",
+    },
+  ],
+  "weekly-calendar-notes": [
+    {
+      slug: "how-to-plan-your-week-time-blocking",
+      title:
+        "How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools",
     },
   ],
   "daily-planner": [

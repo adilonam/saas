@@ -42,19 +42,21 @@ eProd is a comprehensive collection of free online utilities including:
 - Age Calculator: https://www.eprod.io/age-calculator - Exact age in years, months, and days from a birth date
 - BMI Calculator: https://www.eprod.io/bmi-calculator - Body Mass Index calculator
 - Compound Interest Calculator: https://www.eprod.io/compound-interest-calculator
-- pWin Calculator / Win Probability: https://www.eprod.io/win-probability-calculator - Free pWin calculator / win probability calculator; calculate odds of winning from scorecard, W/L record, or decimal odds
+- pWin Calculator / Win Probability: https://www.eprod.io/win-probability-calculator - Free pWin calculator / win probability calculator; calculate odds of winning from scorecard, W/L record, or decimal odds; guide: https://www.eprod.io/blog/how-to-calculate-pwin-for-bids-and-proposals
 - ROI Calculator: https://www.eprod.io/roi-calculator
-- Leverage Calculator: https://www.eprod.io/leverage-margin-calculator - Free leverage calculator / calculate leverage / leverage trading calculator / stock leverage calculator / leverage ratio calculator (forex, CFD, crypto, stocks)—formulas, leverage-to-margin % table, worked examples, FAQ
-- Churn Rate Calculator: https://www.eprod.io/churn-rate-calculator - Free churn rate calculator / churn calculator (customer or gym) with formula, worked examples, optional revenue impact; links to churn + retention guides
+- Leverage Calculator: https://www.eprod.io/leverage-margin-calculator - Free leverage calculator / calculate leverage / leverage trading calculator / stock leverage calculator / leverage ratio calculator (forex, CFD, crypto, stocks)—formulas, leverage-to-margin % table, worked examples, FAQ; guide: https://www.eprod.io/blog/how-to-calculate-leverage-in-trading
+- Churn Rate Calculator: https://www.eprod.io/churn-rate-calculator - Free churn rate calculator / churn calculator (customer or gym) with formula, worked examples, optional revenue impact; guide: https://www.eprod.io/blog/how-to-calculate-churn-rate
 - Time Calculator: https://www.eprod.io/time-calculator - Free date & time duration calculator / elapsed time calculator / time since calculator—add & subtract hours and minutes; guides: https://www.eprod.io/blog/how-to-calculate-elapsed-time and https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
-- Countdown Maker & Generator: https://www.eprod.io/countdown-timer-generator - Free countdown maker / online countdown generator / countdown clock generator / countdown creator; live timer, shareable link, and website embed; guide: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
+- Countdown Maker & Generator: https://www.eprod.io/countdown-timer-generator - Free countdown maker / online countdown generator / countdown clock generator / countdown creator; live timer, shareable link, and website embed; guides: https://www.eprod.io/blog/how-to-create-a-countdown-timer and https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
 - Time Zone Meeting Planner: https://www.eprod.io/timezone-meeting-planner - Free time zone meeting planner / time zone meeting scheduler / international meeting planner; see every local clock for one moment; guides: https://www.eprod.io/blog/how-to-schedule-meetings-across-time-zones and https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
 - Work Hours Calculator: https://www.eprod.io/work-hours-calculator - Free work hours calculator; start/end/break → net and decimal hours; overnight shifts
 - Habit Streak Tracker: https://www.eprod.io/habit-streak-tracker - Free habit streak tracker / streak tracking online; start date + last completed; guides for weekly time-blocking, resolutions, and streaks
-- Goal Progress Tracker: https://www.eprod.io/goal-progress-tracker - Free goal progress tracker with percent-complete bar; guides for resolutions + weekly time-blocking
+- Goal Progress Tracker: https://www.eprod.io/goal-progress-tracker - Free goal progress tracker with percent-complete bar; guide: https://www.eprod.io/blog/how-to-set-new-years-resolutions
 - Goal Breakdown Planner: https://www.eprod.io/goal-breakdown-planner - Break a big goal into milestones and tasks; guides for resolutions + weekly time-blocking
 - Habit Chain Calendar: https://www.eprod.io/habit-chain-calendar - Mark daily habit completions on a calendar chain; guide: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
 - Daily Planner: https://www.eprod.io/daily-planner - Simple day plan from priorities; guide: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
+- Daily Time Block Planner: https://www.eprod.io/daily-time-block-planner - Free time blocking planner with labeled start and end times; guide: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
+- Weekly Calendar Notes: https://www.eprod.io/weekly-calendar-notes - Free weekly planner notes grid; guide: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
 - 2027 Calendar: https://www.eprod.io/2027-calendar - Full-year printable calendar; guides for weekly time-blocking + resolutions
 - Christmas Countdown: https://www.eprod.io/christmas-countdown
 - New Year Countdown: https://www.eprod.io/new-year-countdown - Live countdown to January 1, 2027; guides for countdown + resolutions
@@ -71,7 +73,7 @@ eProd is a comprehensive collection of free online utilities including:
 
 ### Content Tools
 - YouTube Title Length Checker: https://www.eprod.io/youtube-title-length-checker - Free YouTube title length checker / character counter (including emoji) against the 100-character limit
-- Resume Bullet Point Generator: https://www.eprod.io/ai-resume-bullet - Free resume bullet point generator / AI resume bullet points (action verb + task + result; labelled examples + FAQ)
+- Resume Bullet Point Generator: https://www.eprod.io/ai-resume-bullet - Free resume bullet point generator / AI resume bullet points (action verb + task + result; labelled examples + FAQ); guide: https://www.eprod.io/blog/how-to-write-resume-bullet-points
 - LinkedIn Headline Combiner: https://www.eprod.io/linkedin-headline-combiner - Free LinkedIn headline combiner / LinkedIn headline generator—merge role, specialty, and proof into one clear profile headline
 - AI Cold Outreach Writer: https://www.eprod.io/ai-cold-outreach - Free AI cold outreach email generator / free cold email writer / cold outreach drafter—personalized drafts, no signup
 - AI Email Subject Line Generator: https://www.eprod.io/ai-email-subject-line - Free AI email subject line generator / AI subject line generator—concise subject line ideas for newsletters, launches, and outreach
@@ -99,12 +101,11 @@ eProd is a comprehensive collection of free online utilities including:
 - Risk Reward Ratio Calculator: https://www.eprod.io/risk-reward-ratio-calculator
 - Forex Position Size Calculator: https://www.eprod.io/forex-position-size-calculator
 - Kelly Criterion Calculator: https://www.eprod.io/kelly-criterion-calculator
-- Expectancy Calculator: https://www.eprod.io/expectancy-calculator
 
 ## Key Features
 
 All tools are:
-- Free to use (no payment required for basic features)
+- Free to use (no payment, subscription, or signup required)
 - Browser-based (no installation needed)
 - Privacy-focused (client-side processing when possible)
 - Mobile-friendly (responsive design)
@@ -132,7 +133,7 @@ Most tools work entirely in the browser. Core tools and listed AI generators do 
 
 ## Guides
 
-- How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking — Answer-first weekly planning and time-blocking for 2027: one primary outcome, deep-work blocks, habit floor, Friday review, FAQ—plus free 2027 calendar, daily planner, habit streak tracker, time calculator, countdown timer, and timezone meeting planner
+- How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking — Answer-first weekly planning and time-blocking for 2027: one primary outcome, deep-work blocks, habit floor, Friday review, FAQ—plus free daily time block planner, weekly calendar notes, 2027 calendar, daily planner, habit streak tracker, time calculator, countdown timer, and timezone meeting planner
 - How to Set New Year's Resolutions You'll Actually Keep (2027 Goal Planning Guide): https://www.eprod.io/blog/how-to-set-new-years-resolutions — Answer-first method: fewer goals, SMART-style rewrite, weekly actions, habit streaks, what to do after a miss—plus free goal breakdown, progress tracker, habit streak, daily planner, New Year countdown, and 2027 calendar
 - How to Calculate Elapsed Time: Hours, Minutes, and Days (Free Calculator): https://www.eprod.io/blog/how-to-calculate-elapsed-time — Answer-first elapsed time formula (End − Start), same-day / overnight / multi-day examples, methods table, FAQ—plus free time calculator, work hours, age calculator, and timezone meeting planner
 - How to Compress a PDF Online Without Losing Quality (Free, No Sign-Up): https://www.eprod.io/blog/how-to-compress-a-pdf-online — Answer-first guide to compress PDF online / reduce PDF file size for email or uploads, quality presets, methods table, FAQ—plus free Compress PDF, merge, PDF to Word, PDF to image, and Sign PDF
@@ -153,6 +154,8 @@ Most tools work entirely in the browser. Core tools and listed AI generators do 
 - How to Calculate pWin (Probability of Win) for Bids and Proposals: https://www.eprod.io/blog/how-to-calculate-pwin-for-bids-and-proposals — Learn how to calculate pWin for bids and proposals with a weighted scorecard, an illustrative example, and bid/no-bid tips—plus a free pWin calculator
 - How to Calculate Leverage in Trading (Formula, Margin & Examples): https://www.eprod.io/blog/how-to-calculate-leverage-in-trading — Learn how to calculate leverage and margin in trading with clear formulas and worked examples. Covers profit on margin, CFDs, and portfolio exposure—plus a free calculator
 - How to Calculate Churn Rate: Formula, Examples & Free Calculator: https://www.eprod.io/blog/how-to-calculate-churn-rate — Learn how to calculate customer churn rate with step-by-step examples. Includes churn rate formula, worked examples, and tips to reduce churn for SaaS, gyms, and subscription businesses
+- Daily Time Block Planner: https://www.eprod.io/daily-time-block-planner - Free time blocking planner with labeled start and end times; guide: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
+- Weekly Calendar Notes: https://www.eprod.io/weekly-calendar-notes - Free weekly planner notes grid; guide: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
 - 2027 Calendar: Full Year View with Holidays: https://www.eprod.io/blog/2027-calendar-guide — View complete 2027 calendar with all 12 months. Track holidays, plan events, and see the full year at a glance. Free printable calendar
 - Black Friday Calculator: Calculate Sale Discounts Instantly: https://www.eprod.io/blog/black-friday-discount-calculator — Free Black Friday discount calculator. Calculate percentage off, final price, and savings instantly. Compare deals and maximize your holiday shopping budget
 - New Year Countdown: Track Time Until 2027: https://www.eprod.io/blog/new-year-countdown-timer — Free New Year countdown to January 1st, 2027. Live timer showing days, hours, minutes, and seconds. Plan your celebrations and resolutions

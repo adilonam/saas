@@ -23,10 +23,10 @@ export default function ToolGuideLinks({
   return (
     <aside
       className={`mb-8 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-900/40 px-4 py-4 ${className}`}
-      aria-label="Related guides"
+      aria-label={guides.length === 1 ? "Related guide" : "Related guides"}
     >
       <h2 className="text-sm font-semibold tracking-tight text-slate-900 dark:text-white mb-1">
-        Related guides
+        {guides.length === 1 ? "Related guide" : "Related guides"}
       </h2>
       <p className="text-xs text-slate-500 dark:text-slate-400 mb-3">
         Step-by-step how-tos with worked examples for this free tool—no signup.

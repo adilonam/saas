@@ -2,7 +2,7 @@ import { generateToolMetadata, generateJsonLd } from '@/lib/metadata-utils';
 import { Metadata } from 'next';
 
 const toolName = "Sign PDF Online";
-const toolDescription = "Free online PDF signature tool. Add digital signatures to PDF documents directly in your browser. Sign PDFs without uploading to servers. Fast, secure, and easy PDF signing.";
+const toolDescription = "Free online PDF signature tool. Add digital signatures to PDF documents directly in your browser. Sign PDFs without uploading to servers. Fast, secure, and.";
 const toolPath = "/sign-pdf";
 
 export const metadata: Metadata = generateToolMetadata({

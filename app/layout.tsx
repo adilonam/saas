@@ -38,7 +38,8 @@ export const metadata: Metadata = {
   creator: "eprod",
   publisher: "eprod",
   alternates: {
-    canonical: "https://www.eprod.io",
+    // Homepage self-canonical lives on app/page.tsx so tool routes do not
+    // inherit https://www.eprod.io as their canonical URL.
     types: {
       "application/rss+xml": "https://www.eprod.io/blog/rss.xml",
     },
@@ -46,7 +47,6 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://www.eprod.io",
     siteName: "eprod",
     title: "eProd – Free Online Productivity Tools (No Sign-Up)",
     description:

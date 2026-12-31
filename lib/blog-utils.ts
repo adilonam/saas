@@ -102,6 +102,21 @@ const TOOL_MAP: Record<string, RelatedTool> = {
     title: "ROI Calculator",
     description: "Estimate return on investment for projects and proposals"
   },
+  "ad-roi-calculator": {
+    slug: "ad-roi-calculator",
+    title: "Ad ROI Calculator",
+    description: "Estimate return from advertising spend and revenue"
+  },
+  "profit-margin-calculator": {
+    slug: "profit-margin-calculator",
+    title: "Profit Margin Calculator",
+    description: "Calculate gross margin from cost and selling price"
+  },
+  "breakeven-calculator": {
+    slug: "breakeven-calculator",
+    title: "Break-even Calculator",
+    description: "Find units needed to cover fixed and variable costs"
+  },
   "task-prioritizer": {
     slug: "task-prioritizer",
     title: "Task Prioritizer",

@@ -4,6 +4,43 @@ This file tracks SEO improvements and optimizations made to eprod.io.
 
 ---
 
+## 2026-12-31 - Canonical Inheritance Fix, llms Hygiene, ROI Guide
+
+Based on GSC domain property (through Dec 29): last 7d 2 vs 1 clicks / 677 vs 618 impr / avg pos 16.8 vs 10.3; last 28d 8 vs 5 clicks / 3,284 vs 3,432 impr / avg pos 16.9 vs 20.9. Top impression pages include `/`, leverage, timezone planner, time calculator, countdown, pWin. Blog index indexed (last crawled 2026-11-23); inspected guides still Discovered–not indexed or Unknown. Live audit: ~225 tool routes rendered homepage canonical (`https://www.eprod.io`) because root layout forced it; many also inherited homepage title/description. Site remains free / no signup. No invented statistics. Dec 27 CTR titles on top tools left unchanged.
+
+### Canonical / metadata (indexing blocker)
+
+- Removed homepage `alternates.canonical` (and homepage `og:url`) from root `app/layout.tsx`; homepage self-canonical now lives only on `app/page.tsx`
+- Added/upgraded `generateToolMetadata` layouts (self-canonical on `https://www.eprod.io/{path}`, accurate title ≤60 with `| eProd` template, ~140–160 char descriptions, WebApplication JSON-LD) for every tool route that previously inherited the homepage canonical—including `/roi-calculator` and `/regex-tester`
+- Did **not** rewrite titles on top GSC tool pages already using dedicated metadata from Dec 27
+
+### llms.txt / llms-full.txt
+
+- Rebuilt both files to list **only live** tool and guide URLs (every listed tool path has a `page.tsx`)
+- Removed phantom trading/SEO slugs that were not real routes
+- Included all seeded blog guides plus the new ROI guide; **Recently updated: 2026-12-31**
+
+### Blog crawl discovery
+
+- Confirmed `/blog` still SSR-lists every published post (page size 100, plain `<a href>`)
+- Confirmed `/blog/[slug]` still SSR-renders Related Guides + Article + BreadcrumbList (+ FAQPage when FAQ present)
+- Sitemap blog `lastmod` still uses DB `updatedAt` (no mass bump); tool `lastmod` bumped only for routes whose metadata layouts changed
+
+### New Blog Article
+
+- **How to Calculate ROI (Return on Investment): Formula, Examples and a Free Calculator** → `/blog/how-to-calculate-roi`
+- Answer-first TL;DR, formula, hypothetical worked examples, annualized ROI, ROI vs other metrics, mistakes, FAQ + FAQPage/Article JSON-LD via existing blog renderer
+- Linked from `/roi-calculator` (inline + ToolGuideLinks); also mapped for ad-roi / profit-margin / break-even
+- Seed: `scripts/blog-calculate-roi-article.json`; footer Guides hub updated; llms.txt / llms-full.txt updated
+
+### Content Guidelines Followed
+
+- Site remains fully free (no subscriptions / sign-in)
+- No invented statistics, user counts, reviews, or benchmarks
+- Feature claims match tool behavior
+
+---
+
 ## 2026-12-19 - Tool Metadata Gaps, Cold Outreach Guide, Blog Crawl Links
 
 Based on GSC domain property (through Dec 18): last 7d 1 click / 764 impr / 0.13% CTR / pos 15.64; last 28d 9 clicks / 3,985 impr / 0.23% CTR / pos 18.27. Blog index indexed; inspected guides still Discovered–not indexed or Unknown. Live audit: `/ai-cold-outreach`, `/pdf-to-image`, `/barcode-generator` falling back to homepage title/meta (no FAQPage). Site remains free / no signup. No invented statistics.

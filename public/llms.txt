@@ -4,19 +4,11 @@
 
 eprod (also known as eprod.io / eProd / e-prod) provides free online tools for productivity, business, and personal use. Free—no signup and no subscription.
 
-Recently updated: 2026-12-29
+Recently updated: 2026-12-31
 
 ## About
 
-eProd is a comprehensive collection of free online utilities including:
-- PDF tools (sign, merge, convert, compress, OCR, translate)
-- Calculators (financial, trading, conversion, health)
-- Generators (content, code, design)
-- Converters (file formats, units, data)
-- AI-powered tools (summarization, text generation, image analysis)
-- Developer tools (regex, API formatters, code helpers)
-- Business tools (ROI calculators, marketing analytics)
-- Trading tools (position sizing, risk calculators, backtesting)
+eProd is a collection of free online utilities including PDF tools, calculators, generators, converters, AI helpers, developer utilities, business metrics tools, and trading calculators.
 
 ## Feeds
 
@@ -26,152 +18,127 @@ eProd is a comprehensive collection of free online utilities including:
 ## Top Tools
 
 ### File Sharing
-- Encrypted Share: https://www.eprod.io/share - Free end-to-end encrypted file & text sharing via 6-digit room codes or QR; encrypted relay; up to 20 GB; no database storage; no sign-up; guide: https://www.eprod.io/blog/how-to-send-files-without-signing-up
+- Free Encrypted File & Text Sharing – No Sign-Up: https://www.eprod.io/share - Free Free Encrypted File & Text Sharing – No Sign-Up on eProd—no signup.
 
 ### PDF Tools
-- Sign PDF: https://www.eprod.io/sign-pdf - Digital signature for PDF documents; FAQ + guides for signing and merging PDFs
-- Merge PDF: https://www.eprod.io/merge-pdf - Combine multiple PDFs into one; FAQ + guides for merge, PDF to image, and sign PDF
-- PDF to Image: https://www.eprod.io/pdf-to-image - Free PDF to image converter; convert PDF to PNG online in the browser—no signup; guide: https://www.eprod.io/blog/how-to-convert-pdf-to-image
-- PDF to Word: https://www.eprod.io/pdf-to-word - Free PDF to Word converter; upload PDF → editable .docx—no signup; FAQ + guides for compress / PDF to image
-- Summarize PDF: https://www.eprod.io/summarize-pdf - Free AI PDF summarizer; summarize PDF online in the browser—no signup; FAQ + compress / PDF to image guides
-- Generate PDF: https://www.eprod.io/generate-pdf - Free online PDF generator; create PDFs from a prompt via LaTeX compile—no signup; FAQ + related PDF tools
-- Compress PDF: https://www.eprod.io/compress-pdf - Free Compress PDF online; reduce PDF file size with quality presets—no signup; guide: https://www.eprod.io/blog/how-to-compress-a-pdf-online
-- Job Application Tracker: https://www.eprod.io/job-application-tracker - Free job application tracker; stages, dates, contacts in browser + CSV export—no signup; links to resume bullet guide
+- Sign PDF Online: https://www.eprod.io/sign-pdf - Free online PDF signature tool. Add digital signatures to PDF documents directly in your browser. Sign PDFs without…
+- Merge PDF – Combine Multiple PDFs Online (Free): https://www.eprod.io/merge-pdf - Free PDF merger tool. Combine multiple PDF files into one document online. Merge PDFs in any order quickly and…
+- PDF to Image Converter – Convert PDF to PNG Online Free: https://www.eprod.io/pdf-to-image - Free PDF to Image Converter – Convert PDF to PNG Online Free on eProd—no signup.
+- PDF to Word Converter – Free Online Tool: https://www.eprod.io/pdf-to-word - Free PDF to Word Converter – Free Online Tool on eProd—no signup.
+- Summarize PDF Free Online – AI PDF Summarizer: https://www.eprod.io/summarize-pdf - Free Summarize PDF Free Online – AI PDF Summarizer on eProd—no signup.
+- Free Online PDF Generator – Create PDFs: https://www.eprod.io/generate-pdf - Free Free Online PDF Generator – Create PDFs on eProd—no signup.
+- Compress PDF Online – Reduce PDF File Size: https://www.eprod.io/compress-pdf - Free Compress PDF Online – Reduce PDF File Size on eProd—no signup.
+- Free Job Application Tracker – No Sign-Up: https://www.eprod.io/job-application-tracker - Free Free Job Application Tracker – No Sign-Up on eProd—no signup.
 
 ### Calculators
-- Age Calculator: https://www.eprod.io/age-calculator - Exact age in years, months, and days from a birth date
-- BMI Calculator: https://www.eprod.io/bmi-calculator - Body Mass Index calculator
-- Compound Interest Calculator: https://www.eprod.io/compound-interest-calculator
-- pWin Calculator / Win Probability: https://www.eprod.io/win-probability-calculator - Free pWin calculator / win probability calculator; calculate odds of winning from scorecard, W/L record, or decimal odds; guide: https://www.eprod.io/blog/how-to-calculate-pwin-for-bids-and-proposals
-- ROI Calculator: https://www.eprod.io/roi-calculator
-- Leverage Calculator: https://www.eprod.io/leverage-margin-calculator - Free leverage calculator / calculate leverage / leverage trading calculator / stock leverage calculator / leverage ratio calculator (forex, CFD, crypto, stocks)—formulas, leverage-to-margin % table, worked examples, FAQ; guide: https://www.eprod.io/blog/how-to-calculate-leverage-in-trading
-- Churn Rate Calculator: https://www.eprod.io/churn-rate-calculator - Free churn rate calculator / churn calculator (customer or gym) with formula, worked examples, optional revenue impact; guide: https://www.eprod.io/blog/how-to-calculate-churn-rate
-- Time Calculator: https://www.eprod.io/time-calculator - Free date & time duration calculator / elapsed time calculator / time since calculator—add & subtract hours and minutes; guides: https://www.eprod.io/blog/how-to-calculate-elapsed-time and https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
-- Countdown Maker & Generator: https://www.eprod.io/countdown-timer-generator - Free countdown maker / online countdown generator / countdown clock generator / countdown creator; live timer, shareable link, and website embed; guides: https://www.eprod.io/blog/how-to-create-a-countdown-timer and https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
-- Time Zone Meeting Planner: https://www.eprod.io/timezone-meeting-planner - Free time zone meeting planner / time zone meeting scheduler / international meeting planner; see every local clock for one moment; guides: https://www.eprod.io/blog/how-to-schedule-meetings-across-time-zones and https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
-- Work Hours Calculator: https://www.eprod.io/work-hours-calculator - Free work hours calculator; start/end/break → net and decimal hours; overnight shifts
-- Habit Streak Tracker: https://www.eprod.io/habit-streak-tracker - Free habit streak tracker / streak tracking online; start date + last completed; guides for weekly time-blocking, resolutions, and streaks
-- Goal Progress Tracker: https://www.eprod.io/goal-progress-tracker - Free goal progress tracker with percent-complete bar; guide: https://www.eprod.io/blog/how-to-set-new-years-resolutions
-- Goal Breakdown Planner: https://www.eprod.io/goal-breakdown-planner - Break a big goal into milestones and tasks; guides for resolutions + weekly time-blocking
-- Habit Chain Calendar: https://www.eprod.io/habit-chain-calendar - Mark daily habit completions on a calendar chain; guide: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
-- Daily Planner: https://www.eprod.io/daily-planner - Simple day plan from priorities; guide: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
-- Daily Time Block Planner: https://www.eprod.io/daily-time-block-planner - Free time blocking planner with labeled start and end times; guide: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
-- Weekly Calendar Notes: https://www.eprod.io/weekly-calendar-notes - Free weekly planner notes grid; guide: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
-- 2027 Calendar: https://www.eprod.io/2027-calendar - Full-year printable calendar; guides for weekly time-blocking + resolutions
-- Christmas Countdown: https://www.eprod.io/christmas-countdown
-- New Year Countdown: https://www.eprod.io/new-year-countdown - Live countdown to January 1, 2027; guides for countdown + resolutions
+- Age Calculator – Exact Age in Years, Months, Days: https://www.eprod.io/age-calculator - Free Age Calculator – Exact Age in Years, Months, Days on eProd—no signup.
+- BMI Calculator – Body Mass Index Check (Free): https://www.eprod.io/bmi-calculator - Calculate your Body Mass Index (BMI) from weight and height. See your category and healthy weight range. Free BMI…
+- Compound Interest Calculator: https://www.eprod.io/compound-interest-calculator - Free Compound Interest Calculator on eProd. Future value and interest with compound frequency. Runs in your browser…
+- pWin Calculator – Free Win Probability Calculator: https://www.eprod.io/win-probability-calculator - Free pWin Calculator – Free Win Probability Calculator on eProd—no signup.
+- ROI Calculator: https://www.eprod.io/roi-calculator - Free ROI calculator. Enter initial investment and final value to get ROI percent plus dollar gain or loss. No signup…
+- Leverage Calculator – Margin & Ratio Tool: https://www.eprod.io/leverage-margin-calculator - Free Leverage Calculator – Margin & Ratio Tool on eProd—no signup.
+- Customer Churn Rate Calculator – Free SaaS Tool: https://www.eprod.io/churn-rate-calculator - Free Customer Churn Rate Calculator – Free SaaS Tool on eProd—no signup.
+- Date & Time Duration Calculator – Free: https://www.eprod.io/time-calculator - Free Date & Time Duration Calculator – Free on eProd—no signup.
+- Countdown Maker – Online Timer Generator: https://www.eprod.io/countdown-timer-generator - Free Countdown Maker – Online Timer Generator on eProd—no signup.
+- Time Zone Meeting Planner & Scheduler: https://www.eprod.io/timezone-meeting-planner - Free Time Zone Meeting Planner & Scheduler on eProd—no signup.
+- Work Hours Calculator – Hours Worked with Breaks: https://www.eprod.io/work-hours-calculator - Free Work Hours Calculator – Hours Worked with Breaks on eProd—no signup.
+- Habit Streak Tracker – Free Online Streak Tracking: https://www.eprod.io/habit-streak-tracker - Free Habit Streak Tracker – Free Online Streak Tracking on eProd—no signup.
+- Goal Progress Tracker – Free Progress Bar Calculator: https://www.eprod.io/goal-progress-tracker - Free Goal Progress Tracker – Free Progress Bar Calculator on eProd—no signup.
+- Goal Breakdown Planner – Free AI Goal Planner: https://www.eprod.io/goal-breakdown-planner - Free goal breakdown planner. Turn a big goal into milestones, tasks, and a practical sequence of actions for your…
+- Habit Chain Calendar – Free Daily Habit Tracker: https://www.eprod.io/habit-chain-calendar - Free habit chain calendar. Mark the days you complete a habit and keep a running streak in your browser, with no…
+- Daily Planner Generator – Free Day Planner: https://www.eprod.io/daily-planner - Free daily planner generator. Create a simple day plan from your priorities, organize your tasks, and schedule your…
+- Daily Time Block Planner – Free Time Blocking: https://www.eprod.io/daily-time-block-planner - Free Daily Time Block Planner – Free Time Blocking on eProd—no signup.
+- Weekly Calendar Notes – Free Weekly Planner: https://www.eprod.io/weekly-calendar-notes - Free Weekly Calendar Notes – Free Weekly Planner on eProd—no signup.
+- Free Printable 2027 Calendar (PDF & Monthly): https://www.eprod.io/2027-calendar - Free Free Printable 2027 Calendar (PDF & Monthly) on eProd—no signup.
+- Christmas Countdown 2026: https://www.eprod.io/christmas-countdown - Free Christmas countdown timer. See exactly how many days, hours, minutes, and seconds until Christmas 2026.…
+- New Year 2027 Countdown Timer – Live Clock: https://www.eprod.io/new-year-countdown - Free New Year 2027 Countdown Timer – Live Clock on eProd—no signup.
 
 ### Generators
-- YouTube Title Generator: https://www.eprod.io/youtube-title-generator
-- Hashtag Generator: https://www.eprod.io/hashtag-generator
-- Password Generator: https://www.eprod.io/password-generator
-- QR Code Generator: https://www.eprod.io/qr-generate
-- Barcode Generator: https://www.eprod.io/barcode-generator - Free barcode generator online; create CODE128/EAN/UPC barcode PNG—no signup
-- ZIP Create: https://www.eprod.io/zip-create - Free online ZIP creator; create ZIP file online from multiple files—no signup
-- Acceptance Criteria Generator: https://www.eprod.io/acceptance-criteria-generator
-- Team Shuffler: https://www.eprod.io/team-shuffler - Free random team generator; split a name list into fair groups
+- YouTube Title Generator: https://www.eprod.io/youtube-title-generator - Free YouTube Title Generator: Generate YouTube titles. Free YouTube Title Generator in your browser on eProd. No…
+- Hashtag Generator: https://www.eprod.io/hashtag-generator - Free hashtag generator for social posts. Build relevant tag ideas for Instagram, TikTok, and more on eProd. No…
+- Password Generator: https://www.eprod.io/password-generator - Free password generator. Create strong random passwords with length and character options in your browser. No signup…
+- Text QR Generator: https://www.eprod.io/qr-generate - Free QR code generator. Create a downloadable QR image from any text or URL in your browser on eProd. No signup or…
+- Free Barcode Generator Online – Create Barcode PNG: https://www.eprod.io/barcode-generator - Free Free Barcode Generator Online – Create Barcode PNG on eProd—no signup.
+- Free Online ZIP Creator – Create ZIP File Online: https://www.eprod.io/zip-create - Free Free Online ZIP Creator – Create ZIP File Online on eProd—no signup.
+- Acceptance Criteria Generator – User Stories (Free): https://www.eprod.io/acceptance-criteria-generator - Free acceptance criteria generator for user stories. Create Given/When/Then scenarios and engineering checklists.…
+- Team Shuffler – Free Random Team Generator: https://www.eprod.io/team-shuffler - Free Team Shuffler – Free Random Team Generator on eProd—no signup.
 
 ### Content Tools
-- YouTube Title Length Checker: https://www.eprod.io/youtube-title-length-checker - Free YouTube title length checker / character counter (including emoji) against the 100-character limit
-- Resume Bullet Point Generator: https://www.eprod.io/ai-resume-bullet - Free resume bullet point generator / AI resume bullet points (action verb + task + result; labelled examples + FAQ); guide: https://www.eprod.io/blog/how-to-write-resume-bullet-points
-- LinkedIn Headline Combiner: https://www.eprod.io/linkedin-headline-combiner - Free LinkedIn headline combiner / LinkedIn headline generator—merge role, specialty, and proof into one clear profile headline
-- AI Cold Outreach Writer: https://www.eprod.io/ai-cold-outreach - Free AI cold outreach email generator / free cold email writer / cold outreach drafter—personalized drafts, no signup
-- AI Email Subject Line Generator: https://www.eprod.io/ai-email-subject-line - Free AI email subject line generator / AI subject line generator—concise subject line ideas for newsletters, launches, and outreach
-- Headline Improver: https://www.eprod.io/headline-improver - Tighten short marketing headlines and titles
-- Keyword Density Checker: https://www.eprod.io/keyword-density-checker
-- Meta Description Generator: https://www.eprod.io/meta-description-generator
-- Text Summarizer: https://www.eprod.io/text-summarizer
+- YouTube Title Length Checker – Free Character Counter: https://www.eprod.io/youtube-title-length-checker - Free YouTube Title Length Checker – Free Character Counter on eProd—no signup.
+- Resume Bullet Point Generator – Free AI Bullets: https://www.eprod.io/ai-resume-bullet - Free Resume Bullet Point Generator – Free AI Bullets on eProd—no signup.
+- LinkedIn Headline Combiner – Free LinkedIn Headline Generator: https://www.eprod.io/linkedin-headline-combiner - Free LinkedIn Headline Combiner – Free LinkedIn Headline Generator on eProd—no signup.
+- AI Cold Outreach Email Generator – Free Cold Email Writer: https://www.eprod.io/ai-cold-outreach - Free AI Cold Outreach Email Generator – Free Cold Email Writer on eProd—no signup.
+- AI Email Subject Line Generator – Free: https://www.eprod.io/ai-email-subject-line - Free AI Email Subject Line Generator – Free on eProd—no signup.
+- Headline Improver: https://www.eprod.io/headline-improver - Free Headline Improver on eProd. Use this online tool in your browser—no signup, no install, no subscription. Free…
+- Keyword Density Checker: https://www.eprod.io/keyword-density-checker - Free Keyword Density Checker on eProd. Count how often a keyword appears relative to total words (phrase-aware).…
+- Meta Description Generator: https://www.eprod.io/meta-description-generator - Free Meta Description Generator on eProd. From your page title and content summary, get several meta description…
+- Text Summarizer: https://www.eprod.io/text-summarizer - Free AI text summarizer. Paste long copy and get a shorter summary in your browser on eProd. No signup or install…
 
 ### Developer Tools
-- Regex Tester: https://www.eprod.io/regex-tester - Test regular expressions
-- JSON to CSV: https://www.eprod.io/json-to-csv - Convert JSON to CSV format
-- API Response Formatter: https://www.eprod.io/api-response-formatter - Free JSON / API response formatter; pretty-print or minify in the browser—no signup
-- JWT Decoder: https://www.eprod.io/jwt-decoder
-- SQL Formatter: https://www.eprod.io/sql-formatter
+- Regex Tester: https://www.eprod.io/regex-tester - Free online regex tester. Test regular expressions against sample text, review matches, and debug patterns. No…
+- JSON to CSV: https://www.eprod.io/json-to-csv - Convert JSON (array of objects) to CSV for export or spreadsheets. Paste and convert instantly. Free on eProd—runs…
+- API Response Formatter – Pretty Print JSON Online: https://www.eprod.io/api-response-formatter - Free API Response Formatter – Pretty Print JSON Online on eProd—no signup.
+- JWT Token Decoder: https://www.eprod.io/jwt-decoder - Free JWT token decoder. Inspect header and payload claims from a JSON Web Token in your browser on eProd. No signup…
+- SQL Formatter: https://www.eprod.io/sql-formatter - Free SQL formatter online. Pretty-print SQL for MySQL, Postgres, and similar dialects in your browser on eProd. No…
 
 ### Business & Marketing
-- CAC Calculator: https://www.eprod.io/cac-calculator - Customer acquisition cost
-- ROAS Calculator: https://www.eprod.io/roas-calculator - Return on ad spend
-- LTV Calculator: https://www.eprod.io/ltv-calculator - Customer lifetime value
-- Ad ROI Calculator: https://www.eprod.io/ad-roi-calculator
-- Meta Ad Primary Text Generator: https://www.eprod.io/primary-text-generator-meta - Free Meta / Facebook ad primary text planner; estimate primary text variants across funnels and audiences—no signup
+- Cac Calculator: https://www.eprod.io/cac-calculator - Free Cac Calculator on eProd. Use this online tool in your browser—no signup, no install, no subscription. Free on…
+- Roas Calculator: https://www.eprod.io/roas-calculator - Free Roas Calculator on eProd. Use this online tool in your browser—no signup, no install, no subscription. Free on…
+- Ltv Calculator: https://www.eprod.io/ltv-calculator - Free Ltv Calculator on eProd. Use this online tool in your browser—no signup, no install, no subscription. Free on…
+- Ad ROI Calculator: https://www.eprod.io/ad-roi-calculator - Free ad ROI calculator. Estimate return from ad spend using revenue and advertising cost in your browser. No signup…
+- Meta Ad Primary Text Generator – Free Ad Copy: https://www.eprod.io/primary-text-generator-meta - Free Meta Ad Primary Text Generator – Free Ad Copy on eProd—no signup.
+- Profit Margin Calculator: https://www.eprod.io/profit-margin-calculator - Gross profit, margin %, and markup % from cost and selling price. Free Profit Margin Calculator online at eProd—no…
+- Break-even Calculator: https://www.eprod.io/breakeven-calculator - Find how many units you need to sell to cover fixed and variable costs. Break-even point and revenue. Free on…
 
 ### Trading Tools
-- Position Size Calculator: https://www.eprod.io/position-size-calculator
-- Risk Reward Ratio Calculator: https://www.eprod.io/risk-reward-ratio-calculator
-- Forex Position Size Calculator: https://www.eprod.io/forex-position-size-calculator
-- Kelly Criterion Calculator: https://www.eprod.io/kelly-criterion-calculator
+- Position Size Calculator: https://www.eprod.io/position-size-calculator - Free Position Size Calculator on eProd. Use this online tool in your browser—no signup, no install, no subscription.…
+- Risk-Reward Ratio Calculator: https://www.eprod.io/risk-reward-ratio-calculator - Free Risk-Reward Ratio Calculator on eProd. Use this online tool in your browser—no signup, no install, no…
+- Forex Position Size Calculator: https://www.eprod.io/forex-position-size-calculator - Free Forex Position Size Calculator on eProd. Lot size from account balance, risk %, and stop loss in pips. Runs in…
+- Kelly Criterion Calculator: https://www.eprod.io/kelly-criterion-calculator - Free Kelly Criterion Calculator on eProd. Use this online tool in your browser—no signup, no install, no…
 
 ## Key Features
 
-All tools are:
-- Free to use (no payment, subscription, or signup required)
-- Browser-based (no installation needed)
-- Privacy-focused (client-side processing when possible)
-- Mobile-friendly (responsive design)
-
-## Use Cases
-
-### For Content Creators
-Check YouTube title lengths, generate hashtags, optimize meta descriptions, create content outlines
-
-### For Developers
-Format code, test regex patterns, convert data formats, decode tokens, generate documentation
-
-### For Marketers
-Calculate marketing metrics (CAC, LTV, ROAS), analyze campaign performance, optimize budgets
-
-### For Traders
-Calculate position sizes, analyze risk/reward, track performance, backtest strategies
-
-### For Business
-Calculate ROI, analyze financial metrics, plan budgets, generate reports
-
-## API
-
-Most tools work entirely in the browser. Core tools and listed AI generators do not require signup.
+All tools are free to use (no payment, subscription, or signup), browser-based, privacy-focused when processing stays client-side, and mobile-friendly.
 
 ## Guides
 
-- How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking — Answer-first weekly planning and time-blocking for 2027: one primary outcome, deep-work blocks, habit floor, Friday review, FAQ—plus free daily time block planner, weekly calendar notes, 2027 calendar, daily planner, habit streak tracker, time calculator, countdown timer, and timezone meeting planner
-- How to Set New Year's Resolutions You'll Actually Keep (2027 Goal Planning Guide): https://www.eprod.io/blog/how-to-set-new-years-resolutions — Answer-first method: fewer goals, SMART-style rewrite, weekly actions, habit streaks, what to do after a miss—plus free goal breakdown, progress tracker, habit streak, daily planner, New Year countdown, and 2027 calendar
-- How to Calculate Elapsed Time: Hours, Minutes, and Days (Free Calculator): https://www.eprod.io/blog/how-to-calculate-elapsed-time — Answer-first elapsed time formula (End − Start), same-day / overnight / multi-day examples, methods table, FAQ—plus free time calculator, work hours, age calculator, and timezone meeting planner
-- How to Compress a PDF Online Without Losing Quality (Free, No Sign-Up): https://www.eprod.io/blog/how-to-compress-a-pdf-online — Answer-first guide to compress PDF online / reduce PDF file size for email or uploads, quality presets, methods table, FAQ—plus free Compress PDF, merge, PDF to Word, PDF to image, and Sign PDF
-- How to Convert PDF to Image (PNG & JPG) Online for Free: https://www.eprod.io/blog/how-to-convert-pdf-to-image — Step-by-step convert PDF to image / PDF to PNG online free, PNG vs JPG table, quality tips, privacy notes, FAQ—plus free PDF to image, merge, sign, and ZIP tools
-- How to Write a Cold Outreach Email (Frameworks, Examples & Checklist): https://www.eprod.io/blog/how-to-write-a-cold-outreach-email — Cold outreach structure, PAS / BAB / 3-sentence frameworks, illustrative templates, mistakes, checklist, FAQ—plus free AI cold outreach writer
-- How to Write a LinkedIn Headline (Formulas + Examples): https://www.eprod.io/blog/how-to-write-a-linkedin-headline — LinkedIn headline formulas, illustrative examples by role, character-limit note from LinkedIn’s Talent Blog (220), mistakes to avoid, FAQ—plus free LinkedIn headline combiner
-- How to Calculate the Duration Between Two Dates and Times: https://www.eprod.io/blog/how-to-calculate-duration-between-dates — Manual steps, spreadsheet formulas, worked examples, and FAQ for calculate duration / hours between two dates—plus free time calculator
-- Stock vs Forex vs Crypto Leverage: How to Calculate Leverage Ratio, Margin and Position Size: https://www.eprod.io/blog/leverage-ratio-stocks-forex-crypto — Same leverage-ratio formulas across stocks, forex, and crypto with illustrative examples, risk caveats, and FAQ—plus free leverage calculator
-- How to Calculate Work Hours (Start Time, End Time, Breaks and Overtime): https://www.eprod.io/blog/how-to-calculate-work-hours — Formula for hours worked with breaks, decimal hours, overnight shifts, overtime check, illustrative examples, FAQ—plus free work hours calculator
-- How to Track a Habit Streak (and Actually Keep It Going): https://www.eprod.io/blog/how-to-track-a-habit-streak — Practical streak tracking with start/last-completed dates, illustrative example, tips after a miss, FAQ—plus free habit streak tracker and goal progress tracker
-- How to Calculate Customer Retention Rate (and How It Relates to Churn): https://www.eprod.io/blog/how-to-calculate-customer-retention-rate — Customer retention rate formula, retention vs churn, SaaS and gym/membership worked examples, common mistakes, FAQ—plus free churn calculator
-- How to Split a Group into Random Teams (Fair, Fast, Free): https://www.eprod.io/blog/how-to-split-a-group-into-random-teams — Methods for random teams (counting off, drawing names, generator), odd numbers, skill balance, classrooms/sports/workshops—plus a free Team Shuffler
-- How to Write Email Subject Lines That Get Opened (With a Free AI Generator): https://www.eprod.io/blog/how-to-write-email-subject-lines — Practical formula, good vs weak examples, length tips, and FAQ—plus a free AI email subject line generator
-- How to Schedule Meetings Across Time Zones: https://www.eprod.io/blog/how-to-schedule-meetings-across-time-zones — Find overlap hours, use UTC as a reference, avoid daylight saving mistakes, and plan fair rotating slots—with a free time zone meeting planner
-- How to Add and Subtract Time (Hours and Minutes): https://www.eprod.io/blog/how-to-add-and-subtract-time — Learn how to add and subtract time in hours and minutes—carrying, borrowing, crossing midnight, decimal hours, and worked examples. Free time calculator linked
-- How to Write Resume Bullet Points (Formula + Examples): https://www.eprod.io/blog/how-to-write-resume-bullet-points — Learn how to write resume bullet points with a clear formula, illustrative before/after examples, tips by role, and FAQ—plus a free AI resume bullet point generator
-- How to Create a Countdown Timer (for a Website, Event or Launch): https://www.eprod.io/blog/how-to-create-a-countdown-timer — Practical steps to create a free countdown timer for a website, event, or launch—shareable link, embed tips, and FAQ. No signup required
-- How to Calculate pWin (Probability of Win) for Bids and Proposals: https://www.eprod.io/blog/how-to-calculate-pwin-for-bids-and-proposals — Learn how to calculate pWin for bids and proposals with a weighted scorecard, an illustrative example, and bid/no-bid tips—plus a free pWin calculator
-- How to Calculate Leverage in Trading (Formula, Margin & Examples): https://www.eprod.io/blog/how-to-calculate-leverage-in-trading — Learn how to calculate leverage and margin in trading with clear formulas and worked examples. Covers profit on margin, CFDs, and portfolio exposure—plus a free calculator
-- How to Calculate Churn Rate: Formula, Examples & Free Calculator: https://www.eprod.io/blog/how-to-calculate-churn-rate — Learn how to calculate customer churn rate with step-by-step examples. Includes churn rate formula, worked examples, and tips to reduce churn for SaaS, gyms, and subscription businesses
-- Daily Time Block Planner: https://www.eprod.io/daily-time-block-planner - Free time blocking planner with labeled start and end times; guide: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
-- Weekly Calendar Notes: https://www.eprod.io/weekly-calendar-notes - Free weekly planner notes grid; guide: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
-- 2027 Calendar: Full Year View with Holidays: https://www.eprod.io/blog/2027-calendar-guide — View complete 2027 calendar with all 12 months. Track holidays, plan events, and see the full year at a glance. Free printable calendar
-- Black Friday Calculator: Calculate Sale Discounts Instantly: https://www.eprod.io/blog/black-friday-discount-calculator — Free Black Friday discount calculator. Calculate percentage off, final price, and savings instantly. Compare deals and maximize your holiday shopping budget
-- New Year Countdown: Track Time Until 2027: https://www.eprod.io/blog/new-year-countdown-timer — Free New Year countdown to January 1st, 2027. Live timer showing days, hours, minutes, and seconds. Plan your celebrations and resolutions
-- Christmas Countdown: Track Days Until Christmas 2026: https://www.eprod.io/blog/christmas-countdown-timer — Free Christmas countdown showing days, hours, minutes, and seconds until Christmas. Live timer for December 25th. Track the holiday season
-- How to Organize Secret Santa: Complete Generator Guide: https://www.eprod.io/blog/secret-santa-generator-guide — Learn how to organize Secret Santa with our free generator. Create assignments, add exclusions, and share results instantly. Perfect for families and teams
-- How to Send Files Between Devices Without Signing Up: https://www.eprod.io/blog/how-to-send-files-without-signing-up — Learn how to share files securely between devices using room codes and QR codes. End-to-end encrypted, no signup required. Free and instant
-- Free Online Productivity Tools: Complete Guide for 2026: https://www.eprod.io/blog/productivity-tools-guide — Discover the best free online productivity tools for 2026. Complete guide to calculators, PDF tools, generators, and more to boost your efficiency
-- AI Writing Tools Guide: Boost Productivity in 2026: https://www.eprod.io/blog/ai-writing-tools-guide — Discover how AI writing tools can boost your productivity. Learn about email subject lines, resume bullets, and content generation with free AI tools
-- How to Merge PDF Files: Complete Guide (Free Methods): https://www.eprod.io/blog/merge-pdf-files-guide — Learn how to combine multiple PDF files into one document. Free methods for desktop, mobile, and online. No software installation required
-- How to Calculate Age Accurately (Days, Months & Years): https://www.eprod.io/blog/calculate-age-accurately — Learn how to calculate exact age in years, months, and days. Includes leap years, time zones, and practical examples for all age calculation scenarios
-- How to Sign PDF Documents Online (Free & Secure): https://www.eprod.io/blog/how-to-sign-pdf-documents — Learn how to digitally sign PDF documents online for free. Secure, legal, and works on any device. No software installation required
-- YouTube Title Length: Complete Guide for 2026: https://www.eprod.io/blog/youtube-title-length-guide — Learn the optimal YouTube title length, character limits, and best practices to maximize views and engagement in 2026
-- Writing Effective Acceptance Criteria: Complete Guide: https://www.eprod.io/blog/acceptance-criteria-guide — Learn how to write clear, testable acceptance criteria for user stories. Includes templates, examples, and best practices for agile teams
+- How to Calculate ROI (Return on Investment): Formula, Examples and a Free Calculator: https://www.eprod.io/blog/how-to-calculate-roi — Learn how to calculate ROI with a plain formula, worked examples, annualized ROI, and common mistakes. Free ROI calculator on eProd—no…
+- How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking — Plan your week in 2027 with time-blocking: pick one priority, schedule deep work, protect a habit, and review on Friday. Free planner…
+- How to Set New Year's Resolutions You'll Actually Keep (2027 Goal Planning Guide): https://www.eprod.io/blog/how-to-set-new-years-resolutions — Set 2027 New Year's resolutions you'll keep: fewer goals, SMART-style steps, weekly actions, habit streaks, and what to do after a…
+- How to Calculate Elapsed Time: Hours, Minutes, and Days (Free Calculator): https://www.eprod.io/blog/how-to-calculate-elapsed-time — Calculate elapsed time with End − Start. Same-day, overnight, and multi-day examples, comparison table, and FAQ—plus a free time…
+- How to Compress a PDF Online Without Losing Quality (Free, No Sign-Up): https://www.eprod.io/blog/how-to-compress-a-pdf-online — Compress a PDF online free without signing up. Step-by-step guide to reduce PDF file size for email or uploads, quality presets, a…
+- How to Convert PDF to Image (PNG & JPG) Online for Free: https://www.eprod.io/blog/how-to-convert-pdf-to-image — Convert PDF to image online for free. Step-by-step PDF to PNG (and JPG) without software, format tips, quality guidance, privacy notes,…
+- How to Write a Cold Outreach Email (Frameworks, Examples & Checklist): https://www.eprod.io/blog/how-to-write-a-cold-outreach-email — Learn how to write a cold outreach email with clear frameworks, illustrative templates by scenario, common mistakes, and a pre-send…
+- How to Write a LinkedIn Headline (Formulas + Examples): https://www.eprod.io/blog/how-to-write-a-linkedin-headline — Learn how to write a LinkedIn headline with clear formulas, illustrative examples by role, common mistakes, and FAQ—plus a free LinkedIn…
+- How to Calculate the Duration Between Two Dates and Times: https://www.eprod.io/blog/how-to-calculate-duration-between-dates — Learn how to calculate duration between two dates and times—manual steps, spreadsheet formulas, worked examples, and FAQ. Free time…
+- Stock vs Forex vs Crypto Leverage: How to Calculate Leverage Ratio, Margin and Position Size: https://www.eprod.io/blog/leverage-ratio-stocks-forex-crypto — Learn how to calculate leverage ratio, margin, and position size for stocks, forex, and crypto. Clear formulas, illustrative examples,…
+- How to Calculate Work Hours (Start Time, End Time, Breaks and Overtime): https://www.eprod.io/blog/how-to-calculate-work-hours — Learn how to calculate work hours from start and end time, subtract unpaid breaks, convert to decimal hours, and handle overnight…
+- How to Track a Habit Streak (and Actually Keep It Going): https://www.eprod.io/blog/how-to-track-a-habit-streak — Learn how to track a habit streak with a simple start-date method, an illustrative example, and practical tips to keep going—plus a free…
+- How to Calculate Customer Retention Rate (and How It Relates to Churn): https://www.eprod.io/blog/how-to-calculate-customer-retention-rate — Learn the customer retention rate formula, how retention relates to churn, and step-by-step worked examples for SaaS and gym…
+- How to Split a Group into Random Teams (Fair, Fast, Free): https://www.eprod.io/blog/how-to-split-a-group-into-random-teams — Learn how to split a group into random teams: counting off, drawing names, or a free team shuffler. Covers odd numbers, skill balance,…
+- How to Write Email Subject Lines That Get Opened (With a Free AI Generator): https://www.eprod.io/blog/how-to-write-email-subject-lines — Learn how to write email subject lines that get opened: a clear formula, good vs weak examples, length tips, and FAQ—plus a free AI…
+- How to Schedule Meetings Across Time Zones: https://www.eprod.io/blog/how-to-schedule-meetings-across-time-zones — Learn how to schedule a meeting across time zones: find overlap hours, avoid daylight saving mistakes, use UTC as a reference, and plan…
+- How to Add and Subtract Time (Hours and Minutes): https://www.eprod.io/blog/how-to-add-and-subtract-time — Learn how to add and subtract time in hours and minutes—carrying, borrowing, crossing midnight, decimal hours, and worked examples. Free…
+- How to Write Resume Bullet Points (Formula + Examples): https://www.eprod.io/blog/how-to-write-resume-bullet-points — Learn how to write resume bullet points with a clear formula, illustrative before/after examples, tips by role, and FAQ—plus a free AI…
+- How to Create a Countdown Timer (for a Website, Event or Launch): https://www.eprod.io/blog/how-to-create-a-countdown-timer — Practical steps to create a free countdown timer for a website, event, or launch—shareable link, embed tips, and FAQ. No signup required.
+- How to Calculate pWin (Probability of Win) for Bids and Proposals: https://www.eprod.io/blog/how-to-calculate-pwin-for-bids-and-proposals — Learn how to calculate pWin for bids and proposals with a weighted scorecard, an illustrative example, and bid/no-bid tips—plus a free…
+- How to Calculate Leverage in Trading (Formula, Margin & Examples): https://www.eprod.io/blog/how-to-calculate-leverage-in-trading — Learn how to calculate leverage and margin in trading with clear formulas and worked examples. Covers profit on margin, CFDs, and…
+- How to Calculate Churn Rate: Formula, Examples & Free Calculator: https://www.eprod.io/blog/how-to-calculate-churn-rate — Learn how to calculate customer churn rate with step-by-step examples. Includes churn rate formula, worked examples, and tips to reduce…
+- 2027 Calendar: Full Year View with Holidays: https://www.eprod.io/blog/2027-calendar-guide — View complete 2027 calendar with all 12 months. Track holidays, plan events, and see the full year at a glance. Free printable calendar.
+- Black Friday Calculator: Calculate Sale Discounts Instantly: https://www.eprod.io/blog/black-friday-discount-calculator — Free Black Friday discount calculator. Calculate percentage off, final price, and savings instantly. Compare deals and maximize your…
+- New Year Countdown: Track Time Until 2027: https://www.eprod.io/blog/new-year-countdown-timer — Free New Year countdown to January 1st, 2027. Live timer showing days, hours, minutes, and seconds. Plan your celebrations and resolutions.
+- Christmas Countdown: Track Days Until Christmas 2026: https://www.eprod.io/blog/christmas-countdown-timer — Free Christmas countdown showing days, hours, minutes, and seconds until Christmas. Live timer for December 25th. Track the holiday season.
+- How to Organize Secret Santa: Complete Generator Guide: https://www.eprod.io/blog/secret-santa-generator-guide — Learn how to organize Secret Santa with our free generator. Create assignments, add exclusions, and share results instantly. Perfect for…
+- How to Send Files Between Devices Without Signing Up: https://www.eprod.io/blog/how-to-send-files-without-signing-up — Learn how to share files securely between devices using room codes and QR codes. End-to-end encrypted, no signup required. Free and instant.
+- Free Online Productivity Tools: Complete Guide for 2026: https://www.eprod.io/blog/productivity-tools-guide — Discover the best free online productivity tools for 2026. Complete guide to calculators, PDF tools, generators, and more to boost your…
+- AI Writing Tools Guide: Boost Productivity in 2026: https://www.eprod.io/blog/ai-writing-tools-guide — Discover how AI writing tools can boost your productivity. Learn about email subject lines, resume bullets, and content generation with…
+- How to Merge PDF Files: Complete Guide (Free Methods): https://www.eprod.io/blog/merge-pdf-files-guide — Learn how to combine multiple PDF files into one document. Free methods for desktop, mobile, and online. No software installation required.
+- How to Calculate Age Accurately (Days, Months & Years): https://www.eprod.io/blog/calculate-age-accurately — Learn how to calculate exact age in years, months, and days. Includes leap years, time zones, and practical examples for all age…
+- How to Sign PDF Documents Online (Free & Secure): https://www.eprod.io/blog/how-to-sign-pdf-documents — Learn how to digitally sign PDF documents online for free. Secure, legal, and works on any device. No software installation required.
+- YouTube Title Length: Complete Guide for 2026: https://www.eprod.io/blog/youtube-title-length-guide — Learn the optimal YouTube title length, character limits, and best practices to maximize views and engagement in 2026.
+- Writing Effective Acceptance Criteria: Complete Guide: https://www.eprod.io/blog/acceptance-criteria-guide — Learn how to write clear, testable acceptance criteria for user stories. Includes templates, examples, and best practices for agile teams.
 
 Also browse https://www.eprod.io/blog for the full index and https://www.eprod.io/blog/rss.xml for the RSS feed.
-
 
 ## Contact
 

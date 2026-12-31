@@ -2,7 +2,7 @@ import { generateToolMetadata, generateJsonLd } from '@/lib/metadata-utils';
 import { Metadata } from 'next';
 
 const toolName = "Wealth Comparison Calculator";
-const toolDescription = "Free wealth comparison calculator. Compare your net worth to population percentiles and see where you stand. Calculate wealth distribution and financial standing relative to others.";
+const toolDescription = "Free wealth comparison calculator. Compare your net worth to population percentiles and see where you stand. Calculate wealth distribution and financial.";
 const toolPath = "/wealth-comparison-calculator";
 
 export const metadata: Metadata = generateToolMetadata({

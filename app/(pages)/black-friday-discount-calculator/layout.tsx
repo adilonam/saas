@@ -2,7 +2,7 @@ import { generateToolMetadata, generateJsonLd } from '@/lib/metadata-utils';
 import { Metadata } from 'next';
 
 const toolName = "Black Friday Discount Calculator";
-const toolDescription = "Free Black Friday discount calculator. Stack multiple discounts, compare deals, and calculate final prices with tax. Find the best Black Friday and Cyber Monday deals instantly.";
+const toolDescription = "Free Black Friday discount calculator. Stack multiple discounts, compare deals, and calculate final prices with tax. Find the best Black Friday and Cyber.";
 const toolPath = "/black-friday-discount-calculator";
 
 export const metadata: Metadata = generateToolMetadata({

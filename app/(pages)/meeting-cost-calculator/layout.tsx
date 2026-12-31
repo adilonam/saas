@@ -1,11 +1,42 @@
-import type { Metadata } from "next";
+import { generateToolMetadata, generateJsonLd } from "@/lib/metadata-utils";
+import { Metadata } from "next";
 
-export const metadata: Metadata = {
-  title: "Meeting Cost Calculator – eProd",
-  description:
-    "Estimate the cost of a meeting from hourly rates, headcount, and duration.",
-};
+const toolName = "Meeting Cost Calculator";
+const toolDescription = "Estimate the cost of a meeting from hourly rates, headcount, and duration. Free Meeting Cost Calculator in your browser on eProd. No account needed.";
+const toolPath = "/meeting-cost-calculator";
 
-export default function Layout({ children }: { children: React.ReactNode }) {
-  return children;
+export const metadata: Metadata = generateToolMetadata({
+  title: toolName,
+  description: toolDescription,
+  path: toolPath,
+  keywords: [
+    "meeting cost hourly rate attendees duration estimate",
+    "meeting cost calculator",
+    "free online tool",
+    "no signup"
+  ],
+  category: "Calculators",
+});
+
+export default function MeetingCostCalculatorLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  const jsonLd = generateJsonLd({
+    name: toolName,
+    description: toolDescription,
+    url: `https://www.eprod.io${toolPath}`,
+    applicationCategory: "UtilitiesApplication",
+  });
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      {children}
+    </>
+  );
 }

@@ -104,6 +104,42 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
       title: "How to Calculate Customer Retention Rate (and How It Relates to Churn)",
     },
   ],
+  "roi-calculator": [
+    {
+      slug: "how-to-calculate-roi",
+      title:
+        "How to Calculate ROI (Return on Investment): Formula, Examples and a Free Calculator",
+    },
+    {
+      slug: "how-to-calculate-churn-rate",
+      title: "How to Calculate Churn Rate: Formula, Examples & Free Calculator",
+    },
+    {
+      slug: "how-to-calculate-pwin-for-bids-and-proposals",
+      title: "How to Calculate pWin (Probability of Win) for Bids and Proposals",
+    },
+  ],
+  "ad-roi-calculator": [
+    {
+      slug: "how-to-calculate-roi",
+      title:
+        "How to Calculate ROI (Return on Investment): Formula, Examples and a Free Calculator",
+    },
+  ],
+  "profit-margin-calculator": [
+    {
+      slug: "how-to-calculate-roi",
+      title:
+        "How to Calculate ROI (Return on Investment): Formula, Examples and a Free Calculator",
+    },
+  ],
+  "breakeven-calculator": [
+    {
+      slug: "how-to-calculate-roi",
+      title:
+        "How to Calculate ROI (Return on Investment): Formula, Examples and a Free Calculator",
+    },
+  ],
   "win-probability-calculator": [
     {
       slug: "how-to-calculate-pwin-for-bids-and-proposals",

@@ -6,6 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
 import { ChartBarIcon, CalculatorIcon } from "@heroicons/react/24/outline";
+import ToolGuideLinks from "components/ToolGuideLinks";
 
 export default function ROICalculatorPage() {
   const [initialInvestment, setInitialInvestment] = useState("");
@@ -120,7 +121,22 @@ export default function ROICalculatorPage() {
 
         <p className="text-xs text-slate-500 dark:text-slate-400 mt-6">
           ROI % = (Final value − Initial investment) ÷ Initial investment × 100.
+          Step-by-step walkthrough:{" "}
+          <a
+            href="/blog/how-to-calculate-roi"
+            className="text-emerald-600 dark:text-emerald-400 underline underline-offset-2 hover:text-emerald-700"
+          >
+            How to Calculate ROI
+          </a>
+          .
         </p>
+
+        <div className="mt-10">
+          <ToolGuideLinks
+            toolPath="roi-calculator"
+            linkClassName="text-emerald-600 dark:text-emerald-400 underline underline-offset-2 hover:text-emerald-700"
+          />
+        </div>
       </div>
     </DashboardLayout>
   );

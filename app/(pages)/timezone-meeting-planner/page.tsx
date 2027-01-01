@@ -26,8 +26,12 @@ const FAQ_ITEMS = [
     a: "A time zone meeting planner (also called a time zone meeting scheduler or timezone scheduling tool) converts one proposed meeting moment into each participant’s local date and clock so you can judge fair overlap before sending invites. This free tool does that conversion in the browser.",
   },
   {
-    q: "How is this different from an international meeting planner?",
-    a: "An international meeting planner is the same idea with worldwide zones: add every city on the call, then read local clocks and calendar dates for one shared moment. This page is built for that international / global meeting planner workflow.",
+    q: "How is this different from an international or global meeting planner?",
+    a: "An international / global meeting planner is the same idea with worldwide zones: add every city on the call, then read local clocks and calendar dates for one shared moment. This page is built for that global meeting planner workflow—including executive and leadership calls spanning several regions.",
+  },
+  {
+    q: "Can I use this as an executive meeting planner?",
+    a: "Yes. For executive or leadership meetings, enter the proposed slot, add each executive’s time zone, and check that no one lands in an unreasonable local hour before you send the invite. Rotate who takes early or late slots when overlap is thin.",
   },
   {
     q: "How do I schedule a meeting across time zones with this planner?",
@@ -142,8 +146,8 @@ export default function TimezoneMeetingPlannerPage() {
               Time Zone Meeting Planner &amp; Scheduler
             </h1>
             <p className="text-slate-500 dark:text-slate-400 text-sm mt-0.5">
-              Free international meeting planner—see every participant’s local clock for one shared
-              moment.
+              Free international / global meeting planner—see every participant’s local clock for one
+              shared moment.
             </p>
           </div>
         </div>
@@ -153,8 +157,9 @@ export default function TimezoneMeetingPlannerPage() {
           zone, then read the same absolute moment as local clocks—use that as your{" "}
           <strong>time zone meeting planner</strong> / <strong>time zone meeting scheduler</strong>{" "}
           check before you send invites. This free <strong>international meeting planner</strong>{" "}
-          (also a <strong>timezone scheduling tool</strong> and global meeting planner) works for
-          multi-city and worldwide teams. Walkthrough:{" "}
+          (also a <strong>global meeting planner</strong>,{" "}
+          <strong>executive meeting planner</strong>, and <strong>timezone scheduling tool</strong>)
+          works for multi-city teams and leadership calls across regions. Walkthrough:{" "}
           <Link
             href="/blog/how-to-schedule-meetings-across-time-zones"
             className="text-sky-600 dark:text-sky-400 underline underline-offset-2 hover:text-sky-700"

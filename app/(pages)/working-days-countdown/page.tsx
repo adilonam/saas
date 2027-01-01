@@ -7,6 +7,8 @@ import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Input } from "@/components/ui/input";
 import { CalendarIcon, ExclamationTriangleIcon } from "@heroicons/react/24/outline";
+import Link from "next/link";
+import ToolGuideLinks from "components/ToolGuideLinks";
 const PAGE = "/working-days-countdown";
 
 function truncateLocal(d: Date): Date {
@@ -108,6 +110,23 @@ setError(null);
             </p>
           </div>
         </div>
+
+        <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
+          Count weekdays until a deadline—useful when project length is quoted in business days
+          rather than calendar days. Guide:{" "}
+          <Link
+            href="/blog/how-to-calculate-project-duration"
+            className="text-emerald-600 dark:text-emerald-400 underline underline-offset-2 hover:text-emerald-700"
+          >
+            how to calculate project duration
+          </Link>
+          .
+        </p>
+
+        <ToolGuideLinks
+          toolPath="working-days-countdown"
+          linkClassName="text-emerald-600 dark:text-emerald-400 underline underline-offset-2 hover:text-emerald-700"
+        />
 
         <div className="rounded-3xl border border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40 p-6 sm:p-8 space-y-6">
           <div className="space-y-2">

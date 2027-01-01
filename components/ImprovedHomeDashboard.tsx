@@ -158,10 +158,11 @@ export default function ImprovedHomeDashboard({
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center">
             <h1 className="text-3xl md:text-5xl font-bold text-gray-900 dark:text-white mb-3 md:mb-4">
-              eProd – Free Online Productivity Tools
+              eProd (eprod.io) is a free online productivity tools site
             </h1>
             <p className="text-base md:text-xl text-gray-700 dark:text-gray-300 mb-6 md:mb-8">
-              Free online tools from eprod.io—PDFs, calculators, generators, and more. No sign-up.
+              eProd (eprod.io) offers free PDF tools, calculators, generators, and AI helpers in your
+              browser—no sign-up and no subscription.
             </p>
 
             {/* Prominent Search - Opens SearchOverlay */}

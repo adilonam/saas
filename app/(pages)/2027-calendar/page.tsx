@@ -125,7 +125,14 @@ export default function Calendar2027Page() {
           </div>
 
           <p className="mb-8 text-slate-600 dark:text-slate-300 text-sm sm:text-base no-print">
-            Browse the full year or a single month. Plan resolutions with{" "}
+            Browse the full year or a single month. Mark holidays when estimating{" "}
+            <Link
+              href="/blog/how-to-calculate-project-duration"
+              className="text-blue-600 dark:text-blue-400 underline underline-offset-2 hover:text-blue-700"
+            >
+              project duration in calendar vs business days
+            </Link>
+            . Plan resolutions with{" "}
             <Link
               href="/blog/how-to-set-new-years-resolutions"
               className="text-blue-600 dark:text-blue-400 underline underline-offset-2 hover:text-blue-700"

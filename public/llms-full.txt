@@ -2,7 +2,7 @@
 
 > https://www.eprod.io - Free Online Productivity Tools
 
-Recently updated: 2026-12-31
+Recently updated: 2027-01-01
 
 Every URL below is a live page on https://www.eprod.io. Tools require no signup.
 
@@ -71,7 +71,7 @@ Every URL below is a live page on https://www.eprod.io. Tools require no signup.
 - GPA Calculator: https://www.eprod.io/gpa-calculator
 - Hourly to Salary Calculator: https://www.eprod.io/hourly-to-salary
 - Kelly Criterion Calculator: https://www.eprod.io/kelly-criterion-calculator
-- Leverage Calculator – Margin & Ratio Tool: https://www.eprod.io/leverage-margin-calculator
+- Leverage Calculator: Forex, Crypto & Stock Margin: https://www.eprod.io/leverage-margin-calculator
 - Loan Payment Calculator: https://www.eprod.io/loan-payment-calculator
 - Ltv Cac Calculator: https://www.eprod.io/ltv-cac-calculator
 - Ltv Calculator: https://www.eprod.io/ltv-calculator
@@ -206,7 +206,7 @@ Every URL below is a live page on https://www.eprod.io. Tools require no signup.
 - Bug report templater: https://www.eprod.io/bug-report-templater
 - SOP / Checklist Builder: https://www.eprod.io/checklist-builder
 - Christmas Countdown 2026: https://www.eprod.io/christmas-countdown
-- Countdown Maker – Online Timer Generator: https://www.eprod.io/countdown-timer-generator
+- Countdown Maker: Free Online Timer Generator: https://www.eprod.io/countdown-timer-generator
 - Daily Planner Generator – Free Day Planner: https://www.eprod.io/daily-planner
 - Daily Time Block Planner – Free Time Blocking: https://www.eprod.io/daily-time-block-planner
 - Decision log: https://www.eprod.io/decision-log
@@ -296,6 +296,7 @@ Every URL below is a live page on https://www.eprod.io. Tools require no signup.
 
 ## Guides
 
+- How to Calculate Project Duration: Calendar Days vs Business Days (Free Calculator): https://www.eprod.io/blog/how-to-calculate-project-duration
 - How to Calculate ROI (Return on Investment): Formula, Examples and a Free Calculator: https://www.eprod.io/blog/how-to-calculate-roi
 - How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking
 - How to Set New Year's Resolutions You'll Actually Keep (2027 Goal Planning Guide): https://www.eprod.io/blog/how-to-set-new-years-resolutions

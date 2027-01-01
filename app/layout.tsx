@@ -155,7 +155,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
               logo: "https://www.eprod.io/images/logo/apple-touch-icon.png",
               description:
                 "eProd (eprod.io) provides free online productivity tools, calculators, and AI utilities. No sign-up and no subscription.",
-              // sameAs omitted: no verified public social profile URLs in this repo.
+              sameAs: ["https://github.com/adilonam/saas"],
             }),
           }}
         />
@@ -177,6 +177,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
                 alternateName: ["eprod.io", "eprod"],
                 url: "https://www.eprod.io",
                 logo: "https://www.eprod.io/images/logo/apple-touch-icon.png",
+                sameAs: ["https://github.com/adilonam/saas"],
               },
               // No SearchAction: site search is UI-only (no crawlable ?q= URL).
             }),

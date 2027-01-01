@@ -46,6 +46,11 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
   ],
   "time-calculator": [
     {
+      slug: "how-to-calculate-project-duration",
+      title:
+        "How to Calculate Project Duration: Calendar Days vs Business Days (Free Calculator)",
+    },
+    {
       slug: "how-to-calculate-elapsed-time",
       title:
         "How to Calculate Elapsed Time: Hours, Minutes, and Days (Free Calculator)",
@@ -68,6 +73,17 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
       title: "How to Calculate Work Hours (Start Time, End Time, Breaks and Overtime)",
     },
   ],
+  "working-days-countdown": [
+    {
+      slug: "how-to-calculate-project-duration",
+      title:
+        "How to Calculate Project Duration: Calendar Days vs Business Days (Free Calculator)",
+    },
+    {
+      slug: "how-to-calculate-duration-between-dates",
+      title: "How to Calculate the Duration Between Two Dates and Times",
+    },
+  ],
   share: [
     {
       slug: "how-to-send-files-without-signing-up",
@@ -78,6 +94,11 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
     {
       slug: "how-to-calculate-work-hours",
       title: "How to Calculate Work Hours (Start Time, End Time, Breaks and Overtime)",
+    },
+    {
+      slug: "how-to-calculate-project-duration",
+      title:
+        "How to Calculate Project Duration: Calendar Days vs Business Days (Free Calculator)",
     },
     {
       slug: "how-to-add-and-subtract-time",
@@ -414,6 +435,11 @@ export const TOOL_GUIDE_LINKS: Record<string, ToolGuideLink[]> = {
     },
   ],
   "2027-calendar": [
+    {
+      slug: "how-to-calculate-project-duration",
+      title:
+        "How to Calculate Project Duration: Calendar Days vs Business Days (Free Calculator)",
+    },
     {
       slug: "how-to-plan-your-week-time-blocking",
       title:

@@ -190,8 +190,15 @@ export default function DurationCalculatorPage() {
           Use this free <strong>date &amp; time duration calculator</strong> (also an{" "}
           <strong>elapsed time calculator</strong>, <strong>time since calculator</strong>, and{" "}
           <strong>hours calculator</strong>) to measure the span between two clocks, find time since
-          a past date-time, or add and subtract hours and minutes. Elapsed time walkthrough
-          (same-day, overnight, multi-day):{" "}
+          a past date-time, or add and subtract hours and minutes. Project length in calendar vs
+          business days:{" "}
+          <Link
+            href="/blog/how-to-calculate-project-duration"
+            className="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700"
+          >
+            how to calculate project duration
+          </Link>
+          . Elapsed time walkthrough (same-day, overnight, multi-day):{" "}
           <Link
             href="/blog/how-to-calculate-elapsed-time"
             className="text-cyan-600 dark:text-cyan-400 underline underline-offset-2 hover:text-cyan-700"
@@ -627,6 +634,17 @@ export default function DurationCalculatorPage() {
               </h3>
               <p className="text-sm text-slate-600 dark:text-slate-400">
                 Calculate total work hours for payroll or timesheets
+              </p>
+            </Link>
+            <Link
+              href="/blog/how-to-calculate-project-duration"
+              className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-cyan-500 dark:hover:border-cyan-500 transition-colors bg-white dark:bg-slate-800/50"
+            >
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-1">
+                Guide: How to Calculate Project Duration
+              </h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Calendar days vs business days vs working hours—formulas, table, and FAQ
               </p>
             </Link>
             <Link

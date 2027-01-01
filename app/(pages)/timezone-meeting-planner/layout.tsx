@@ -3,7 +3,7 @@ import { Metadata } from "next";
 
 const toolName = "Time Zone Meeting Planner & Scheduler";
 const toolDescription =
-  "Free time zone meeting planner and international meeting scheduler. Convert one meeting time into every participant’s local clock—no signup on eProd.";
+  "Free time zone, international, global, and executive meeting planner. Convert one meeting time into every participant’s local clock—no signup on eProd.";
 const toolPath = "/timezone-meeting-planner";
 
 export const metadata: Metadata = generateToolMetadata({
@@ -20,6 +20,7 @@ export const metadata: Metadata = generateToolMetadata({
     "meeting planner time zones",
     "time zone meeting scheduler",
     "global meeting planner",
+    "executive meeting planner",
     "meeting planner worldwide",
     "world meeting planner",
     "schedule meeting across time zones",

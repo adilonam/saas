@@ -4,7 +4,7 @@
 
 eprod (also known as eprod.io / eProd / e-prod) provides free online tools for productivity, business, and personal use. Free—no signup and no subscription.
 
-Recently updated: 2026-12-31
+Recently updated: 2027-01-01
 
 ## About
 
@@ -36,10 +36,10 @@ eProd is a collection of free online utilities including PDF tools, calculators,
 - Compound Interest Calculator: https://www.eprod.io/compound-interest-calculator - Free Compound Interest Calculator on eProd. Future value and interest with compound frequency. Runs in your browser…
 - pWin Calculator – Free Win Probability Calculator: https://www.eprod.io/win-probability-calculator - Free pWin Calculator – Free Win Probability Calculator on eProd—no signup.
 - ROI Calculator: https://www.eprod.io/roi-calculator - Free ROI calculator. Enter initial investment and final value to get ROI percent plus dollar gain or loss. No signup…
-- Leverage Calculator – Margin & Ratio Tool: https://www.eprod.io/leverage-margin-calculator - Free Leverage Calculator – Margin & Ratio Tool on eProd—no signup.
+- Leverage Calculator: Forex, Crypto & Stock Margin: https://www.eprod.io/leverage-margin-calculator - Free leverage calculator for forex, crypto, and stocks. Calculate leverage, required margin, and ratio—no signup on eProd.
 - Customer Churn Rate Calculator – Free SaaS Tool: https://www.eprod.io/churn-rate-calculator - Free Customer Churn Rate Calculator – Free SaaS Tool on eProd—no signup.
 - Date & Time Duration Calculator – Free: https://www.eprod.io/time-calculator - Free Date & Time Duration Calculator – Free on eProd—no signup.
-- Countdown Maker – Online Timer Generator: https://www.eprod.io/countdown-timer-generator - Free Countdown Maker – Online Timer Generator on eProd—no signup.
+- Countdown Maker: Free Online Timer Generator: https://www.eprod.io/countdown-timer-generator - Free countdown maker and countdown generator. Live clock, share link, or website embed—no signup on eProd.
 - Time Zone Meeting Planner & Scheduler: https://www.eprod.io/timezone-meeting-planner - Free Time Zone Meeting Planner & Scheduler on eProd—no signup.
 - Work Hours Calculator – Hours Worked with Breaks: https://www.eprod.io/work-hours-calculator - Free Work Hours Calculator – Hours Worked with Breaks on eProd—no signup.
 - Habit Streak Tracker – Free Online Streak Tracking: https://www.eprod.io/habit-streak-tracker - Free Habit Streak Tracker – Free Online Streak Tracking on eProd—no signup.
@@ -102,6 +102,7 @@ All tools are free to use (no payment, subscription, or signup), browser-based, 
 
 ## Guides
 
+- How to Calculate Project Duration: Calendar Days vs Business Days (Free Calculator): https://www.eprod.io/blog/how-to-calculate-project-duration — Calculate project duration in calendar days, business days, and working hours. Formulas, a worked example with illustrative dates, a comparison table, and FAQ—plus free time tools on eProd.
 - How to Calculate ROI (Return on Investment): Formula, Examples and a Free Calculator: https://www.eprod.io/blog/how-to-calculate-roi — Learn how to calculate ROI with a plain formula, worked examples, annualized ROI, and common mistakes. Free ROI calculator on eProd—no…
 - How to Plan 2027: Weekly Planning and Time-Blocking with Free Tools: https://www.eprod.io/blog/how-to-plan-your-week-time-blocking — Plan your week in 2027 with time-blocking: pick one priority, schedule deep work, protect a habit, and review on Friday. Free planner…
 - How to Set New Year's Resolutions You'll Actually Keep (2027 Goal Planning Guide): https://www.eprod.io/blog/how-to-set-new-years-resolutions — Set 2027 New Year's resolutions you'll keep: fewer goals, SMART-style steps, weekly actions, habit streaks, and what to do after a…

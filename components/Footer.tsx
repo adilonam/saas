@@ -6,6 +6,10 @@ import { LEGAL_BUSINESS_NAME, SITE_BRAND } from "@/lib/business";
 /** Prefer guides Google still marks Unknown / Discovered-not-indexed, plus newest SEO guides. */
 const GUIDE_LINKS = [
   {
+    href: "/blog/how-to-calculate-project-duration",
+    label: "How to calculate project duration",
+  },
+  {
     href: "/blog/how-to-calculate-roi",
     label: "How to calculate ROI",
   },
